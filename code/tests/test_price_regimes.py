@@ -64,9 +64,9 @@ def test_saved_expert_routing_does_not_read_evaluation_labels():
     import joblib
     from powerforecast.config import ROOT
     from powerforecast.price_models import predict_bundle
-    path=ROOT/'reports/market_regimes/runs/DA_2025_full_split_physical_lightgbm.joblib'
+    path=ROOT/'reports/market_regimes_extended/runs/DA_2025_full_split_physical_lightgbm.joblib'
     if not path.exists():pytest.skip('Run the saved experiment first')
-    frame=pd.read_parquet(ROOT/'reports/market_regimes/model_inputs.parquet')
+    frame=pd.read_parquet(ROOT/'reports/market_regimes_extended/model_inputs.parquet')
     frame=frame.loc[frame.delivery_date.eq(pd.Timestamp('2025-02-01'))].reset_index(drop=True)
     bundle=joblib.load(path);expected=predict_bundle(bundle,frame)
     frame['target']=1e12;frame['da_actual']=-1e12;frame['rt_price_usd_mwh']=1e12
@@ -77,7 +77,7 @@ def test_saved_expert_routing_does_not_read_evaluation_labels():
 def test_buffer_additions_do_not_reintroduce_exact_linear_redundancy():
     from powerforecast.config import ROOT
     from sklearn.preprocessing import StandardScaler
-    p=ROOT/'reports/market_regimes/model_inputs.parquet'
+    p=ROOT/'reports/market_regimes_extended/model_inputs.parquet'
     if not p.exists():pytest.skip('Collect publication-admitted capacity first')
     frame=pd.read_parquet(p);frame=frame.loc[frame.year.eq(2024)].reset_index(drop=True)
     x=design(frame,'DA',buffer=True)

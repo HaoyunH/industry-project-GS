@@ -1,0 +1,152 @@
+{
+  "files": [
+    {
+      "path": "data/raw/load_archive/ercot_native_load_2021.zip",
+      "sha256": "63d77e711fbcf838aff1666df475cd86a1fa939ad8aecd60a1bfe5039c4e5b91"
+    },
+    {
+      "path": "data/raw/load_archive/ercot_native_load_2022.zip",
+      "sha256": "a90335ab621a5ad719bc885b27d7fd7ed0c90de0ad3f72736c30c26ada89a2ce"
+    },
+    {
+      "path": "data/raw/load_archive/ercot_native_load_2023.zip",
+      "sha256": "34e7067d3273f56be42ce469e23747cff0db736d668519070ad63674c3ddecd4"
+    },
+    {
+      "path": "data/raw/load_archive/ercot_native_load_2024.zip",
+      "sha256": "fe6dacd721ae66bdef63f9d755c4219ab6bc06361ef2044627fb45424c427198"
+    },
+    {
+      "path": "data/raw/load_archive/ercot_native_load_2025.zip",
+      "sha256": "20f6699f4d1f577561e9581ce370a39b0b7af339c2c263c99c7b7fd605580854"
+    },
+    {
+      "path": "data/raw/load_archive/ercot_native_load_2026.zip",
+      "sha256": "141a471554e29d9d760d37b944f9ec78d365b8974f1849d42abf72e20a9e83c7"
+    },
+    {
+      "path": "data/raw/prices/DAMLZHBSPP_2021.zip",
+      "sha256": "c9e8b92fbbb3b82232d578cb8679751511600fc895eca760cf993835f079d435"
+    },
+    {
+      "path": "data/raw/context/RTMLZHBSPP_2021.zip",
+      "sha256": "5255421af0d19274e852cd3a8eb6388b88e14238043487852d3cadc4edccd18d"
+    },
+    {
+      "path": "data/raw/prices/DAMLZHBSPP_2022.zip",
+      "sha256": "c71656e45a865bdec7166defa1cde1ac875219655be20425a08265e34fd641b8"
+    },
+    {
+      "path": "data/raw/context/RTMLZHBSPP_2022.zip",
+      "sha256": "9807875a28926cba482f935bece5cb865dfed8a3ebd70a3bf65c47e2dc8afb4f"
+    },
+    {
+      "path": "data/raw/prices/DAMLZHBSPP_2023.zip",
+      "sha256": "dd704eeeb794ba1d1ebfc52acdec55836a0409283ff8357e3561b555f0d94d79"
+    },
+    {
+      "path": "data/raw/context/RTMLZHBSPP_2023.zip",
+      "sha256": "e22179bf7efe1b7f6ac25f8757e97d8d11c27de3638523da4166727f5d5652cb"
+    },
+    {
+      "path": "data/raw/prices/DAMLZHBSPP_2024.zip",
+      "sha256": "b9fd0b9aa9ec83376c6385c91416174857ca6ba556c6df08e942a2f98b89af65"
+    },
+    {
+      "path": "data/raw/context/RTMLZHBSPP_2024.zip",
+      "sha256": "cffa1d6011ca8272af9ba3ba0d0afa397d728ea4ce8d05abe96fe3fe6662adac"
+    },
+    {
+      "path": "data/raw/prices/DAMLZHBSPP_2025.zip",
+      "sha256": "30df71ebb306bbe8c6cc075598d2e5bd47079b8ab9e0442979f3331353618320"
+    },
+    {
+      "path": "data/raw/context/RTMLZHBSPP_2025.zip",
+      "sha256": "522a26678575b93bbc7e2c040760eead52c4aae484e0f353c603d5b1a0378faa"
+    },
+    {
+      "path": "data/raw/final2026_source/DAMLZHBSPP_2026.zip",
+      "sha256": "483de85305763e1f594c6a6f75169e5b281f92618f053fba6fe5e07785c91c04"
+    },
+    {
+      "path": "data/raw/fuelmix/FuelMixReport_PreviousYears.zip",
+      "sha256": "51a933f745d1a8a8e87cc74f8807adf193f349127fa86715671880e0705aeb30"
+    },
+    {
+      "path": "data/raw/fuelmix/IntGenbyFuel2025.xlsx",
+      "sha256": "bb534618700ff3500eee36b62fa2a9ab07b0923ed536f6d049868101189cfc54"
+    },
+    {
+      "path": "data/raw/preserved_sources/IntGenbyFuel2026.xlsx",
+      "sha256": "11b5b42723e9955b035a017239ffeaead650b0ea214b5089c60a3fbb7bd8d2b5"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00014787.0000000000000000.20261025.065512540.WPPHRLYAVGACTGEONP4742_csv.zip",
+      "sha256": "9fada46b047b6a05597c7dccbe7f5974ab5036e08f8f7680b04a3642c0c4aaa6"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00014787.0000000000000000.20261026.065512542.WPPHRLYAVGACTGEONP4742_csv.zip",
+      "sha256": "b7e87b2aaa867b6605bd22e7266e90ccae24d11aac53a700dc82a8354bd51ef0"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00014787.0000000000000000.20261027.065512490.WPPHRLYAVGACTGEONP4742_csv.zip",
+      "sha256": "565394263c8b4f1d4e16f0d4d15386135a53f9d8275182bf2cf647ab099dbf64"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00014787.0000000000000000.20261028.065512828.WPPHRLYAVGACTGEONP4742_csv.zip",
+      "sha256": "af9228ce5c4f1eab8e9174cf6f4a01960f93c9e4cf7ff71b22516b40f94b3667"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00014787.0000000000000000.20261029.065512672.WPPHRLYAVGACTGEONP4742_csv.zip",
+      "sha256": "21a6158a06c8f524c37767b0cb75659be586b62e806759f878ba6d4cee87d87f"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00014787.0000000000000000.20261030.065511924.WPPHRLYAVGACTGEONP4742_csv.zip",
+      "sha256": "f907d9ea881f0d0a000ea9114090ba770acec04656295c2449990e4cce0a97e9"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00021809.0000000000000000.20261025.065511934.PVGRHRLYAVGACTGEONP4745_csv.zip",
+      "sha256": "e0b2f0b7a7eedb3d91ad7d5a20bd8af24f445f068419c84cee24a9277ed8ae92"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00021809.0000000000000000.20261026.065511671.PVGRHRLYAVGACTGEONP4745_csv.zip",
+      "sha256": "ab903e923ab6d30e342c020503b7ee76f71ea7d176c07c92f3c351b48e13d6fa"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00021809.0000000000000000.20261027.065511604.PVGRHRLYAVGACTGEONP4745_csv.zip",
+      "sha256": "5a28bced7280e5a98484c84dd72f58f6efc6fad7daffb2c54c883826d6d1143e"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00021809.0000000000000000.20261028.065513507.PVGRHRLYAVGACTGEONP4745_csv.zip",
+      "sha256": "1a97c0cd9a510427a184d49d17209b4df53be7cb1f1ea5f734385f8b78b8be53"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00021809.0000000000000000.20261029.065513947.PVGRHRLYAVGACTGEONP4745_csv.zip",
+      "sha256": "fc465c77b31b88b544d7b7227503e913ce686b2e6d82458d24823dccc8344362"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/cdr.00021809.0000000000000000.20261030.065511928.PVGRHRLYAVGACTGEONP4745_csv.zip",
+      "sha256": "8e1c695783c63c055f43881329591ac737a85c724491ed928009533f05d1f889"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/listing_14787.json",
+      "sha256": "7d281c254d12c50d373c5c1db8bb37d2406e161a76a6245736717384f0709a31"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/listing_21809.json",
+      "sha256": "3c2084042271a09ff483f7620e7fa43904cc4729d9778d14b78ee0884319356b"
+    },
+    {
+      "path": "data/raw/ercot_forecast_snapshots/manifest.json",
+      "sha256": "bd7d5bf09e3a9e2d1b3d16ae67743a9f5e9bb0f57feac1aec61507018025fcca"
+    },
+    {
+      "path": "data/preserved/regional_load_and_storage.parquet",
+      "sha256": "6a375c1bee3e6196913aeaec19c8fba2e421bf09a112d9a70b17dc3b6ad6450f"
+    },
+    {
+      "path": "data/preserved/regional_load_and_storage.csv",
+      "sha256": "42a44f02349a8671385f2c07340f5320413d9f4e9fd35f59eaaeb472638e3b18"
+    }
+  ]
+}

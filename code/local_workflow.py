@@ -1,7 +1,5 @@
 """Entry points for the Week 2 main-slide models."""
 from pathlib import Path
-import hashlib
-import json
 import os
 import subprocess
 import sys
@@ -19,8 +17,8 @@ STAGES = {
     "ar_arma": (["-m", "powerforecast.ar_arma"], []),
     "stochastic": (["-c", "from powerforecast.stochastic import run_stochastic; run_stochastic()"], []),
     "physical_components": (["-m", "powerforecast.physical_price", "components"], ["data/processed/renewable_weather_daily", "data/raw/generation_year_archives"]),
-    "da2026_tabular": (["da_temperature.py", "--stage", "final_tabular"], ["reports/physical_price/final2026/physical_inputs_before_prices.parquet"]),
-    "da2026_neural": (["da_temperature.py", "--stage", "final_neural"], ["reports/physical_price/final2026/physical_inputs_before_prices.parquet"]),
+    "da2026_tabular": (["da_temperature.py", "--stage", "final_tabular"], ["data/evaluation_inputs/da_2026/physical_inputs_before_prices.parquet"]),
+    "da2026_neural": (["da_temperature.py", "--stage", "final_neural"], ["data/evaluation_inputs/da_2026/physical_inputs_before_prices.parquet"]),
     "current_price_scores": (["-c", "from current_prices import final_scores; final_scores()"], []),
     "price_diagnostics": (["-m", "powerforecast.price_regimes", "diagnose"], ["reports/regional_sum/da/hourly_predictions.csv", "reports/regional_sum/rt/hourly_predictions.csv"]),
     "capacity_collection": (["-m", "powerforecast.capacity_buffer"], []),
@@ -31,13 +29,6 @@ STAGES = {
     "check_official_samples": (["scripts/check_published_forecasts.py"], []),
     "tests": (["-m", "pytest", "-q"], []),
 }
-
-
-def verify_copy():
-    records = json.loads((CODE / "retained_manifest.json").read_text())["files"]
-    different = [r["path"] for r in records if not (CODE / r["path"]).is_file()
-                 or hashlib.sha256((CODE / r["path"]).read_bytes()).hexdigest() != r["sha256"]]
-    return {"files":len(records), "differences":different}
 
 
 def stage_table():
@@ -59,7 +50,7 @@ def run_stage(name):
     env["MPLCONFIGDIR"] = str(CODE / "work/matplotlib")
     env["OMP_NUM_THREADS"] = "2"
     if name in ["physical_prices","physical_neural","realtime","da2026_tabular","da2026_neural","price_diagnostics","price_regimes"]:
-        env.update(USE_REGIONAL_HISTORY="1",DA_OUTPUT=str(CODE/"reports/regional_sum/da"),DA_BASELINE=str(CODE/"reports/da_hdd_cdd"))
+        env.update(USE_REGIONAL_HISTORY="1",DA_OUTPUT=str(CODE/"reports/regional_sum/da"),DA_BASELINE=str(CODE/"data/evaluation_inputs/regional_history_da_baseline"))
     log = CODE / "work/logs" / f"{name}.log"
     log.parent.mkdir(parents=True, exist_ok=True)
     with log.open("w", encoding="utf-8") as stream:

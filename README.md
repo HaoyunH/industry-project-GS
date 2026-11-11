@@ -30,7 +30,8 @@ Prices are in USD/MWh; load, generation, and capacity are generally in MW, with 
 | `data/feature_store/` | Weather and gas vintage ledgers, own out-of-sample power forecasts, regional forecasts/history profiles, and capacity ledgers |
 | `data/preserved/` | Full eight-region actual-load and storage-charging histories, including retained observations beyond the main table |
 | `data/evaluation_inputs/da_2026/` | Frozen inputs and labels for the 720-hour historical DA replay |
-| `data/reference_predictions/` | Retained predictions used in the historical replication comparisons |
+| `data/reference_predictions/` | Retained non-DA reference prediction tables |
+| `data/evaluation_inputs/regional_history_da_baseline/` | Four necessary baseline prediction tables for the retained regional-history comparison |
 
 The eight regions are Coast, East, Far West, North, North Central, Southern, South Central, and West. Storage charging is preserved as an observation, not used as a model predictor. `code/DATA_LINEAGE.md` documents producers and source paths. Source manifests and preservation hashes are retained for provenance.
 
@@ -76,9 +77,9 @@ Exact metrics, sample counts, thresholds, prediction parity checks, and limitati
 
 `code/powerforecast/` contains ingestion, normalization, publication admission, weather/gas processing, regional load, price models, capacity experiments, SHAP, and diagnostics. `code/scripts/` contains runnable helpers. `code/tests/` checks data reconstruction, timing, daylight saving, feature admission, and model contracts.
 
-`code/reports/regional_history/` retains matched regional-history comparisons; `code/reports/da_hdd_cdd/` retains the temperature ablation; `code/reports/physical_price/` includes upstream/frozen inputs needed downstream. `code/reports/market_regimes/` contains earlier runs reused and checked by the expanded experiment. The other report folders retain Week 2 model outputs and comparison evidence. These are dependencies or historical controls, not disposable duplicates.
+`code/reports/regional_history/` retains matched regional-history comparisons. Its necessary DA baseline predictions live in `data/evaluation_inputs/regional_history_da_baseline/`; the temperature-removal ablation is retired. `code/reports/power_components/` retains upstream forecast metrics and publication metadata. Frozen 2026 inputs live in `data/evaluation_inputs/da_2026/`. Expanded buffer experiments reuse their own full-sample runs, without depending on the earlier short-coverage MORA experiment.
 
-`code/work/reference_results/` and `code/work/replication/` support notebook replication comparisons. `code/work/data_cleanup/` retains earlier provenance checks. The original handoff folder is neither required nor referenced as a runtime source. Its name may appear in historical audit metadata.
+The original collaborator-score comparisons, short-coverage MORA experiment, temperature-removal comparison, and earliest DA price results are excluded from the active repository. One-time copying/synchronization scripts, copy manifests, and cleanup logs are also excluded. Shared model and ingestion code remain. `data/source_integrity.json` records hashes of necessary raw sources and the preserved regional/storage histories; it contains no copy procedure. The original handoff folder is not a runtime dependency.
 
 ## Setup
 
@@ -128,10 +129,6 @@ python -m powerforecast.price_regimes compare
 
 # Diagnostic sensitivity analysis using existing frozen fitted models
 python -m powerforecast.evening_diagnostics
-
-# Historical model replication and comparison
-python rerun_models.py
-python compare_replication.py
 
 # Rebuild the Week 2 HTML after refreshing its source results
 python presentations/week2/build_week2.py

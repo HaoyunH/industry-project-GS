@@ -18,7 +18,7 @@ def inputs():
     rt=pd.read_parquet(DATA/'processed/north_hub_rt_hourly.parquet')
     f=f.merge(rt[['delivery_date','hour_ending','repeat','rt_price_usd_mwh']],on=['delivery_date','hour_ending','repeat'],validate='one_to_one')
     f['da_actual']=f.target
-    final=optional_regions(pd.read_parquet(ROOT/'reports/physical_price/final2026/physical_inputs_before_prices.parquet'))
+    final=optional_regions(pd.read_parquet(ROOT/'data/evaluation_inputs/da_2026/physical_inputs_before_prices.parquet'))
     truth=pd.read_csv(DATA/'evaluation_inputs/da_2026/targets.csv')
     truth['delivery_start_utc']=pd.to_datetime(truth.delivery_start_utc,utc=True)
     final=final.drop(columns=['target'],errors='ignore').merge(truth[['delivery_start_utc','da_price']],on='delivery_start_utc',validate='one_to_one')
@@ -121,7 +121,7 @@ def fit():
                     for name in MODELS:
                         stem=f'{target}_{year}_{cohort}_{scheme}_{name}';path=runs/(stem+'.parquet')
                         print(stem,flush=True)
-                        cached=ROOT/'reports/market_regimes/runs'/f'{target}_{year}_full_{scheme}_{name}'
+                        cached=OUT/'runs'/f'{target}_{year}_full_{scheme}_{name}'
                         reuse=not buffer and len(tr)==len(original_train) and cached.with_suffix('.parquet').exists()
                         if reuse:
                             previous=pd.read_parquet(cached.with_suffix('.parquet'))

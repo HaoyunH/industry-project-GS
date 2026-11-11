@@ -1,4 +1,4 @@
-"""Matched DA ablation: HDD/CDD without raw temperature; no storage input."""
+"""Current DA fits and the retained regional-history comparison."""
 from pathlib import Path
 import argparse
 import json
@@ -10,12 +10,12 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
 OUT = Path(os.environ.get("DA_OUTPUT",ROOT / "reports/regional_sum/da"))
-OLD = Path(os.environ.get("DA_BASELINE",ROOT / "reports/physical_price"))
+OLD = Path(os.environ.get("DA_BASELINE",ROOT / "data/evaluation_inputs/regional_history_da_baseline"))
 
 
 def final_inputs():
     train = pd.read_parquet(ROOT / "data/feature_store/own_physical_forecasts.parquet").reset_index(drop=True)
-    test = pd.read_parquet(ROOT / "reports/physical_price/final2026/physical_inputs_before_prices.parquet").reset_index(drop=True)
+    test = pd.read_parquet(ROOT / "data/evaluation_inputs/da_2026/physical_inputs_before_prices.parquet").reset_index(drop=True)
     from powerforecast.forecast_engine import admissible_price_rows
     manifest=json.loads((ROOT/"data/raw/prices/manifest.json").read_text())
     assert len(admissible_price_rows(train,manifest,test.issue_at_utc.min())) == len(train)

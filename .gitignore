@@ -37,3 +37,16 @@
 **/*.key
 **/~$*
 **/*.tmp
+
+# Retired experiments and one-time transfer records
+/code/reports/market_regimes/
+/code/reports/da_hdd_cdd/
+/code/reports/physical_price/
+/code/work/replication/
+/code/work/reference_results/
+/code/work/data_cleanup/
+/code/rerun_models.py
+/code/compare_replication.py
+/code/cleanup_manifest.json
+/code/retained_manifest.json
+/data/reference_predictions/physical.parquet

@@ -124,7 +124,7 @@ if __name__=="__main__":
     else:
         env=os.environ.copy();env["LOAD_FORECAST_MODE"]="direct";env.update(PYTHONDONTWRITEBYTECODE="1",PYTHONIOENCODING="utf-8",MPLBACKEND="Agg",OMP_NUM_THREADS="2",MKL_NUM_THREADS="2",OPENBLAS_NUM_THREADS="2")
         jobs=[("load",[str(Path(__file__).resolve()),"--stage","load"],{}),
-              ("da",["da_temperature.py"],{"USE_REGIONAL_HISTORY":"1","DA_OUTPUT":str(OUT/"da"),"DA_BASELINE":str(ROOT/"reports/da_hdd_cdd")}),
+              ("da",["da_temperature.py"],{"USE_REGIONAL_HISTORY":"1","DA_OUTPUT":str(OUT/"da"),"DA_BASELINE":str(ROOT/"data/evaluation_inputs/regional_history_da_baseline")}),
               ("rt",["scripts/week2/run_extension.py",str(ROOT),str(OUT/"rt")],{"USE_REGIONAL_HISTORY":"1"}),
               ("compare",[str(Path(__file__).resolve()),"--stage","compare"],{})]
         for name,command,extra in jobs:

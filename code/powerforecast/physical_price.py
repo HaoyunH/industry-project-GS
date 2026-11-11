@@ -17,7 +17,8 @@ from .linear_fuel import prepare
 from .benchmark import canonical_load,features,model_predict,score,block_comparison
 from .forecast_engine import admissible_price_rows
 from .renewable_weather import SITES
-OUT=ROOT/"reports/physical_price"
+OUT=ROOT/"reports/regional_sum/da"
+COMPONENT_OUT=ROOT/"reports/power_components"
 TARGETS=["load","wind","solar"]
 
 def daylight(times,lat,lon):
@@ -106,8 +107,8 @@ def annual_generation():
         frames.append(frame); sources.append({"year":year,"path":file.name,"publication":doc["PublishDate"],"DocID":doc["DocID"],"sha256":hashlib.sha256(file.read_bytes()).hexdigest()})
     result=pd.concat(frames,ignore_index=True)
     if not np.isfinite(result[TARGETS]).all().all(): raise ValueError("Missing generation training label")
-    OUT.mkdir(parents=True,exist_ok=True)
-    (OUT/"component_training_sources.json").write_text(json.dumps(sources,indent=2))
+    COMPONENT_OUT.mkdir(parents=True,exist_ok=True)
+    (COMPONENT_OUT/"component_training_sources.json").write_text(json.dumps(sources,indent=2))
     return result
 
 def component_x(frame):
@@ -127,7 +128,7 @@ def component_x(frame):
     return x
 
 def components():
-    OUT.mkdir(parents=True,exist_ok=True)
+    COMPONENT_OUT.mkdir(parents=True,exist_ok=True)
     frame=regional_frame(); labels=annual_generation()
     joined=frame.merge(labels,on="delivery_start_utc",validate="one_to_one")
     outputs=[]; metrics=[]; audit=[]
@@ -149,7 +150,7 @@ def components():
             model.fit(x,train[target].to_numpy()/normalization)
             values=np.maximum(0,model.predict(xf)*level)
             test["forecast_"+target+"_mw"]=values
-            joblib.dump({"estimator":model,"features":list(x),"target":target,"label_publication_max":str(train.labels_available_at_utc.max()),"train_end":str(train.delivery_date.max()),"forecast_year":year,"annual_mean_projection_mw":level,"annual_means":{str(k):float(v) for k,v in annual_means.items()},"annual_slope_mw":slope},OUT/f"component_{year}_{target}.joblib")
+            joblib.dump({"estimator":model,"features":list(x),"target":target,"label_publication_max":str(train.labels_available_at_utc.max()),"train_end":str(train.delivery_date.max()),"forecast_year":year,"annual_mean_projection_mw":level,"annual_means":{str(k):float(v) for k,v in annual_means.items()},"annual_slope_mw":slope},COMPONENT_OUT/f"component_{year}_{target}.joblib")
         test["forecast_net_load_mw"]=test.forecast_load_mw-test.forecast_wind_mw-test.forecast_solar_mw
         test["component_train_end"]=str(train.delivery_date.max().date())
         test["component_labels_available_at_utc"]=train.labels_available_at_utc.max()
@@ -164,8 +165,8 @@ def components():
         for target in TARGETS:
             metrics.append({"year":int(year),"target":target,**score(g["actual_"+target+"_mw"].to_numpy(),g["forecast_"+target+"_mw"].to_numpy())})
     output.to_parquet(DATA/"feature_store/own_physical_forecasts.parquet",index=False)
-    pd.DataFrame(metrics).to_csv(OUT/"component_metrics.csv",index=False)
-    (OUT/"components.json").write_text(json.dumps({"status":"completed","folds":audit,"semantics":"Own independently cross-fitted MW forecasts, not ERCOT published forecasts. Training uses past annual load/generation labels with source publication checks; no same-delivery actual generation as input.","limits":"Annual files may have revisions not reconstructable from today's archive. Five geographic weather proxies, no asset capacity weights; no known future capacity additions or outages.","solar_geometry_source":"https://gml.noaa.gov/grad/solcalc/solareqns.PDF","radiation":"Cloud and solar geometry proxies; missing HRRR Zarr radiation is not zero filled.","growth":"Normalize each past annual target by that past annual mean; forecast next annual mean using a straight line through completed past years (one available year: zero trend). All level estimates use only publication-admitted training labels, never future actual capacity or volumes. A deliberately simple growth forecast, not known capacity."},indent=2))
+    pd.DataFrame(metrics).to_csv(COMPONENT_OUT/"component_metrics.csv",index=False)
+    (COMPONENT_OUT/"components.json").write_text(json.dumps({"status":"completed","folds":audit,"semantics":"Own independently cross-fitted MW forecasts, not ERCOT published forecasts. Training uses past annual load/generation labels with source publication checks; no same-delivery actual generation as input.","limits":"Annual files may have revisions not reconstructable from today's archive. Five geographic weather proxies, no asset capacity weights; no known future capacity additions or outages.","solar_geometry_source":"https://gml.noaa.gov/grad/solcalc/solareqns.PDF","radiation":"Cloud and solar geometry proxies; missing HRRR Zarr radiation is not zero filled.","growth":"Normalize each past annual target by that past annual mean; forecast next annual mean using a straight line through completed past years (one available year: zero trend). All level estimates use only publication-admitted training labels, never future actual capacity or volumes. A deliberately simple growth forecast, not known capacity."},indent=2))
     return output
 
 TEMPERATURES = ["temperature_Austin", "temperature_DFW", "temperature_Houston", "temperature_SanAntonio"]

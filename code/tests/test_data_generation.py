@@ -21,11 +21,8 @@ def test_hourly_rebuild_preserves_targets_and_protected_columns():
         pd.testing.assert_series_equal(rebuilt[column].reset_index(drop=True), expected[column].reset_index(drop=True), check_names=False)
 
 
-def test_retained_raw_sources_and_full_protected_history_match_pre_cleanup_hashes():
-    audit = ROOT / "work/data_cleanup"
-    hashes = json.loads((audit / "retained_file_hashes.json").read_text())
-    sources = json.loads((audit / "retained_sources.json").read_text())
-    paths = [entry["retained_as"] for entry in sources]
-    paths += ["data/preserved/regional_load_and_storage.parquet", "data/preserved/regional_load_and_storage.csv"]
-    for relative in paths:
-        assert hashlib.sha256((ROOT.parent / relative).read_bytes()).hexdigest() == hashes[str(Path(relative))]
+def test_raw_sources_and_protected_history_match_recorded_hashes():
+    records = json.loads((DATA / "source_integrity.json").read_text())["files"]
+    for entry in records:
+        path = ROOT.parent / entry["path"]
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"]

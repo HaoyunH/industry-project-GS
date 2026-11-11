@@ -32,7 +32,7 @@ def build():
                         right_on="interval_start_utc", validate="one_to_one")
     frame = attach_regions(frame, allow_missing=True).dropna(subset=FEATURES)
     historical = pd.read_parquet(DATA / "feature_store/own_physical_forecasts.parquet")
-    final = pd.read_parquet(ROOT / "reports/physical_price/final2026/physical_inputs_before_prices.parquet")
+    final = pd.read_parquet(ROOT / "data/evaluation_inputs/da_2026/physical_inputs_before_prices.parquet")
     future = attach_regions(pd.concat([historical, final], ignore_index=True))
     publications = {r["year"]: pd.Timestamp(r["available_at_utc"]) for r in json.loads(MANIFEST.read_text())}
     outputs, audit = [], []

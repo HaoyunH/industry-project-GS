@@ -14,7 +14,7 @@ The generation code is retained independently of model fitting. No downloads or 
 | Henry Hub vintages | `gas_vintages.py` | ALFRED historical vintages; existing weekly as-of ledger retained |
 | Official ERCOT forecasts | `public_forecasts.py`, `prospective.py`, `ercot_published_forecasts.py`, `scripts/check_published_forecasts.py` | Original CSV/ZIP snapshots, listings and publication/capture metadata |
 | Own OOF MW inputs | `physical_price.py: components` | Earlier published annual load/generation labels and archived weather; existing OOF inputs retained |
-| Frozen 2026 evaluation | `physical_holdout.py` | Retained input tables/targets under `data/evaluation_inputs/da_2026` and working copies in `reports/physical_price/final2026` |
+| Frozen 2026 evaluation | `physical_holdout.py` | Retained input tables/targets under `data/evaluation_inputs/da_2026` and frozen physical inputs under the same data directory |
 | Current hourly table | `data_pipeline.py: build_hourly` | Local processed/feature-store tables and the protected regional/storage history |
 | Protected regional/storage history | `preserved_history.py` | Original parser functions; load/fuel source workbooks retained |
 
@@ -32,4 +32,4 @@ code/.venv/Scripts/python.exe code/data_pipeline.py --output code/work/hourly_re
 
 `build_hourly()` can instead be called without an output path to verify the result in memory. Its numeric columns were checked against the current 43,824 × 88 table. Original raw-generation functions are available directly in the modules above; they are not automatically executed by the notebook.
 
-Cleanup records: `work/data_cleanup/deleted_files.csv`, `protected_checks.json`, `retained_sources.json` and `summary.json`. Unused backup datasets and old notebook outputs were removed; required source code remains in the active code directory; unused code backups and temporary folders were subsequently removed. The handoff directory is unchanged.
+Source integrity checks use `data/source_integrity.json`. One-time copy manifests, original-score comparison records and cleanup logs are excluded from the active repository. Current raw sources, source publication manifests, shared producers and preserved regional/storage histories remain.
