@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-11-02T05:07:28.311026+00:00",
+  "locked_at_utc": "2026-10-21T06:59:46.203816+00:00",
+  "hashes": {
+    "tabular_predictions_before_prices.csv": "253afa8b2c718a8fb430b9d1b4f77e62f5e57c59001b39e5e919b2604c9c1719",
+    "neural_predictions_before_prices.csv": "dc96cd007538d8142cd0b702a2dfd0efa477f57d0e185bc501688527ef70cf1e",
+    "physical_inputs_before_prices.parquet": "3bef4af807d2504754ab1c679909a5d5c449575aa31c2c6cd296484d5ce7f6f0"
+  },
+  "prices_opened": false,
+  "historical_replication": true,
+  "prices_previously_known": true,
+  "fresh_holdout": false
+}

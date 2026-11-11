@@ -1,0 +1,39 @@
+# Local-only material and explicitly excluded sources
+/.cursor/
+/cursor/
+/AGENTS.md
+/JD.docx
+/project intro 1.png
+/project intro 2.png
+/*.pdf
+/WEEK2_HANDOFF*/
+/WEEK_2_HANDOFF*/
+/output/
+
+# Presentation folders contain only their HTML decks in Git
+/week*pre/*
+!/week*pre/*.html
+**/SPEAKER_NOTES.md
+
+# Recreate environments and the local data link after cloning
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/*.egg-info/
+**/.pytest_cache/
+**/.ipynb_checkpoints/
+/code/data
+/code/work/matplotlib/
+/code/work/week3_speech/
+/code/work/presentation_review/
+/code/work/audio_review/
+/code/work/handoff_sync/
+/code/work/sync_handoff.py
+/code/work/repository/
+/code/work/data_cleanup/handoff_original_hashes.json
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/~$*
+**/*.tmp

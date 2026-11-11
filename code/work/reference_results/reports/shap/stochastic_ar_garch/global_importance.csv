@@ -1,0 +1,4 @@
+feature,mean_absolute_shap_usd_mwh
+Annual Fourier seasonality,75.16555925101957
+Daily Fourier seasonality,21.507325029982827
+Weekly Fourier seasonality,19.80735743184281

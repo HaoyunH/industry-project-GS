@@ -1,0 +1,27 @@
+{
+  "rho_hourly": 0.9844932530544341,
+  "kappa_per_hour": 0.01562823409613605,
+  "half_life_hours": 44.3522394338411,
+  "ou_mean_residual_usd_mwh": 0.0482913792540933,
+  "innovation_sd_usd_mwh": 91.89618377852433,
+  "jump_probability_per_hour": 0.010007991171657979,
+  "jump_rule": "abs AR innovation exceeds training 99th percentile; empirical constant-intensity mixture, not structural jumps",
+  "jump_threshold_usd_mwh": 224.3300417404445,
+  "garch": {
+    "omega": 0.015200257871552658,
+    "alpha[1]": 0.18,
+    "beta[1]": 0.702,
+    "nu": 3.889598849844922
+  },
+  "garch_persistence": 0.8819999999999999,
+  "garch_interpretation": "Stationary Student-t GARCH innovation variance propagated through AR(1); unconditional long-horizon approximation",
+  "garch_convergence_flag": 0,
+  "arch_lm_pvalue": 0.0,
+  "markov_daily_converged": true,
+  "markov_note": "Three regimes fitted to asinh(daily mean residual /100), not hourly forecasts. Training-only filtered probabilities. States are unlabeled statistical components.",
+  "seed": 17,
+  "simulation_paths": 5000,
+  "horizon_hours": 64,
+  "stationary_burnin_hours": 1000,
+  "status": "Retrospective final-archive stochastic price-residual study; state-dependent jumps require forecast stress inputs"
+}

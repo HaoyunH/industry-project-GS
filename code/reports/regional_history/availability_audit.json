@@ -1,0 +1,15 @@
+{
+  "rows": 23353,
+  "first_issue": "2023-03-31 14:00:00+00:00",
+  "last_issue": "2026-10-19 14:00:00+00:00",
+  "availability_violations": 0,
+  "source_observation_violations": 0,
+  "source_year_counts": {
+    "2022": 6601,
+    "2023": 8040,
+    "2024": 7992,
+    "2025": 720
+  },
+  "buffer": "24h after source HTTP Last-Modified; official page date crosschecked",
+  "limitations": "Current-object checksums and stated publication dates verified. Original historical-object versions are not independently certified. Features are annual history profiles, not recent load lags."
+}

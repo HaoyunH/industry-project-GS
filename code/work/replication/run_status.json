@@ -1,0 +1,134 @@
+{
+  "stages": [
+    {
+      "stage": "physical_prices",
+      "status": "completed",
+      "command": [
+        "-m",
+        "powerforecast.physical_price",
+        "prices"
+      ],
+      "log": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history\\da\\prices.log",
+      "exit_code": 0,
+      "seconds": 7.64,
+      "feature_revision": "regional_sum_v2",
+      "output_root": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history",
+      "results": "reports/regional_sum"
+    },
+    {
+      "stage": "physical_neural",
+      "status": "completed",
+      "command": [
+        "-m",
+        "powerforecast.physical_neural"
+      ],
+      "log": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history\\da\\neural.log",
+      "exit_code": 0,
+      "seconds": 18.34,
+      "feature_revision": "regional_sum_v2",
+      "output_root": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history",
+      "results": "reports/regional_sum"
+    },
+    {
+      "stage": "realtime",
+      "status": "completed",
+      "command": [
+        "scripts/week2/run_extension.py",
+        "D:\\UCB MFE\\industry project (GS)\\code",
+        "D:\\UCB MFE\\industry project (GS)\\code\\reports\\week2_realtime_rerun"
+      ],
+      "log": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history\\rt.log",
+      "exit_code": 0,
+      "seconds": 41.22,
+      "feature_revision": "regional_sum_v2",
+      "output_root": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history",
+      "results": "reports/regional_sum"
+    },
+    {
+      "stage": "ar_arma",
+      "status": "completed",
+      "command": [
+        "-m",
+        "powerforecast.ar_arma"
+      ],
+      "log": "D:\\UCB MFE\\industry project (GS)\\code\\work\\replication\\ar_arma.log",
+      "exit_code": 0,
+      "seconds": 54.83
+    },
+    {
+      "stage": "stochastic",
+      "status": "completed",
+      "command": [
+        "-c",
+        "from powerforecast.stochastic import run_stochastic; run_stochastic()"
+      ],
+      "log": "D:\\UCB MFE\\industry project (GS)\\code\\work\\replication\\stochastic.log",
+      "exit_code": 0,
+      "seconds": 10.03
+    },
+    {
+      "stage": "physical_components",
+      "status": "skipped_missing_data",
+      "command": [
+        "-m",
+        "powerforecast.physical_price",
+        "components"
+      ],
+      "missing": [
+        "data/processed/renewable_weather_daily",
+        "data/raw/generation_year_archives"
+      ]
+    },
+    {
+      "stage": "da2026_tabular",
+      "status": "completed",
+      "command": [
+        "-m",
+        "powerforecast.physical_holdout",
+        "tabular"
+      ],
+      "log": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history\\da\\final_tabular.log",
+      "exit_code": 0,
+      "seconds": 4.73,
+      "feature_revision": "regional_sum_v2",
+      "output_root": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history",
+      "results": "reports/regional_sum"
+    },
+    {
+      "stage": "da2026_neural",
+      "status": "completed",
+      "command": [
+        "-m",
+        "powerforecast.physical_holdout",
+        "neural"
+      ],
+      "log": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history\\da\\final_neural.log",
+      "exit_code": 0,
+      "seconds": 13.52,
+      "feature_revision": "regional_sum_v2",
+      "output_root": "D:\\UCB MFE\\industry project (GS)\\code\\reports\\regional_history",
+      "results": "reports/regional_sum"
+    },
+    {
+      "stage": "regional_load",
+      "status": "completed",
+      "feature_revision": "regional_sum_v2",
+      "results": "reports/regional_sum",
+      "exit_code": 0
+    }
+  ],
+  "started": "2026-11-02T04:56:55.867778+00:00",
+  "runtime": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "lightgbm": "4.7.0",
+    "torch": "2.14.1",
+    "shap": "0.54.1"
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "status": "finished",
+  "finished": "2026-11-02T05:20:57.749834+00:00",
+  "scope": "Week 2 main slides; unrelated experiments removed from the active workspace."
+}

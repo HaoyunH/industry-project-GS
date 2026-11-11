@@ -1,0 +1,6 @@
+{
+  "slides": 13,
+  "html_sha256": "d7a9dfdf79228a01a1401c9dde759aa9486bd37f9c00618f8569c5c2c41c1f28",
+  "price_results": "reports/regional_sum",
+  "load_results": "reports/regional_history/load_metrics.csv"
+}

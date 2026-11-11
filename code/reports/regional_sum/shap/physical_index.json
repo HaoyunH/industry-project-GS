@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "model_id": "physical_physical_LSTM",
+      "status": "completed",
+      "scope": "2025 development; matched physical-forecast LSTM day-curve",
+      "beeswarm": "regional_sum\\shap\\physical_physical_LSTM\\beeswarm.png",
+      "importance": "regional_sum\\shap\\physical_physical_LSTM\\importance.png",
+      "values_csv": "regional_sum\\shap\\physical_physical_LSTM\\values.csv",
+      "method": "regional_sum\\shap\\physical_physical_LSTM\\method.json",
+      "max_additivity_error_usd_mwh": 6.394884621840902e-14
+    }
+  ],
+  "failures": []
+}

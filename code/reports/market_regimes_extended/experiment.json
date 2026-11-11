@@ -1,0 +1,13 @@
+{
+  "gate": "forecast system load >= training-only 75th percentile",
+  "gate_uses_actual_load_or_prices": false,
+  "full": "Original training/test sample, identical baseline prediction parity checked.",
+  "capacity_overlap": "SARA/MORA coverage equals every original training and evaluation row; global and split baseline predictions match exactly.",
+  "buffer": "Publication-admitted SARA seasonal dispatchable-capacity components + hydro - typical thermal outages for March-November2023; original MORA definition thereafter. No storage/imports; planning proxy, not hourly operating reserves.",
+  "buffer_formula": "dispatchable planning capacity + own forecast wind + own forecast solar - own forecast load",
+  "neural_gate": "Full native-day feature sequences retained. Expert loss masks select high/low hours; sequence is never compressed.",
+  "budget": "Two experts each retain the original per-model update budget; split has roughly twice the fit budget.",
+  "selection": "Fixed q75 and original model parameters; no 2025/2026 tuning. All development/replay results, not a new blind test.",
+  "renewables": "Existing own OOF forecasts retained as an explicit historical research specification; official-vintage benchmark deferred.",
+  "limitations": "Single seed; historical revisions not fully certified; seasonal SARA and monthly MORA planning proxy, excluding storage/imports; not hourly operating reserve."
+}

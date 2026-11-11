@@ -1,0 +1,19 @@
+{
+  "scope": "Frozen weekly repetition benchmark",
+  "algorithm": "Exact affine grouped Shapley",
+  "reference": "32 training price windows",
+  "limitations": "One fixed initial state; no contemporary prices used.",
+  "model_id": "dynamic_frozen_weekly_naive",
+  "features": [
+    "Initial history day 1",
+    "Initial history day 2",
+    "Initial history day 3",
+    "Initial history day 4",
+    "Initial history day 5",
+    "Initial history day 6",
+    "Initial history day 7"
+  ],
+  "samples": 8016,
+  "max_additivity_error_usd_mwh": 2.1316282072803006e-14,
+  "interpretation": "Interventional model attribution relative to the declared reference set; not a causal effect. Correlated calendar, lag and weather features can share or redistribute credit."
+}

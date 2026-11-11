@@ -1,0 +1,50 @@
+[
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\hourly_net_load.csv",
+    "rows": 51119,
+    "columns": [
+      "coast",
+      "east",
+      "far_west",
+      "north",
+      "north_central",
+      "southern",
+      "south_central",
+      "west",
+      "storage_charging_mw"
+    ],
+    "preserved_as": "data/preserved/regional_load_and_storage.parquet"
+  },
+  {
+    "source": "tmp\\forecast_repair\\hourly_before.csv",
+    "rows": 51119,
+    "columns": [
+      "coast",
+      "east",
+      "far_west",
+      "north",
+      "north_central",
+      "southern",
+      "south_central",
+      "west",
+      "storage_charging_mw"
+    ],
+    "preserved_as": "data/preserved/regional_load_and_storage.parquet"
+  },
+  {
+    "source": "tmp\\ercot_inputs\\hourly_before.csv",
+    "rows": 51119,
+    "columns": [
+      "coast",
+      "east",
+      "far_west",
+      "north",
+      "north_central",
+      "southern",
+      "south_central",
+      "west",
+      "storage_charging_mw"
+    ],
+    "preserved_as": "data/preserved/regional_load_and_storage.parquet"
+  }
+]

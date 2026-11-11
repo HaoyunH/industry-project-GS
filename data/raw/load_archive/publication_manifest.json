@@ -1,0 +1,52 @@
+[
+  {
+    "year": 2021,
+    "url": "https://www.ercot.com/files/docs/2021/11/12/Native_Load_2021.zip",
+    "sha256": "63d77e711fbcf838aff1666df475cd86a1fa939ad8aecd60a1bfe5039c4e5b91",
+    "published_at_utc": "2022-01-07 22:39:00+00:00",
+    "available_at_utc": "2022-01-08 22:39:00+00:00",
+    "retrieved_at_utc": "2026-11-02 06:30:08.560905+00:00",
+    "availability_basis": "ERCOT index date + matching HTTP Last-Modified; 24h collection buffer",
+    "original_historical_object_certified": false
+  },
+  {
+    "year": 2022,
+    "url": "https://www.ercot.com/files/docs/2022/02/08/Native_Load_2022.zip",
+    "sha256": "a90335ab621a5ad719bc885b27d7fd7ed0c90de0ad3f72736c30c26ada89a2ce",
+    "published_at_utc": "2023-01-31 16:39:00+00:00",
+    "available_at_utc": "2023-02-01 16:39:00+00:00",
+    "retrieved_at_utc": "2026-11-02 06:30:08.221410+00:00",
+    "availability_basis": "ERCOT index date + matching HTTP Last-Modified; 24h collection buffer",
+    "original_historical_object_certified": false
+  },
+  {
+    "year": 2023,
+    "url": "https://www.ercot.com/files/docs/2023/02/09/Native_Load_2023.zip",
+    "sha256": "34e7067d3273f56be42ce469e23747cff0db736d668519070ad63674c3ddecd4",
+    "published_at_utc": "2024-01-08 19:15:00+00:00",
+    "available_at_utc": "2024-01-09 19:15:00+00:00",
+    "retrieved_at_utc": "2026-11-02 06:30:08.617665+00:00",
+    "availability_basis": "ERCOT index date + matching HTTP Last-Modified; 24h collection buffer",
+    "original_historical_object_certified": false
+  },
+  {
+    "year": 2024,
+    "url": "https://www.ercot.com/files/docs/2024/02/06/Native_Load_2024.zip",
+    "sha256": "fe6dacd721ae66bdef63f9d755c4219ab6bc06361ef2044627fb45424c427198",
+    "published_at_utc": "2025-01-10 16:32:00+00:00",
+    "available_at_utc": "2025-01-11 16:32:00+00:00",
+    "retrieved_at_utc": "2026-11-02 06:30:08.588400+00:00",
+    "availability_basis": "ERCOT index date + matching HTTP Last-Modified; 24h collection buffer",
+    "original_historical_object_certified": false
+  },
+  {
+    "year": 2025,
+    "url": "https://www.ercot.com/files/docs/2025/02/11/Native_Load_2025.zip",
+    "sha256": "20f6699f4d1f577561e9581ce370a39b0b7af339c2c263c99c7b7fd605580854",
+    "published_at_utc": "2026-02-04 22:35:00+00:00",
+    "available_at_utc": "2026-02-05 22:35:00+00:00",
+    "retrieved_at_utc": "2026-11-02 06:30:08.592449+00:00",
+    "availability_basis": "ERCOT index date + matching HTTP Last-Modified; 24h collection buffer",
+    "original_historical_object_certified": false
+  }
+]

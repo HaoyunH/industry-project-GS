@@ -1,0 +1,10 @@
+feature,mean_absolute_shap_usd_mwh
+Forecast solar,84.04565565503538
+Henry Hub gas vintage,56.23129777404396
+Forecast wind,45.20869322027435
+Forecast San Antonio temperature,41.66719366397121
+Forecast load,34.602955902391884
+Calendar seasonality,32.04381968160904
+Forecast Houston temperature,24.311636278104665
+Forecast DFW temperature,22.636365868675043
+Forecast Austin temperature,2.8336466519705334

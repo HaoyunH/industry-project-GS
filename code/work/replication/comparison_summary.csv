@@ -1,0 +1,7 @@
+stage,rows,matching_rows,max_mae_difference,same_sample_count
+ar_arma,24,20,3.2090602843481975e-05,True
+da2026,7,4,0.22210914622412758,True
+physical_neural,4,0,1.8141053748889995,True
+physical_prices,18,16,0.8234139790616339,True
+realtime,20,12,0.39388570063890427,True
+stochastic,3,3,1.3216094885137863e-12,True

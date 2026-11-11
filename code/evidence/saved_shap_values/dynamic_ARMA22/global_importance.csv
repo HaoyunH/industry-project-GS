@@ -1,0 +1,4 @@
+feature,mean_absolute_shap_usd_mwh
+Initial price lags 1–2,9.869673944919128e-10
+Initial innovation lag 1,1.0227890822551487e-10
+Initial innovation lag 2,1.4818649692010036e-11

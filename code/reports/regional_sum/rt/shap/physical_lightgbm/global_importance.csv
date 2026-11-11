@@ -1,0 +1,8 @@
+feature,mean_absolute_shap_usd_mwh
+Net-load hinges,4.173310682057406
+Calendar,2.3193847582607283
+Forecast solar,2.273941002739208
+Forecast wind,1.4091362328332053
+Published regional history,0.7654764271053601
+Forecast temperature,0.4831671506611262
+Forecast load,0.2605393457193989

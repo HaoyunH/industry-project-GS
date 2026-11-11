@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "locked_at_utc": "2026-10-21T06:59:46.203816+00:00",
+  "predictions_frozen_at_utc": "2026-10-21T07:02:27.190036+00:00",
+  "evaluated_at_utc": "2026-10-21T07:03:17.776356+00:00",
+  "first_delivery_utc": "2026-09-21 05:00:00+00:00",
+  "last_delivery_utc": "2026-10-21 04:00:00+00:00",
+  "n_actual": 720,
+  "n_matched_per_model": {
+    "physical_LSTM": 720,
+    "physical_MLP": 720,
+    "physical_lightgbm": 720,
+    "physical_ols": 720,
+    "physical_ols_asinh": 720,
+    "physical_ridge_asinh": 720,
+    "weekday_hour_median": 720
+  },
+  "champion": "weekday_hour_median",
+  "interpretation": "Locked partial 2026 evaluation; about one month in one season. No full-year generalization, no post-test retuning. Annual-label/weather revision certification remains incomplete. Forecasts reconstructed after their historical issue dates, not live trading records.",
+  "intervals": "Prior 2025 out-of-sample residual calibration, empirical coverage only."
+}

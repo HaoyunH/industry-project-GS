@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "checked_at_utc": "2026-10-21T07:46:30.415191+00:00",
+  "checks": [
+    {
+      "requirement": "Published prior-year labels and truly OOF physical-price training inputs",
+      "status": "verified",
+      "evidence": "data/feature_store/own_physical_forecasts.parquet",
+      "limitation": "Annual original revisions remain incompletely certified."
+    },
+    {
+      "requirement": "Independently recalculated physical 2024\u20132025 metrics",
+      "status": "verified",
+      "evidence": "reports/physical_price/{metrics,neural_metrics}.csv",
+      "limitation": ""
+    },
+    {
+      "requirement": "Predictions and input hashes frozen before final price access; immutable model rules",
+      "status": "verified",
+      "evidence": "reports/physical_price/{final_test_lock.json,final2026/predictions_frozen.json}; raw final price checksums",
+      "limitation": "A historical reconstruction, not live issuance."
+    },
+    {
+      "requirement": "720 continuous locked final hours with identical model coverage and recalculated metrics",
+      "status": "verified",
+      "evidence": "reports/physical_price/final2026/{metrics.csv,hourly_predictions.csv}",
+      "limitation": "One month in one season,30 days; bootstrap intervals exploratory."
+    },
+    {
+      "requirement": "Unknown final prices absent from inference inputs; archived gas observation/vintage separation",
+      "status": "verified",
+      "evidence": "reports/physical_price/final2026/inputs_before_prices.parquet",
+      "limitation": ""
+    },
+    {
+      "requirement": "Eleven new physical-model SHAP explanations match saved predictions",
+      "status": "verified",
+      "evidence": "reports/shap/physical_index.json",
+      "limitation": "Grouped interventional attributions, not causal effects."
+    }
+  ],
+  "final_models": [
+    "weekday_hour_median",
+    "physical_ols",
+    "physical_ols_asinh",
+    "physical_ridge_asinh",
+    "physical_lightgbm",
+    "physical_MLP",
+    "physical_LSTM"
+  ],
+  "final_hours": 720
+}

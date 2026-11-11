@@ -1,0 +1,18 @@
+{
+  "scope": "2025 hourly RT development; 48 evenly spaced hours",
+  "algorithm": "Exact grouped interventional Shapley; four 2023\u20132024 training background rows",
+  "limits": "Engineered inputs are replaced by group; net-load hinges are not recomputed when individual forecast MW groups change. Dependent-feature credit is not a physical or causal effect. Calendar/temperature group colors are average engineered values.",
+  "model_id": "physical_ridge_asinh",
+  "features": [
+    "Calendar",
+    "Forecast temperature",
+    "Forecast load",
+    "Forecast wind",
+    "Forecast solar",
+    "Net-load hinges",
+    "Published regional history"
+  ],
+  "samples": 48,
+  "max_additivity_error_usd_mwh": 1.0658141036401503e-14,
+  "interpretation": "Interventional model attribution relative to the declared reference set; not a causal effect. Correlated calendar, lag and weather features can share or redistribute credit."
+}

@@ -1,0 +1,10 @@
+{
+  "change": "Remove four raw temperature columns; retain eight HDD/CDD terms. No storage inputs.",
+  "feature_count_old": 42,
+  "feature_count_new": 38,
+  "same_targets_and_hours": true,
+  "seed": 17,
+  "neural_updates": 1000,
+  "2026": "Known historical outcomes, replay only; not a new locked holdout.",
+  "old_reference": "Local prior run, not Adi's platform-dependent original scores."
+}

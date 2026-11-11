@@ -1,0 +1,31 @@
+{
+  "tests_passed": 67,
+  "saved_model_inference": [
+    {
+      "model": "DA_2025_capacity_overlap_buffer_split_physical_lightgbm",
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "DA_2025_capacity_overlap_buffer_split_physical_MLP",
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "DA_2025_capacity_overlap_buffer_split_physical_LSTM",
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "RT_2025_capacity_overlap_buffer_split_physical_lightgbm",
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "RT_2025_capacity_overlap_buffer_split_physical_MLP",
+      "max_absolute_difference": 0.0
+    },
+    {
+      "model": "RT_2025_capacity_overlap_buffer_split_physical_LSTM",
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "original_handoff_files_verified": 885,
+  "original_handoff_unchanged": true
+}

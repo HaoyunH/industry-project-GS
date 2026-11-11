@@ -1,0 +1,13 @@
+{
+  "scope": "2025 hourly RT development; 48 deterministic hours",
+  "algorithm": "Exact grouped interventional Shapley; eight training background rows",
+  "limitations": "Category codes do not represent monotonic numerical effects.",
+  "model_id": "weekday_hour_median",
+  "features": [
+    "Weekday",
+    "Hour ending"
+  ],
+  "samples": 48,
+  "max_additivity_error_usd_mwh": 0.0,
+  "interpretation": "Interventional model attribution relative to the declared reference set; not a causal effect. Correlated calendar, lag and weather features can share or redistribute credit."
+}

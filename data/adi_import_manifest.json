@@ -1,0 +1,208 @@
+{
+  "source": "WEEK2_HANDOFF (Adi)",
+  "files": [
+    {
+      "source": "data\\feature_store\\ercot_published_forecast_samples.parquet",
+      "destination": "feature_store\\ercot_published_forecast_samples.parquet",
+      "sha256": "de3c6343ccdcd4204f6c3beb690581b952667589c118754f0389f267410308fd"
+    },
+    {
+      "source": "data\\feature_store\\henry_hub_weekly_asof.parquet",
+      "destination": "feature_store\\henry_hub_weekly_asof.parquet",
+      "sha256": "190c6d4a3afe170e41a529c9b4ae34d6b92c86d79b7c3f0223704301f6de88f3"
+    },
+    {
+      "source": "data\\feature_store\\hrrr_temperature_vintages.parquet",
+      "destination": "feature_store\\hrrr_temperature_vintages.parquet",
+      "sha256": "d08f21eb3e0d62b9f7c7d32b544f0ac87add1d7c8706b09b054721f504148ebc"
+    },
+    {
+      "source": "data\\feature_store\\own_physical_forecasts.parquet",
+      "destination": "feature_store\\own_physical_forecasts.parquet",
+      "sha256": "32d5d82efddf1d41107720e5e70335a759fd389860e8cce20cc3c7b23677a289"
+    },
+    {
+      "source": "data\\feature_store\\prospective_forecast_vintages.parquet",
+      "destination": "feature_store\\prospective_forecast_vintages.parquet",
+      "sha256": "05f90afeed8371146ec6ba14f6c7bf0f188df8fa3b5010a7fd980aad30f29a07"
+    },
+    {
+      "source": "data\\feature_store\\renewable_weather_vintages.parquet",
+      "destination": "feature_store\\renewable_weather_vintages.parquet",
+      "sha256": "8d6134b2084cb6578ec873a9be1c8a2ff59c0ce7fc6237fcb13f759b8e763252"
+    },
+    {
+      "source": "data\\processed\\ercot_hourly_research.parquet",
+      "destination": "processed\\ercot_hourly_research.parquet",
+      "sha256": "d959ee81665b60e6ca6ca14429ba32af67ecceabca0d0ab0f22aac71d503ea87"
+    },
+    {
+      "source": "data\\processed\\ercot_load_hourly_candidate.parquet",
+      "destination": "processed\\ercot_load_hourly_candidate.parquet",
+      "sha256": "0717f94d9b08d0f3b54aa2724cc4935ebbcc59b2b48014df837a0adfb72a7a0e"
+    },
+    {
+      "source": "data\\processed\\north_hub_prices.parquet",
+      "destination": "processed\\north_hub_prices.parquet",
+      "sha256": "30ad274b8425cc9fdbf5e2082232e33c2371edd0d85fcf0af82808af2164f72e"
+    },
+    {
+      "source": "data\\processed\\north_hub_rt_hourly.parquet",
+      "destination": "processed\\north_hub_rt_hourly.parquet",
+      "sha256": "ece59430b92afb47789b3da979a4e3dcab2ee70c8b4f1c31199a47b4fabd94fe"
+    },
+    {
+      "source": "data\\raw\\context\\manifest.json",
+      "destination": "raw\\context\\manifest.json",
+      "sha256": "6abe8d16513010f691228181eed66c8f421ae1e24f64b6490316f90082a439af"
+    },
+    {
+      "source": "data\\raw\\context\\rt_archive_listing.json",
+      "destination": "raw\\context\\rt_archive_listing.json",
+      "sha256": "9b98b9a56f5bbc62069020cfffc578de8c20b173675e370d017b24b2a344bebf"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\manifest.json",
+      "destination": "raw\\ercot_forecast_samples\\manifest.json",
+      "sha256": "6acbcf1bbc84966cb0c6634d20bbe8f1d23b9841d48d07456aecfe118e7b7edf"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP3-565-CD.zip",
+      "destination": "raw\\ercot_forecast_samples\\NP3-565-CD.zip",
+      "sha256": "2c6027b5d88efc5ce58389998b9ce811713e55b21cf4d519cd13ba7e329b005e"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP3-565-CD_head.csv",
+      "destination": "raw\\ercot_forecast_samples\\NP3-565-CD_head.csv",
+      "sha256": "20ff2ab2256983bd5d3058028a1f978002599ff6a0dfdea9db31885592409378"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP3-565-CD_listing.json",
+      "destination": "raw\\ercot_forecast_samples\\NP3-565-CD_listing.json",
+      "sha256": "0276619cd57d441c59a90fd5d968cfd339bd5f8f9d7a684bed03bc8fb21392c6"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP4-732-CD.zip",
+      "destination": "raw\\ercot_forecast_samples\\NP4-732-CD.zip",
+      "sha256": "33ecd9c8161ab78739044416de35025941d4940110a5a1f0f59406a11eb9c75e"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP4-732-CD_head.csv",
+      "destination": "raw\\ercot_forecast_samples\\NP4-732-CD_head.csv",
+      "sha256": "b0e2f4451bc2d7a379e8e485d86348321bfc54e4a0d2783d1e38c5aad55055c5"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP4-732-CD_listing.json",
+      "destination": "raw\\ercot_forecast_samples\\NP4-732-CD_listing.json",
+      "sha256": "8ee8dee9c23ad75844eb52a6136911ee918bbfe6868ab07fcf0d6e144a4fc045"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP4-737-CD.zip",
+      "destination": "raw\\ercot_forecast_samples\\NP4-737-CD.zip",
+      "sha256": "9844f97cd4e0c5c0652d076c8c88fe1f985c99ca23838b89f692cae89c52771d"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP4-737-CD_head.csv",
+      "destination": "raw\\ercot_forecast_samples\\NP4-737-CD_head.csv",
+      "sha256": "8dc428607adc946dfeb7ee9c129cb3bf3a82a12f8c0434b17c4b73a6a308d758"
+    },
+    {
+      "source": "data\\raw\\ercot_forecast_samples\\NP4-737-CD_listing.json",
+      "destination": "raw\\ercot_forecast_samples\\NP4-737-CD_listing.json",
+      "sha256": "a732388e7a7a3c82e622e8b0ba1728bcf5ed65760ca89d9c9dcbfb0d2490651b"
+    },
+    {
+      "source": "data\\raw\\prices\\manifest.json",
+      "destination": "raw\\prices\\manifest.json",
+      "sha256": "e16c021c7031179de1b9bd4902efd6c08f0021a9da178704716735e28ee118a3"
+    },
+    {
+      "source": "evidence\\predictions\\dynamic.parquet",
+      "destination": "reference_predictions\\dynamic.parquet",
+      "sha256": "5b74c03c5a35a335d0fe39501ae448ec19657f3c804245498971dc6d25f8d021"
+    },
+    {
+      "source": "evidence\\predictions\\physical.parquet",
+      "destination": "reference_predictions\\physical.parquet",
+      "sha256": "385b5d5da3a8c6281f97c51b0a849f650828f8d501f4881a87c834450b2c8977"
+    },
+    {
+      "source": "evidence\\predictions\\realtime.parquet",
+      "destination": "reference_predictions\\realtime.parquet",
+      "sha256": "ec8733351dd58b117911d0c41b33deb63384f28399241c5665fae2a45d27a0f7"
+    },
+    {
+      "source": "evidence\\predictions\\stochastic.parquet",
+      "destination": "reference_predictions\\stochastic.parquet",
+      "sha256": "718e2d2b7e279be2ab04e1e1ec8ae3059f93cc767e85267af30361df3ce4b864"
+    },
+    {
+      "source": "reports\\physical_price\\final2026\\inputs_before_prices.parquet",
+      "destination": "evaluation_inputs\\da_2026\\inputs_before_prices.parquet",
+      "sha256": "9364e8da2dfc31dd6a6fa2f5ce5818a59869a9abf6e6048f9d27c92c50fe19f8"
+    },
+    {
+      "source": "reports\\physical_price\\final2026\\physical_inputs_before_prices.parquet",
+      "destination": "evaluation_inputs\\da_2026\\physical_inputs_before_prices.parquet",
+      "sha256": "3bef4af807d2504754ab1c679909a5d5c449575aa31c2c6cd296484d5ce7f6f0"
+    }
+  ],
+  "source_folder_unchanged": true,
+  "hourly_rows": 43824,
+  "preserved_rows": 51119,
+  "limits": "Only shipped data are available. Original raw weather archives and model weights are not included in the handoff.",
+  "removed_unused_files": [
+    {
+      "source": "data\\feature_store\\hrrr_horizon25_vintages.parquet",
+      "destination": "feature_store\\hrrr_horizon25_vintages.parquet",
+      "sha256": "df5b4ec823727c3c946b3fd40243f526390a584633030cdc8dd10e1ddda4d5d2"
+    },
+    {
+      "source": "evidence\\predictions\\annual.parquet",
+      "destination": "reference_predictions\\annual.parquet",
+      "sha256": "0018f03f2edac65455929640922724cbf411b5e54ab17808a1f3e5dceb02fcc0"
+    },
+    {
+      "source": "evidence\\predictions\\calendar.parquet",
+      "destination": "reference_predictions\\calendar.parquet",
+      "sha256": "423a0464d7f2f724b43a03f219c8915af483332d318ade0963af3a98ab7df02f"
+    },
+    {
+      "source": "evidence\\predictions\\holiday.parquet",
+      "destination": "reference_predictions\\holiday.parquet",
+      "sha256": "5800d63545353b879557ea6829705b9740ea718104054caa76d4a63a931171ac"
+    },
+    {
+      "source": "evidence\\predictions\\linear.parquet",
+      "destination": "reference_predictions\\linear.parquet",
+      "sha256": "5113d993fd140e14a1b6cb0cc298fdc557cf6c29cf7645142ada612668ffa981"
+    },
+    {
+      "source": "evidence\\predictions\\pilot.parquet",
+      "destination": "reference_predictions\\pilot.parquet",
+      "sha256": "f34c8d9e7dc701f17830d6688622144743bd62c99fd40b1f05f8b98d57f6bf40"
+    },
+    {
+      "source": "evidence\\predictions\\power_targets.parquet",
+      "destination": "reference_predictions\\power_targets.parquet",
+      "sha256": "0ac35ae8ba8e4ca5c0fe92c1abb9ede8bcc3527eb62185d46766f6c679cbdfef"
+    },
+    {
+      "source": "evidence\\predictions\\robustness.parquet",
+      "destination": "reference_predictions\\robustness.parquet",
+      "sha256": "2f5f62d883bfc7b67f35b8b0644d49a7f3d171868446232c9ba67856aa2a4200"
+    },
+    {
+      "source": "evidence\\predictions\\sequence.parquet",
+      "destination": "reference_predictions\\sequence.parquet",
+      "sha256": "53148335df3957a89d9ba09bac588597a76a995b12d26a799e81b2536eb06ce6"
+    },
+    {
+      "source": "evidence\\predictions\\weather.parquet",
+      "destination": "reference_predictions\\weather.parquet",
+      "sha256": "44da9c7e8d31c7bf2f9b1528a576609b7f3d06e4c81468a633a9c686c08461ce"
+    }
+  ],
+  "backup_removed_after_verification": "D:\\UCB MFE\\industry project (GS)\\data_backups\\before_adi_20261101_203810",
+  "cleanup_audit": "code/work/data_cleanup"
+}

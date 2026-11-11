@@ -1,0 +1,87 @@
+{
+  "status": "completed",
+  "created_at_utc": "2026-11-02T05:01:00.901957+00:00",
+  "hypothesis": "Elementary AR/ARMA and seasonal price lags provide value beyond robust/calendar/history benchmarks.",
+  "orders": {
+    "AR1": [
+      1
+    ],
+    "AR2": [
+      1,
+      2
+    ],
+    "AR24": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "seasonal_AR_1_24_168": [
+      1,
+      24,
+      168
+    ],
+    "ARMA11": [
+      1,
+      1
+    ],
+    "ARMA21": [
+      2,
+      1
+    ],
+    "ARMA12": [
+      1,
+      2
+    ],
+    "ARMA22": [
+      2,
+      2
+    ]
+  },
+  "selected_on_validation_2024": "frozen_weekly_naive",
+  "track": "Frozen raw-history research; no daily evaluation-state updates",
+  "fit_periods": "2021\u20132023 for validation 2024; 2021\u20132024 for development 2025. Same training history for all models in this track.",
+  "january_gap": "No delivery-year actual prices supplied, because the modern annual price archive was published the next year. January is recursively forecast internally, not filled with actuals.",
+  "comparison_warning": "Fit windows differ from the core calendar suite with a held calibration year. Use this track's own refitted benchmarks. No 2026 data scored.",
+  "book_diagnostics": {
+    "scope": "Retrospective in-sample ERCOT 2024 analogue, not the book dataset and not a day-ahead forecast",
+    "equation": "P_t = intercept + beta * actual_load_t_GW + phi * actual_price_(t-1) + error_t",
+    "r_squared": 0.5875711168488241,
+    "adjusted_r_squared": 0.5874771801939668,
+    "durbin_watson": 1.4801514716591322,
+    "aic": 89695.31573400562,
+    "bic": 89716.55779549686,
+    "n": 8784,
+    "coefficient_warning": "Classical p-values assume an appropriate error model; HAC24 is also provided. Demand coefficients are associational, not causal.",
+    "forecast_warning": "Same-hour realized load and one-hour-lag final price have not been admitted as day-ahead inputs.",
+    "transfer_function": {
+      "equation": "P_t = intercept + omega0 * actual_load_t_GW + omega1 * actual_load_(t-1)_GW + MA(5) error",
+      "converged": true,
+      "aic": 88017.15632542348,
+      "bic": 88080.88250989722,
+      "scope": "Joint state-space estimation of an in-sample transfer-function analogue, not a replication of the French daily-price study."
+    }
+  },
+  "failures": [],
+  "code_sha256": "0b6ea7a9b7ea826564810e5fb5dadfdf6f65dee2d8bb63ade79eeb3718c699cf"
+}

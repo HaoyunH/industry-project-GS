@@ -1,0 +1,83 @@
+{
+  "tests_passed": 69,
+  "saved_model_checks": [
+    {
+      "model": "DA_2024_capacity_overlap_buffer_global_physical_MLP",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "DA_2024_capacity_overlap_buffer_global_physical_LSTM",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "DA_2024_capacity_overlap_buffer_global_physical_lightgbm",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "DA_2025_capacity_overlap_buffer_global_physical_MLP",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "DA_2025_capacity_overlap_buffer_global_physical_LSTM",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "DA_2025_capacity_overlap_buffer_global_physical_lightgbm",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "DA_2026_capacity_overlap_buffer_global_physical_MLP",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "DA_2026_capacity_overlap_buffer_global_physical_LSTM",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "DA_2026_capacity_overlap_buffer_global_physical_lightgbm",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "RT_2024_capacity_overlap_buffer_global_physical_MLP",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "RT_2024_capacity_overlap_buffer_global_physical_LSTM",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "RT_2024_capacity_overlap_buffer_global_physical_lightgbm",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "RT_2025_capacity_overlap_buffer_global_physical_MLP",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "RT_2025_capacity_overlap_buffer_global_physical_LSTM",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    },
+    {
+      "model": "RT_2025_capacity_overlap_buffer_global_physical_lightgbm",
+      "max_abs_difference": 0.0,
+      "evaluation_target_invariance": true
+    }
+  ],
+  "full_and_capacity_cohort_nonbuffer_predictions_identical": true,
+  "estimator_implementation_unchanged": true,
+  "protected_files_unchanged": 885
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\Native_Load_2021.zip",
+    "retained_as": "data\\raw\\load_archive\\ercot_native_load_2021.zip",
+    "reason": "Main historical load labels and protected regional load source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\Native_Load_2022.zip",
+    "retained_as": "data\\raw\\load_archive\\ercot_native_load_2022.zip",
+    "reason": "Main historical load labels and protected regional load source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\Native_Load_2023.zip",
+    "retained_as": "data\\raw\\load_archive\\ercot_native_load_2023.zip",
+    "reason": "Main historical load labels and protected regional load source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\Native_Load_2024.zip",
+    "retained_as": "data\\raw\\load_archive\\ercot_native_load_2024.zip",
+    "reason": "Main historical load labels and protected regional load source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\Native_Load_2025.zip",
+    "retained_as": "data\\raw\\load_archive\\ercot_native_load_2025.zip",
+    "reason": "Main historical load labels and protected regional load source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\Native_Load_2026.zip",
+    "retained_as": "data\\raw\\load_archive\\ercot_native_load_2026.zip",
+    "reason": "Main historical load labels and protected regional load source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\DAMLZHBSPP_2021.zip",
+    "retained_as": "data\\raw\\prices\\DAMLZHBSPP_2021.zip",
+    "reason": "Main DA labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\RTMLZHBSPP_2021.zip",
+    "retained_as": "data\\raw\\context\\RTMLZHBSPP_2021.zip",
+    "reason": "Main RT labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\DAMLZHBSPP_2022.zip",
+    "retained_as": "data\\raw\\prices\\DAMLZHBSPP_2022.zip",
+    "reason": "Main DA labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\RTMLZHBSPP_2022.zip",
+    "retained_as": "data\\raw\\context\\RTMLZHBSPP_2022.zip",
+    "reason": "Main RT labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\DAMLZHBSPP_2023.zip",
+    "retained_as": "data\\raw\\prices\\DAMLZHBSPP_2023.zip",
+    "reason": "Main DA labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\RTMLZHBSPP_2023.zip",
+    "retained_as": "data\\raw\\context\\RTMLZHBSPP_2023.zip",
+    "reason": "Main RT labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\DAMLZHBSPP_2024.zip",
+    "retained_as": "data\\raw\\prices\\DAMLZHBSPP_2024.zip",
+    "reason": "Main DA labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\RTMLZHBSPP_2024.zip",
+    "retained_as": "data\\raw\\context\\RTMLZHBSPP_2024.zip",
+    "reason": "Main RT labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\DAMLZHBSPP_2025.zip",
+    "retained_as": "data\\raw\\prices\\DAMLZHBSPP_2025.zip",
+    "reason": "Main DA labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\RTMLZHBSPP_2025.zip",
+    "retained_as": "data\\raw\\context\\RTMLZHBSPP_2025.zip",
+    "reason": "Main RT labels; matches Adi source hash"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\DAMLZHBSPP_2026.zip",
+    "retained_as": "data\\raw\\final2026_source\\DAMLZHBSPP_2026.zip",
+    "reason": "Upstream DA source for the 2026 evaluation; later annual snapshot kept distinct"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\FuelMixReport_PreviousYears.zip",
+    "retained_as": "data\\raw\\fuelmix\\FuelMixReport_PreviousYears.zip",
+    "reason": "Main actual wind/solar labels and protected storage source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\IntGenbyFuel2025.xlsx",
+    "retained_as": "data\\raw\\fuelmix\\IntGenbyFuel2025.xlsx",
+    "reason": "Main actual wind/solar labels and protected storage source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\IntGenbyFuel2026.xlsx",
+    "retained_as": "data\\raw\\preserved_sources\\IntGenbyFuel2026.xlsx",
+    "reason": "Protected 2026 storage charging source"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261025.065512540.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261025.065512540.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261026.065512542.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261026.065512542.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261027.065512490.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261027.065512490.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261028.065512828.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261028.065512828.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261029.065512672.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261029.065512672.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261030.065511924.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00014787.0000000000000000.20261030.065511924.WPPHRLYAVGACTGEONP4742_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261025.065511934.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261025.065511934.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261026.065511671.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261026.065511671.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261027.065511604.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261027.065511604.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261028.065513507.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261028.065513507.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261029.065513947.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261029.065513947.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261030.065511928.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\cdr.00021809.0000000000000000.20261030.065511928.PVGRHRLYAVGACTGEONP4745_csv.zip",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\listing_14787.json",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\listing_14787.json",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\listing_21809.json",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\listing_21809.json",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  },
+  {
+    "source": "data_backups\\before_adi_20261101_203810\\raw\\ercot_forecast_snapshots\\manifest.json",
+    "retained_as": "data\\raw\\ercot_forecast_snapshots\\manifest.json",
+    "reason": "Main official ERCOT vintage source and original publication metadata"
+  }
+]

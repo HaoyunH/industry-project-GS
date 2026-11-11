@@ -1,0 +1,7 @@
+feature,mean_absolute_shap_usd_mwh
+Forecast temperature,4.692291944225629
+Forecast solar,3.067141850954957
+Forecast wind,2.790871628291077
+Calendar,2.5862978518009174
+Forecast load,1.901570907400714
+Net-load hinges,1.2212709849079453

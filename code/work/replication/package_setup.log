@@ -1,0 +1,24 @@
+Obtaining file:///D:/UCB%20MFE/industry%20project%20%28GS%29/code
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: powerforecast
+  Building editable for powerforecast (pyproject.toml): started
+  Building editable for powerforecast (pyproject.toml): finished with status 'done'
+  Created wheel for powerforecast: filename=powerforecast-0.1.0-0.editable-py3-none-any.whl size=4120 sha256=8af0cf43391187c7d3e8d803952156b4b09df3a12232921d01a169949520a590
+  Stored in directory: C:\Users\86153\AppData\Local\Temp\pip-ephem-wheel-cache-9pm1ugbo\wheels\10\59\ee\ee9c3ca8a1c38e4355d56165878a72d0188833358c7ab7c956
+Successfully built powerforecast
+Installing collected packages: powerforecast
+  Attempting uninstall: powerforecast
+    Found existing installation: powerforecast 0.1.0
+    Uninstalling powerforecast-0.1.0:
+      Successfully uninstalled powerforecast-0.1.0
+Successfully installed powerforecast-0.1.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.2.2
+[notice] To update, run: D:\UCB MFE\industry project (GS)\code\.venv\Scripts\python.exe -m pip install --upgrade pip

@@ -1,0 +1,13 @@
+target_name              model      period    n    mae   rmse    bias
+         DA      physical_LSTM 20:00-21:59  666 27.632 46.637 -24.785
+         DA      physical_LSTM other_hours 7326 13.750 24.674 -12.344
+         DA       physical_MLP 20:00-21:59  666 23.462 46.986 -11.879
+         DA       physical_MLP other_hours 7326 10.440 24.108  -4.068
+         DA physical_ols_asinh 20:00-21:59  666 23.330 54.753   2.799
+         DA physical_ols_asinh other_hours 7326 10.451 26.923  -4.246
+         RT      physical_LSTM 20:00-21:59  666 26.711 52.268 -22.606
+         RT      physical_LSTM other_hours 7326 12.897 33.991 -10.375
+         RT       physical_MLP 20:00-21:59  666 27.522 52.204 -24.466
+         RT       physical_MLP other_hours 7326 14.876 34.932 -12.657
+         RT physical_ols_asinh 20:00-21:59  666 25.443 50.663 -12.021
+         RT physical_ols_asinh other_hours 7326 12.293 33.347  -7.999

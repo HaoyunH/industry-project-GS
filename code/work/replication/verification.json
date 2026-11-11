@@ -1,0 +1,17 @@
+{
+  "scope": "Week 2 main slides",
+  "handoff_files_unchanged": 885,
+  "core_model_files_identical": 9,
+  "retained_modules": 35,
+  "tests_passed": 49,
+  "benchmark_predictions_equal_before_cleanup": true,
+  "score_rows": 76,
+  "matching_score_rows_1e_6": 55,
+  "all_sample_counts_match": true,
+  "imported_data_files_unchanged": 29,
+  "archive": "D:\\UCB MFE\\industry project (GS)\\code_backups\\before_week2_trim_20261101_211542",
+  "data_cleanup": "work/data_cleanup/summary.json",
+  "data_generation": "DATA_LINEAGE.md",
+  "archive_deleted_after_dependency_check": true,
+  "temporary_folder_cleanup": "work/data_cleanup/removed_temporary_folders.json"
+}
