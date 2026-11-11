@@ -2,7 +2,7 @@
 
 Research on North Hub electricity prices, regional load forecasts, supply buffers, and evening price errors. Real-time (RT) prices are the primary target; day-ahead (DA) prices are retained as an explicitly labeled historical research reference.
 
-This repository includes the local source code, supplied and collected data, fitted models, saved predictions, evaluation tables, and weekly HTML presentations. The original collaborator handoff directory, presentation scripts in Word, meeting recordings, project briefing materials, and local environments are excluded.
+This repository includes source code, supplied and collected data, fitted models, saved predictions, evaluation tables, and weekly HTML presentations.
 
 ## Start here
 
@@ -71,15 +71,15 @@ Upstream power-model history begins earlier than the price-model training inputs
 - Replacing power forecasts with future actuals in frozen models explains only part of the price errors. This is retrospective sensitivity analysis, not a deployable forecast, causal decomposition, or performance bound.
 - Neither a plant-efficiency mechanism nor the cause of a particular price spike has been established. Hourly supply availability and official forecast vintages remain next steps.
 
-Exact metrics, sample counts, thresholds, prediction parity checks, and limitations are in the report CSVs and JSON audits. Saved outputs are the record of the completed runs; do not confuse earlier ablations with the current baseline.
+Exact metrics, sample counts, thresholds, prediction parity checks, and limitations are in the report CSVs and JSON audits.
 
 ## Repository map
 
 `code/powerforecast/` contains ingestion, normalization, publication admission, weather/gas processing, regional load, price models, capacity experiments, SHAP, and diagnostics. `code/scripts/` contains runnable helpers. `code/tests/` checks data reconstruction, timing, daylight saving, feature admission, and model contracts.
 
-`code/reports/regional_history/` retains matched regional-history comparisons. Its necessary DA baseline predictions live in `data/evaluation_inputs/regional_history_da_baseline/`; the temperature-removal ablation is retired. `code/reports/power_components/` retains upstream forecast metrics and publication metadata. Frozen 2026 inputs live in `data/evaluation_inputs/da_2026/`. Expanded buffer experiments reuse their own full-sample runs, without depending on the earlier short-coverage MORA experiment.
+`code/reports/regional_history/` contains matched regional-history comparisons. Its DA baseline predictions live in `data/evaluation_inputs/regional_history_da_baseline/`. `code/reports/power_components/` contains upstream forecast metrics and publication metadata. Frozen 2026 inputs live in `data/evaluation_inputs/da_2026/`. Buffer experiments reuse their own full-sample runs in `code/reports/market_regimes_extended/`.
 
-The original collaborator-score comparisons, short-coverage MORA experiment, temperature-removal comparison, and earliest DA price results are excluded from the active repository. One-time copying/synchronization scripts, copy manifests, and cleanup logs are also excluded. Shared model and ingestion code remain. `data/source_integrity.json` records hashes of necessary raw sources and the preserved regional/storage histories; it contains no copy procedure. The original handoff folder is not a runtime dependency.
+`data/source_integrity.json` records hashes of raw sources and the preserved regional/storage histories for the integrity tests. Runtime paths use this repository's code and data.
 
 ## Setup
 
@@ -134,7 +134,7 @@ python -m powerforecast.evening_diagnostics
 python presentations/week2/build_week2.py
 ```
 
-Some raw-input stages are intentionally skipped when required archives are missing. Recollection can retrieve revised source objects and does not recreate an original historical vintage automatically. Preserve the shipped snapshot if exact comparison with the current presentations is required. Week 1 and Week 3 HTML files are retained snapshots; no general rebuild command is claimed for them.
+Raw-data regeneration requires original archives that are not all included; the stage listing reports missing inputs before execution. Current price fits use the included forecast tables and frozen replay inputs. Recollection can retrieve revised source objects and does not recreate an original historical vintage automatically. Preserve the shipped snapshot for exact comparison with the presentations. Week 1 and Week 3 HTML files are retained snapshots; no general rebuild command is claimed for them.
 
 ## Data provenance and access
 

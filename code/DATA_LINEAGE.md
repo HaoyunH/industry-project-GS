@@ -1,6 +1,6 @@
 # Main-line data generation
 
-The generation code is retained independently of model fitting. No downloads or training were run during cleanup. Existing main input tables were not replaced.
+Data-generation code and model fitting have separate entry points.
 
 | Data | Producer | Upstream source |
 |---|---|---|
@@ -18,9 +18,9 @@ The generation code is retained independently of model fitting. No downloads or 
 | Current hourly table | `data_pipeline.py: build_hourly` | Local processed/feature-store tables and the protected regional/storage history |
 | Protected regional/storage history | `preserved_history.py` | Original parser functions; load/fuel source workbooks retained |
 
-The 2021–2025 DA and RT ZIPs recovered from the old backup match the hashes in Adi's source manifests. The later 2026 annual DA snapshot is kept separately from the original frozen evaluation labels; it is not a forecast-time availability claim.
+Source manifests identify the 2021–2025 DA and RT archives. The 2026 annual DA snapshot is separate from the frozen evaluation labels; its inclusion is not a forecast-time availability claim.
 
-The protected table has 51,119 hourly keys. Its values were checked against every superseded hourly CSV before deletion. The full history, its CSV export and raw sources remain; the main table keeps the Adi 2021–2025 period.
+The preserved table has 51,119 hourly keys. Its full history, CSV export and raw sources are included; the main table covers 2021–2025.
 
 Some original inputs were never shipped: full raw HRRR archives, component-training annual-file metadata and certain original observational-context files. Their producers remain, and the supplied processed tables remain usable. Retaining code does not certify those absent originals or create their historical publication timestamps.
 
@@ -32,4 +32,4 @@ code/.venv/Scripts/python.exe code/data_pipeline.py --output code/work/hourly_re
 
 `build_hourly()` can instead be called without an output path to verify the result in memory. Its numeric columns were checked against the current 43,824 × 88 table. Original raw-generation functions are available directly in the modules above; they are not automatically executed by the notebook.
 
-Source integrity checks use `data/source_integrity.json`. One-time copy manifests, original-score comparison records and cleanup logs are excluded from the active repository. Current raw sources, source publication manifests, shared producers and preserved regional/storage histories remain.
+Source integrity checks use `data/source_integrity.json`. Raw sources, source publication manifests and preserved regional/storage histories are included.

@@ -61,6 +61,8 @@ def build_hourly(output=None):
     if PROFILES.exists():
         hourly = attach_regions(hourly,allow_missing=True)
     if output is not None:
+        output = Path(output)
+        output.parent.mkdir(parents=True, exist_ok=True)
         hourly.to_csv(output, index=False, encoding="utf-8-sig")
     return hourly
 

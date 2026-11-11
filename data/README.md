@@ -1,6 +1,6 @@
 # Active data
 
-`hourly_net_load.csv` contains the 2021-2025 main history, local weather/gas inputs, available own OOF forecasts and protected regional/storage values. Its observations and model inputs were not changed during cleanup.
+`hourly_net_load.csv` contains the 2021-2025 main history, local weather/gas inputs, available own OOF forecasts and protected regional/storage values. 
 
 - `processed/`: original main history, native load, DA/RT labels and the actual wind/solar intermediate needed by history generation.
 - `feature_store/`: main temperature/regional-weather/gas ledgers, own OOF MW forecasts and official forecast samples/vintages. Publication and availability metadata remain separate from delivery time.
