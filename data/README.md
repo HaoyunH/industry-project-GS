@@ -8,7 +8,6 @@
 - `preserved/regional_load_and_storage.*`: complete original eight-zone load and storage-charging history, including 2026; checked against superseded CSVs before their deletion. Related raw sources are retained.
 - `evaluation_inputs/da_2026/`: original 720-hour inputs and target labels. These outcomes are known and are not a fresh holdout.
 - `reference_predictions/`: only the physical, AR/ARMA, stochastic and RT reference studies retained for the Week 2 main slides.
-- `adi_import_manifest.json`: retained original hashes and metadata listing unused copies removed during cleanup.
 
 Data generation is documented in `code/DATA_LINEAGE.md`; `code/data_pipeline.py` rebuilds hourly using local inputs. Large originals absent from the handoff remain absent; no substitutes or publication timestamps were invented. Own forecasts are not ERCOT-issued STWPF/STPPF.
 
