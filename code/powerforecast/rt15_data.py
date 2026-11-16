@@ -45,25 +45,28 @@ def historical(year, output):
     record = next(row for row in manifest if row["file"] == source.name)
     if hashlib.sha256(source.read_bytes()).hexdigest() != record["sha256"]:
         raise ValueError(f"Archive checksum mismatch: {source}")
+    read_annual_prices(source).to_parquet(output / f"prices_{year}.parquet", index=False)
+
+
+def read_annual_prices(source, point_name="HB_NORTH"):
     rows = []
     with ZipFile(source) as archive:
         member, = [n for n in archive.namelist() if n.endswith(".xlsx")]
         book = load_workbook(BytesIO(archive.read(member)), read_only=True, data_only=True)
         try:
             for sheet in book.worksheets:
+                sheet.reset_dimensions()
                 cells = sheet.values
                 header = next(cells)
                 point = header.index("Settlement Point Name" if "Settlement Point Name" in header else "Settlement Point")
                 fields = [header.index(name) for name in ["Delivery Date", "Delivery Hour",
                           "Delivery Interval", "Repeated Hour Flag", "Settlement Point Price"]]
                 for row in cells:
-                    if row[point] == "HB_NORTH":
+                    if row[point] == point_name:
                         rows.append(tuple(row[i] for i in fields))
-                print(year, sheet.title, len(rows), flush=True)
         finally:
             book.close()
-    frame = normalize(rows)
-    frame.to_parquet(output / f"prices_{year}.parquet", index=False)
+    return normalize(rows)
 
 
 def collect(start, end, output):

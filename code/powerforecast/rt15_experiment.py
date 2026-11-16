@@ -20,6 +20,11 @@ LAGS = (0, 1, 2, 3, 7, 15, 95)
 FITTED = ("ridge_change", "bagged_60", "lightgbm_level", "lightgbm_change")
 
 
+def save_lightgbm(model, path):
+    with gzip.open(path, "wt", encoding="utf-8") as stream:
+        stream.write(model.booster_.model_to_string())
+
+
 def design(prices, minimum_lag):
     source = prices.sort_values(["delivery_start_utc", "published_at_utc"])
     # Use each interval's first retained report throughout; a later revision cannot leak back.
@@ -140,8 +145,7 @@ def compare(cache, output):
             pred = model.predict(test[columns])
             point[name] = pred + test[first].to_numpy() if name.endswith("_change") else pred
             if name.startswith("lightgbm"):
-                with gzip.open(folder / f"{name}.txt.gz", "wt") as stream:
-                    stream.write(model.booster_.model_to_string())
+                save_lightgbm(model, folder / f"{name}.txt.gz")
             else:
                 joblib.dump(model, folder / f"{name}.joblib.gz", compress=3)
         reference.rename("price").to_csv(folder / "weekday_quarter_median.csv")
