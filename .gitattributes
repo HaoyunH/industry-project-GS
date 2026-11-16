@@ -3,3 +3,7 @@
 *.joblib filter=lfs diff=lfs merge=lfs -text
 *.pt filter=lfs diff=lfs merge=lfs -text
 *.pth filter=lfs diff=lfs merge=lfs -text
+
+# Preserve the bytes recorded in data/source_integrity.json on every platform.
+/data/raw/ercot_forecast_snapshots/manifest.json text eol=crlf
+/data/preserved/regional_load_and_storage.csv text eol=crlf
