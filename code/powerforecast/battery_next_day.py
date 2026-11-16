@@ -86,7 +86,7 @@ def component_forecasts(frame, renewable_dir):
     return frame
 
 
-def run(day, renewable_dir, outage_path, output):
+def run(day, renewable_dir, outage_path, output, model_output=None):
     from .price_models import tabular
 
     output.mkdir(parents=True, exist_ok=True)
@@ -110,6 +110,12 @@ def run(day, renewable_dir, outage_path, output):
         x = experiment_design(train, "RT", variant)
         xt = experiment_design(frame, "RT", variant)
         frame[f"rt_{variant}_usd_mwh"], fitted = tabular(x, y, xt, name, np.ones(len(y), dtype=bool), threads=1)
+        if model_output is not None:
+            model_output.mkdir(parents=True, exist_ok=True)
+            joblib.dump({"estimator": fitted, "features": list(x), "variant": variant,
+                         "model": name, "target": "RT",
+                         "train_end": str(train.delivery_date.max().date()), "train_hours": len(train)},
+                        model_output / f"{day.date()}_RT_{variant}_{name}.joblib.gz", compress=3)
         if variant == "battery_2":
             # Apply an incremental conventional-capacity shock to the existing
             # planning estimate. Scheduler totals are a different quantity.
@@ -152,5 +158,6 @@ if __name__ == "__main__":
     parser.add_argument("--renewable-model-dir", default=OUT / "renewable_models", type=Path)
     parser.add_argument("--outages", type=Path)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--model-output", type=Path)
     args = parser.parse_args()
-    run(args.date.normalize(), args.renewable_model_dir, args.outages, args.output)
+    run(args.date.normalize(), args.renewable_model_dir, args.outages, args.output, args.model_output)

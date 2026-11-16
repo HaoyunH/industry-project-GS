@@ -16,6 +16,7 @@ This repository includes source code, supplied and collected data, fitted models
 | Expanded supply-buffer experiments | `code/reports/market_regimes_extended/` |
 | Evening and high-price diagnostics | `code/reports/evening_diagnostics/` |
 | Battery, outage and 5 GW experiments | [Research results and next-day forecast](code/reports/battery_outage/RESULTS.md) |
+| Model inputs, outputs and saved fits | [Model workflows and 15-minute comparison](code/reports/model_orchestrations/README.md) |
 
 Download or clone the repository and open the HTML files in a browser. The decks include embedded figures and navigation. Week 2 slide 9 switches between daily, weekly, and monthly views. Historical deck text and slide numbering are preserved; the notebook contains some earlier slide references.
 

@@ -1,0 +1,35 @@
+{
+  "run": "2024_archive_lag2",
+  "training_years": [
+    2023
+  ],
+  "training_n": 34943,
+  "first_issue": "2024-02-01 06:00:00+00:00",
+  "stop_exclusive": "2025-01-01 06:00:00+00:00",
+  "expected_test_intervals": 32160,
+  "scored_intervals": 32160,
+  "minimum_input_lag_in_quarters": 2,
+  "training_publication_delay_minutes_assumed": 5,
+  "test_publications": "assumed after interval close; final archive prices",
+  "features_in_order": [
+    "price_lag_2",
+    "price_lag_3",
+    "price_lag_4",
+    "price_lag_5",
+    "price_lag_9",
+    "price_lag_17",
+    "price_lag_97",
+    "daily_sin",
+    "daily_cos",
+    "weekly_sin",
+    "weekly_cos",
+    "yearly_sin",
+    "yearly_cos",
+    "latest_move"
+  ],
+  "output": "HB_NORTH settlement price, USD/MWh",
+  "median_default": 20.79,
+  "persistence": "price_lag_2",
+  "change_models_add_back": "price_lag_2",
+  "fixed_before_recent_evaluation": true
+}

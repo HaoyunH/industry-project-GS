@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 
+import joblib
 import numpy as np
 import pandas as pd
 
@@ -57,7 +58,7 @@ def metrics(actual, prediction, local_hours):
     }
 
 
-def run(output):
+def run(output, model_output=None):
     # Import LightGBM before torch through price_regimes' existing dependencies.
     from .price_models import neural, tabular
 
@@ -108,13 +109,22 @@ def run(output):
             models = MODELS if variant in {"original", "buffer", "battery_2"} else MODELS[:3]
             for model in models:
                 if model in MODELS[-2:]:
-                    fitted, _ = neural(x, y, xt, train.delivery_date, test.delivery_date,
+                    fitted, bundles = neural(x, y, xt, train.delivery_date, test.delivery_date,
                                        target, model.split("_")[-1], {"all": member}, threads=1)
                     predictions = fitted["all"]
+                    bundle = bundles["all"]
                 else:
-                    predictions, _ = tabular(x, y, xt, model, member, threads=1)
+                    predictions, bundle = tabular(x, y, xt, model, member, threads=1)
                 if not np.isfinite(predictions).all():
                     raise ValueError(f"Nonfinite predictions for {model}")
+                if model_output is not None:
+                    model_output.mkdir(parents=True, exist_ok=True)
+                    joblib.dump({"estimator": bundle, "features": list(x),
+                                 "target": target, "variant": variant, "model": model,
+                                 "train_end": str(train.delivery_date.max().date()),
+                                 "train_hours": len(train)},
+                                model_output / f"{target}_{year}_{variant}_{model}.joblib.gz",
+                                compress=3)
                 records.append({"target": target, "year": year, "variant": variant, "model": model,
                                 **metrics(actual, predictions, local_hours)})
                 prediction_rows.append(test[["delivery_start_utc", "issue_at_utc"]].assign(
@@ -129,4 +139,6 @@ def run(output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=OUT)
-    run(parser.parse_args().output)
+    parser.add_argument("--model-output", type=Path)
+    args = parser.parse_args()
+    run(args.output, args.model_output)
