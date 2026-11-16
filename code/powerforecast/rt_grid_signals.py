@@ -44,8 +44,8 @@ def read_payload(blob):
         return pd.read_csv(BytesIO(zip_file.read(file)))
 
 
-def capture(cache, name):
-    dates = pd.date_range(TRAIN_START, END, freq=QUARTER, inclusive="left")
+def capture(cache, name, *, start=TRAIN_START, end=END, cadence=QUARTER):
+    dates = pd.date_range(start, end, freq=cadence, inclusive="left")
     docs = reports(cache, name, dates)
     print(name, len(docs), "reports", flush=True)
     raw = cache / name

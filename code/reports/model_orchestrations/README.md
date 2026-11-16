@@ -4,6 +4,8 @@ These workflows predict North Hub wholesale electricity prices. A model’s issu
 
 ## 15-minute real-time settlement price
 
+See the [current North Hub research handoff](rt15_current/README.md) for the frozen two-part LightGBM, LSTM, their blend, original-outlook revision and Amistad baselines.
+
 **Inputs → model → output.** Past North Hub settlement prices available when the target interval starts, the change between the two most recent price inputs, and repeating calendar patterns → weekday/quarter-hour median, last published eligible price, ridge regression on price changes, 60 bagged trees, LightGBM predicting the price directly, or LightGBM predicting the change → one price in dollars per MWh for the next 15-minute settlement interval. The change models add their predicted change to the most recent price input.
 
 For the November check, a forecast at 7:00 p.m. covers 7:00–7:15 p.m. The most recent price input used is for 6:30–6:45 p.m., provided it was published by 7:00 p.m. The price for 6:45–7:00 p.m. usually posts after 7:00 p.m. Moving the issue time later would shorten the time remaining in the target interval.

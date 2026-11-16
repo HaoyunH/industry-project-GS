@@ -69,18 +69,23 @@ def read_annual_prices(source, point_name="HB_NORTH"):
     return normalize(rows)
 
 
-def collect(start, end, output):
+def collect(start, end, output, *, as_of=None):
     output.mkdir(parents=True, exist_ok=True)
     cache = output / "raw"
     cache.mkdir(exist_ok=True)
-    start = pd.Timestamp(start).tz_localize("America/Chicago")
-    end = pd.Timestamp(end).tz_localize("America/Chicago")
+    start, end = pd.Timestamp(start), pd.Timestamp(end)
+    if start.tzinfo is None:
+        start = start.tz_localize("America/Chicago")
+    if end.tzinfo is None:
+        end = end.tz_localize("America/Chicago")
     raw = session().get(LISTING, timeout=30)
     raw.raise_for_status()
     documents = raw.json()["ListDocsByRptTypeRes"]["DocumentList"]
     documents = [row["Document"] for row in documents
                  if row["Document"]["FriendlyName"].endswith("_csv")]
     documents = [d for d in documents if start <= pd.Timestamp(d["PublishDate"]) < end + INTERVAL]
+    if as_of is not None:
+        documents = [d for d in documents if pd.Timestamp(d["PublishDate"]) <= as_of]
     if not documents:
         raise ValueError("No retained interval reports for this capture window")
 

@@ -1,0 +1,5 @@
+# Amistad resource-node live baselines
+
+**Inputs → model → output.** Use duration-weighted five-minute Amistad dispatch prices and matching reliability adders from original published files to estimate the previous Amistad settlement. Carry it forward or average it with the latest eligible local dispatch price to forecast the next settlement. The West Hub challenger uses confirmed changes in West Hub and the Amistad-to-West price difference. The target is Amistad, a different settlement point from North Hub.
+
+Across the first three prospective quarters scored, latest dispatch led at zero extra buffer with **$30.34/MWh** MAE. The blend was **$35.39** and the prior proxy **$43.16**. At the five-minute buffer the proxy scored **$51.01** and dispatch **$53.05**. The unbuffered proxy reproduced the preceding settlement within half a cent each time. On the third quarter the market then fell **$84.22/MWh**. This is a three-quarter diagnostic with no complete closed episode. It does not identify the paper's historical benchmark node. [Live forecast code](../../../../powerforecast/rt15_amistad_proxy_live.py) · [Per-quarter audit](../results/amistad_live.csv)
