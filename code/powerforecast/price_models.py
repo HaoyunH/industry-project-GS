@@ -54,9 +54,9 @@ def panel(values,dates):
     return result,valid
 
 
-def tabular(x,y,xt,name,member):
+def tabular(x,y,xt,name,member,*,threads=2):
     if 'lightgbm' in name:
-        model=LGBMRegressor(objective='quantile',alpha=.5,n_estimators=200,num_leaves=15,min_child_samples=72,learning_rate=.04,n_jobs=2,verbosity=-1,random_state=17)
+        model=LGBMRegressor(objective='quantile',alpha=.5,n_estimators=200,num_leaves=15,min_child_samples=72,learning_rate=.04,n_jobs=threads,verbosity=-1,random_state=17)
         model.fit(x.loc[member],y[member]);pred=model.predict(xt)
     else:
         model=make_pipeline(StandardScaler(),Ridge(alpha=10) if 'ridge' in name else LinearRegression())
@@ -64,9 +64,9 @@ def tabular(x,y,xt,name,member):
     return pred,model
 
 
-def neural(x,y,xt,train_dates,test_dates,target,architecture,members):
+def neural(x,y,xt,train_dates,test_dates,target,architecture,members,*,threads=None):
     final_da=target=='DA' and pd.to_datetime(test_dates).dt.year.min()==2026
-    torch.set_num_threads(2 if target=='DA' and not final_da else 1)
+    torch.set_num_threads(threads if threads is not None else (2 if target=='DA' and not final_da else 1))
     if target=='DA':
         mean=x.mean().to_numpy();scale=x.std(ddof=0).to_numpy();scale[scale<1e-8]=1
         ym,ys=0.,100.;steps=1000
@@ -111,7 +111,7 @@ def predict_bundle(bundle,frame):
             model=fitted['model'];model.eval()
             with torch.no_grad():predictions[label]=model(torch.from_numpy(values))[torch.from_numpy(valid)].numpy()*fitted['target_scale']+fitted['target_mean']
         else:
-            p=fitted.predict(x)
+            p=fitted.predict(x, num_threads=1) if isinstance(fitted, LGBMRegressor) else fitted.predict(x)
             predictions[label]=20*np.sinh(p) if hasattr(fitted,'named_steps') else p
     if 'global' in predictions:return predictions['global']
     high=frame.forecast_load_mw.ge(bundle['cutoff_mw'])

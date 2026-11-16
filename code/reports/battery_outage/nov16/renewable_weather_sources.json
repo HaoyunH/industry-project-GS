@@ -1,0 +1,332 @@
+{
+  "day": "2026-11-16",
+  "issue": "2026-11-15 15:00:00+00:00",
+  "available": "2026-11-15 09:00:00+00:00",
+  "objects": [
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/forecast_reference_time/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/forecast_reference_time/.zarray",
+      "sha256": "d7f46c9be805177638beaf188a77ae0d53d133c99502add5a9d462d6bb744ca5",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.457949+00:00",
+      "etag": "\"d1e32357f3ae324fb2f6079db802e43b\"",
+      "bytes": 167
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/forecast_reference_time/0",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/forecast_reference_time/0",
+      "sha256": "860adf9a8fc719f6cd567a6096dfaa3ba559b8c153bf023eb5346390a5958745",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.499183+00:00",
+      "etag": "\"d502b4ced1feba48d40fd169756834a5\"",
+      "bytes": 8
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/time/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/time/.zarray",
+      "sha256": "25f60bf1b74200f75bc62507d496c219e713f24373bd56bfcd7d3a75ab285332",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.542411+00:00",
+      "etag": "\"3c1af9131a568e74de226e7286f00970\"",
+      "bytes": 315
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/time/0",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/time/0",
+      "sha256": "45cb229627a2f1573c9dd7983f2c8f3a89a3e5f9ba5c8ed896a813d40dadca7b",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.581709+00:00",
+      "etag": "\"2d6faaf540023cef083afbe597cc62f0\"",
+      "bytes": 108
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/forecast_reference_time/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/forecast_reference_time/.zattrs",
+      "sha256": "2ca39ddcde895d87b3cbcf334020bb4b183b2522abe6594a5be2df3454c40867",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.611126+00:00",
+      "etag": "\"4c2b748a39865057fb06cdc1f0276017\"",
+      "bytes": 147
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/time/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/time/.zattrs",
+      "sha256": "e11acf6a622667229589d5468f5f9e0106cfd7af691f0ceca9e72f9daf619d1c",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.654689+00:00",
+      "etag": "\"a9e3e3f782ee9f7bf9529d23a9cfc27a\"",
+      "bytes": 144
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/.zarray",
+      "sha256": "6b7d687ad220982a3cb163ddbb6603ec2e3d0dab1e9cc16cc5a5f5309ccd29ae",
+      "last_modified_utc": "2026-11-15T08:16:25+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.704839+00:00",
+      "etag": "\"6796310d1385bdbacec0f4e5664fc9b7\"",
+      "bytes": 371
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/.zattrs",
+      "sha256": "a56c584ea0504e14a2ace328044a2a763942169e61a61658f00cdbd6b955e737",
+      "last_modified_utc": "2026-11-15T08:16:25+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.758269+00:00",
+      "etag": "\"324537d9c9317e25e2a3269db4ee1999\"",
+      "bytes": 317
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/0.2.5",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/0.2.5",
+      "sha256": "ef42132ced6e226ae0f6d352f9809a4cb65a73d103cb8ae9b59c5fb11ab47809",
+      "last_modified_utc": "2026-11-15T08:16:25+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:07.935645+00:00",
+      "etag": "\"7557fdd0aa6d55dc8ac61a60d33254b5\"",
+      "bytes": 1867065
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/0.0.6",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/0.0.6",
+      "sha256": "a254f6b0258da3013512ead67ec02b69928bc6cd23dfe5606a54cb645cb12690",
+      "last_modified_utc": "2026-11-15T08:16:25+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.061765+00:00",
+      "etag": "\"40373d93ce6d53570224d2075258f80c\"",
+      "bytes": 1940222
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/0.1.4",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/0.1.4",
+      "sha256": "c85edc5e92899c0e58170eb7066da94159d90debb5b6f4ce485be7e76eeae823",
+      "last_modified_utc": "2026-11-15T08:16:25+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.222523+00:00",
+      "etag": "\"b34648854b848e83b9da67659907bd13\"",
+      "bytes": 2546488
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/0.1.5",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/UGRD/80m_above_ground/UGRD/0.1.5",
+      "sha256": "c750d1cc7bd4faa47d00f63ff05dd6b80af1dd0bd0025cc502515fc05418a481",
+      "last_modified_utc": "2026-11-15T08:16:25+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.350068+00:00",
+      "etag": "\"4aecd49a95f5e9086e01021acf070a4a\"",
+      "bytes": 1794885
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/forecast_reference_time/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/forecast_reference_time/.zarray",
+      "sha256": "d7f46c9be805177638beaf188a77ae0d53d133c99502add5a9d462d6bb744ca5",
+      "last_modified_utc": "2026-11-15T08:16:28+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.392192+00:00",
+      "etag": "\"d1e32357f3ae324fb2f6079db802e43b\"",
+      "bytes": 167
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/forecast_reference_time/0",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/forecast_reference_time/0",
+      "sha256": "860adf9a8fc719f6cd567a6096dfaa3ba559b8c153bf023eb5346390a5958745",
+      "last_modified_utc": "2026-11-15T08:16:28+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.431639+00:00",
+      "etag": "\"d502b4ced1feba48d40fd169756834a5\"",
+      "bytes": 8
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/time/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/time/.zarray",
+      "sha256": "25f60bf1b74200f75bc62507d496c219e713f24373bd56bfcd7d3a75ab285332",
+      "last_modified_utc": "2026-11-15T08:16:28+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.464963+00:00",
+      "etag": "\"3c1af9131a568e74de226e7286f00970\"",
+      "bytes": 315
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/time/0",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/time/0",
+      "sha256": "45cb229627a2f1573c9dd7983f2c8f3a89a3e5f9ba5c8ed896a813d40dadca7b",
+      "last_modified_utc": "2026-11-15T08:16:28+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.501756+00:00",
+      "etag": "\"2d6faaf540023cef083afbe597cc62f0\"",
+      "bytes": 108
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/forecast_reference_time/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/forecast_reference_time/.zattrs",
+      "sha256": "2ca39ddcde895d87b3cbcf334020bb4b183b2522abe6594a5be2df3454c40867",
+      "last_modified_utc": "2026-11-15T08:16:28+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.553620+00:00",
+      "etag": "\"4c2b748a39865057fb06cdc1f0276017\"",
+      "bytes": 147
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/time/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/time/.zattrs",
+      "sha256": "e11acf6a622667229589d5468f5f9e0106cfd7af691f0ceca9e72f9daf619d1c",
+      "last_modified_utc": "2026-11-15T08:16:28+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.606412+00:00",
+      "etag": "\"a9e3e3f782ee9f7bf9529d23a9cfc27a\"",
+      "bytes": 144
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/.zarray",
+      "sha256": "6b7d687ad220982a3cb163ddbb6603ec2e3d0dab1e9cc16cc5a5f5309ccd29ae",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.642818+00:00",
+      "etag": "\"6796310d1385bdbacec0f4e5664fc9b7\"",
+      "bytes": 371
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/.zattrs",
+      "sha256": "4b8f6b0184112aea66af1d447a2e4edbd3f14dfbdc16bc06aac839cf5fa67d05",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.676826+00:00",
+      "etag": "\"ba9e1e6978ed7d30472bdb2bc8241b92\"",
+      "bytes": 317
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/0.2.5",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/0.2.5",
+      "sha256": "ca6771590c94f546ff54651d2bd57779346edb28b9bddd8d61981e006e73d10a",
+      "last_modified_utc": "2026-11-15T08:16:27+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.789626+00:00",
+      "etag": "\"c91e0ef858ae1d92bd99ab58d05f4a39\"",
+      "bytes": 1863484
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/0.0.6",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/0.0.6",
+      "sha256": "27ad45b4d2de7ffde6deeba9207f53b4343c87a2d14a5f29e5fc8eb021766a2b",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:08.896803+00:00",
+      "etag": "\"833741b11ecc4681da40d267ec242ec6\"",
+      "bytes": 1548023
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/0.1.4",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/0.1.4",
+      "sha256": "90455357a43395a6396eaa4e37c1a59a9b0e89a26b587542e87e19e72e824825",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.033289+00:00",
+      "etag": "\"ce385ecbe841dcfb25d9b625c97df523\"",
+      "bytes": 2533767
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/0.1.5",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/80m_above_ground/VGRD/80m_above_ground/VGRD/0.1.5",
+      "sha256": "5617a7ec98a822c13fa99649180c9d1da961b7c75eaf3dd75bd455e1c8ca615a",
+      "last_modified_utc": "2026-11-15T08:16:26+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.191291+00:00",
+      "etag": "\"d238eb59e78fd0d8daacc1e73cb07460\"",
+      "bytes": 1956999
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/forecast_reference_time/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/forecast_reference_time/.zarray",
+      "sha256": "d7f46c9be805177638beaf188a77ae0d53d133c99502add5a9d462d6bb744ca5",
+      "last_modified_utc": "2026-11-15T08:16:51+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.247494+00:00",
+      "etag": "\"d1e32357f3ae324fb2f6079db802e43b\"",
+      "bytes": 167
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/forecast_reference_time/0",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/forecast_reference_time/0",
+      "sha256": "860adf9a8fc719f6cd567a6096dfaa3ba559b8c153bf023eb5346390a5958745",
+      "last_modified_utc": "2026-11-15T08:16:51+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.295826+00:00",
+      "etag": "\"d502b4ced1feba48d40fd169756834a5\"",
+      "bytes": 8
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/time/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/time/.zarray",
+      "sha256": "25f60bf1b74200f75bc62507d496c219e713f24373bd56bfcd7d3a75ab285332",
+      "last_modified_utc": "2026-11-15T08:16:51+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.337474+00:00",
+      "etag": "\"3c1af9131a568e74de226e7286f00970\"",
+      "bytes": 315
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/time/0",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/time/0",
+      "sha256": "45cb229627a2f1573c9dd7983f2c8f3a89a3e5f9ba5c8ed896a813d40dadca7b",
+      "last_modified_utc": "2026-11-15T08:16:51+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.374781+00:00",
+      "etag": "\"2d6faaf540023cef083afbe597cc62f0\"",
+      "bytes": 108
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/forecast_reference_time/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/forecast_reference_time/.zattrs",
+      "sha256": "2ca39ddcde895d87b3cbcf334020bb4b183b2522abe6594a5be2df3454c40867",
+      "last_modified_utc": "2026-11-15T08:16:51+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.418971+00:00",
+      "etag": "\"4c2b748a39865057fb06cdc1f0276017\"",
+      "bytes": 147
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/time/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/time/.zattrs",
+      "sha256": "e11acf6a622667229589d5468f5f9e0106cfd7af691f0ceca9e72f9daf619d1c",
+      "last_modified_utc": "2026-11-15T08:16:51+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.478424+00:00",
+      "etag": "\"a9e3e3f782ee9f7bf9529d23a9cfc27a\"",
+      "bytes": 144
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/.zarray",
+      "sha256": "6b7d687ad220982a3cb163ddbb6603ec2e3d0dab1e9cc16cc5a5f5309ccd29ae",
+      "last_modified_utc": "2026-11-15T08:16:50+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.520443+00:00",
+      "etag": "\"6796310d1385bdbacec0f4e5664fc9b7\"",
+      "bytes": 371
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/.zattrs",
+      "sha256": "49454877b744777068714054ba7519ed3958289de34c0538b459fa72df887744",
+      "last_modified_utc": "2026-11-15T08:16:50+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.565653+00:00",
+      "etag": "\"4000407df57bb41ec6e1054c38d27b89\"",
+      "bytes": 296
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/0.2.5",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/0.2.5",
+      "sha256": "9901df1ca7903f1fef793374ae59379536875d6135abcc5070779421a0ce6e4b",
+      "last_modified_utc": "2026-11-15T08:16:50+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.618968+00:00",
+      "etag": "\"ac49842e035ce0b60cf546281ed8655b\"",
+      "bytes": 190680
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/0.0.6",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/0.0.6",
+      "sha256": "39942dd82eb2a928f2bc30aeb47d21a078869e43d702631c1d5b9c1ff3427191",
+      "last_modified_utc": "2026-11-15T08:16:50+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.727277+00:00",
+      "etag": "\"325779da76cc171e489a9338582d99ef\"",
+      "bytes": 886489
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/0.1.4",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/0.1.4",
+      "sha256": "89d9d5e0b27aea682652317f260353158f07b3161444f49b59173fa79b0c40d5",
+      "last_modified_utc": "2026-11-15T08:16:50+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.812151+00:00",
+      "etag": "\"8e8512793959eff4e29918f749f99fb1\"",
+      "bytes": 748957
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/0.1.5",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/entire_atmosphere/TCDC/entire_atmosphere/TCDC/0.1.5",
+      "sha256": "126b4ae4db420eaea00dfabfa671bbdc72b94f4e47ebac92d62f500c7abf879f",
+      "last_modified_utc": "2026-11-15T08:16:50+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:09.890341+00:00",
+      "etag": "\"40a9af3e67ade89f3872541d05115567\"",
+      "bytes": 473596
+    }
+  ],
+  "notes": "Wind speed derived from archived U/V; cloud units from NOAA inventory. No observed weather or zero-filled solar radiation."
+}

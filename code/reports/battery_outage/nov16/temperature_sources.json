@@ -1,0 +1,108 @@
+{
+  "delivery_date": "2026-11-16",
+  "issue_at_utc": "2026-11-15 15:00:00+00:00",
+  "cycle_utc": "2026-11-15 06:00:00+00:00",
+  "available_at_utc": "2026-11-15 09:00:00+00:00",
+  "objects": [
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/forecast_reference_time/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/forecast_reference_time/.zarray",
+      "sha256": "d7f46c9be805177638beaf188a77ae0d53d133c99502add5a9d462d6bb744ca5",
+      "last_modified_utc": "2026-11-15T08:16:06+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.227127+00:00",
+      "etag": "\"d1e32357f3ae324fb2f6079db802e43b\"",
+      "bytes": 167
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/forecast_reference_time/0",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/forecast_reference_time/0",
+      "sha256": "860adf9a8fc719f6cd567a6096dfaa3ba559b8c153bf023eb5346390a5958745",
+      "last_modified_utc": "2026-11-15T08:16:06+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.281869+00:00",
+      "etag": "\"d502b4ced1feba48d40fd169756834a5\"",
+      "bytes": 8
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/forecast_reference_time/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/forecast_reference_time/.zattrs",
+      "sha256": "2ca39ddcde895d87b3cbcf334020bb4b183b2522abe6594a5be2df3454c40867",
+      "last_modified_utc": "2026-11-15T08:16:06+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.317996+00:00",
+      "etag": "\"4c2b748a39865057fb06cdc1f0276017\"",
+      "bytes": 147
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/time/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/time/.zarray",
+      "sha256": "25f60bf1b74200f75bc62507d496c219e713f24373bd56bfcd7d3a75ab285332",
+      "last_modified_utc": "2026-11-15T08:16:06+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.362550+00:00",
+      "etag": "\"3c1af9131a568e74de226e7286f00970\"",
+      "bytes": 315
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/time/0",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/time/0",
+      "sha256": "45cb229627a2f1573c9dd7983f2c8f3a89a3e5f9ba5c8ed896a813d40dadca7b",
+      "last_modified_utc": "2026-11-15T08:16:06+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.413134+00:00",
+      "etag": "\"2d6faaf540023cef083afbe597cc62f0\"",
+      "bytes": 108
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/time/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/time/.zattrs",
+      "sha256": "e11acf6a622667229589d5468f5f9e0106cfd7af691f0ceca9e72f9daf619d1c",
+      "last_modified_utc": "2026-11-15T08:16:06+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.451848+00:00",
+      "etag": "\"a9e3e3f782ee9f7bf9529d23a9cfc27a\"",
+      "bytes": 144
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/.zarray",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/.zarray",
+      "sha256": "6b7d687ad220982a3cb163ddbb6603ec2e3d0dab1e9cc16cc5a5f5309ccd29ae",
+      "last_modified_utc": "2026-11-15T08:16:05+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.512289+00:00",
+      "etag": "\"6796310d1385bdbacec0f4e5664fc9b7\"",
+      "bytes": 371
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/.zattrs",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/.zattrs",
+      "sha256": "2aca811c4015bb4e6edead9bb7def36067c6088f718fc4dad126212ce2a9d714",
+      "last_modified_utc": "2026-11-15T08:16:05+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.547464+00:00",
+      "etag": "\"53b65e4491b08e6a966960deab8cf29c\"",
+      "bytes": 311
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/0.2.6",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/0.2.6",
+      "sha256": "056ec51e78e834c52fd683cc3a65086e978ef8815dd00b23f212a2eea71f4b57",
+      "last_modified_utc": "2026-11-15T08:16:05+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.736419+00:00",
+      "etag": "\"31f10d38e6bcd2589823c9af6e5d32d6\"",
+      "bytes": 1298074
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/0.1.6",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/0.1.6",
+      "sha256": "bb7d0670dbd0f1a24e2cccf3fa51d3031c117ca41dd8eea42ef68d6cb4d98be1",
+      "last_modified_utc": "2026-11-15T08:16:05+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.857290+00:00",
+      "etag": "\"2aadf0091acfb93310c3cb37d8f03245\"",
+      "bytes": 1146369
+    },
+    {
+      "key": "sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/0.1.5",
+      "url": "https://hrrrzarr.s3.amazonaws.com/sfc/20261115/20261115_06z_fcst.zarr/2m_above_ground/TMP/2m_above_ground/TMP/0.1.5",
+      "sha256": "c455046e7c7cee11e64def7e12841c0fabed4df5d95d33e0911623a264dba98b",
+      "last_modified_utc": "2026-11-15T08:16:05+00:00",
+      "retrieved_at_utc": "2026-11-16T03:58:06.956018+00:00",
+      "etag": "\"2f5676034536d86dc621a09ae47a3987\"",
+      "bytes": 1260831
+    }
+  ],
+  "timing_note": "Conservative max of each current archived object's original Last-Modified and cycle+3h; retrieval is separate. Not a claim to know first publication or every historical revision."
+}
