@@ -1,5 +1,9 @@
 # ERCOT model runs and files
 
+## Final research and trading handoff
+
+See the [project research paper](../final_project/FINAL_PROJECT_REPORT.md), [offline HTML](../final_project/FINAL_PROJECT_REPORT.html), and [frozen strategy inputs → models → outputs](trading_strategies/README.md). The new handoff compares Random Forest, XGBoost and the recent-median sell rule under the same account assumptions, preserves neural/statistical challengers, and records jump-risk sizing fits. Historical simulations are not live trades or a certified executed-contract backtest.
+
 These workflows predict North Hub wholesale electricity prices. A model’s issue time is the time at which its inputs must be available. Delivery is the period whose price we predict. The hourly and quarter-hour workflows have different cutoffs and targets.
 
 ## 15-minute real-time settlement price

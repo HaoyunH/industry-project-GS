@@ -2,6 +2,8 @@
 
 Research on North Hub electricity prices, regional load forecasts, supply buffers, and evening price errors. Real-time (RT) prices are the primary target; day-ahead (DA) prices are retained as an explicitly labeled historical research reference.
 
+**Final project handoff:** [research paper (offline HTML)](code/reports/final_project/FINAL_PROJECT_REPORT.html), [paper source](code/reports/final_project/FINAL_PROJECT_REPORT.md), and [frozen next-day trading strategies with model explainers](code/reports/model_orchestrations/trading_strategies/README.md). This includes matched strategy/median comparisons, mathematical position sizing, original experiment scopes, SHAP limitations and saved evidence. Trading results are historical auction simulations; no live trading or executable futures profitability is established.
+
 This repository includes source code, supplied and collected data, fitted models, saved predictions, evaluation tables, and weekly HTML presentations.
 
 ## Start here
