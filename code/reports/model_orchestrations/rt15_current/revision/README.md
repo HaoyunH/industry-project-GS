@@ -1,0 +1,7 @@
+# ERCOT outlook revision rules
+
+**Inputs → rule → output.** Match two original statewide and North Hub ERCOT outlook pairs from different runs for the same target quarter. Each pair must cover all three five-minute delivery points and both reports must have published before the cutoff. When the model's statewide component is at least $200/MWh and both the newer statewide energy outlook and the North Hub local outlook spread have fallen, add half of each downward revision to the corresponding baseline component. A positive or missing revision leaves the baseline unchanged. The replay separately tests the two plausible reliability-adder conventions for raw North Hub outlooks.
+
+The one-report fallback moves halfway toward the outlook only when both components are below the baseline. It helped the first post-spike quarter and hurt onset. Treat it as experimental.
+
+On the November 11 reversal the two-report rule reduced LightGBM's **$624.14** to **$440.28/MWh**, and LSTM's **$619.25** to **$435.39**, versus **$270.30** settled. Of 382 matched quarters, 380 had two usable pairs with a four-minute publication buffer. One had two under a five-minute buffer and the reversal correction did not fire. One previously inspected event provided the improvement. Actual retrieval latency was not verified. This adjustment stays separate from the frozen model CSV inference. [Rule and cutoff code](../../../../powerforecast/rt15_two_part_revision.py) · [Matched metrics](../results/revisions.csv)

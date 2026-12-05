@@ -1,0 +1,12 @@
+{
+  "models": 33,
+  "sizing_scenarios": 1188,
+  "tests_passed": 16,
+  "checked": [
+    "unique scenario keys",
+    "past-only risk clocks in LSTM sizing ledger",
+    "daily and total reserve caps in LSTM sizing ledger",
+    "unidentifiable battery rating flagged"
+  ],
+  "limitations": "These checks do not prove historical source vintages, executable quotes, margin sufficiency, or independent profitability."
+}

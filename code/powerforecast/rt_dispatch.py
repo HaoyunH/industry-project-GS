@@ -31,7 +31,8 @@ def time_utc(value, flag):
     return pd.Timestamp(value).tz_localize(TZ, ambiguous=flag == "N").tz_convert("UTC")
 
 
-def fetch_reports(cache, product, fetch=True):
+def fetch_reports(cache, product, fetch=True, *, start=TRAIN_START, end=END, rtd_history=1,
+                  skip_expired=False):
     listing = cache / f"{product}_listing.json"
     if not listing.exists() and fetch:
         code = {"sced": 12300, "rtd": 13073}[product]
@@ -44,14 +45,27 @@ def fetch_reports(cache, product, fetch=True):
     csv_docs = [row for row in documents if row["FriendlyName"].endswith("_csv")]
     table = pd.DataFrame(csv_docs).assign(
         published=lambda f: pd.to_datetime(f.PublishDate, utc=True)).sort_values("published")
-    issues = pd.date_range(TRAIN_START, END, freq=QUARTER, inclusive="left")
+    issues = pd.date_range(start, end, freq=QUARTER, inclusive="left")
     latest = pd.DatetimeIndex(table.published).searchsorted(issues, side="right") - 1
     if latest.min() < 2:
         raise ValueError("Listing lacks pre-issue reports")
-    indices = latest if product == "rtd" else np.unique(np.concatenate([latest - i for i in range(3)]))
+    width = rtd_history if product == "rtd" else 3
+    if not 1 <= width <= 3:
+        raise ValueError("Collect between one and three dispatch vintages")
+    indices = np.unique(np.concatenate([latest - i for i in range(width)]))
     docs = table.iloc[np.unique(indices)].to_dict("records")
     raw = cache / product
     raw.mkdir(exist_ok=True)
+    if skip_expired:
+        now = pd.Timestamp.now(tz="UTC")
+        expired = [doc for doc in docs if pd.Timestamp(doc["ExpiredDate"]) <= now
+                   and not (raw / f"{doc['DocID']}.zip").exists()]
+        omitted = {doc["DocID"] for doc in expired}
+        if omitted:
+            docs = [doc for doc in docs if doc["DocID"] not in omitted]
+            pd.DataFrame(expired)[["DocID", "PublishDate", "ExpiredDate"]].to_csv(
+                cache / f"{product}_expired_unavailable.csv", index=False)
+        print(f"{len(omitted)} expired and unavailable documents", flush=True)
     print(product, len(docs), "original documents", flush=True)
 
     def read(doc):
@@ -96,7 +110,7 @@ def fetch_reports(cache, product, fetch=True):
     result.to_parquet(cache / f"{product}_north.parquet", index=False)
 
 
-def features(settlements, sced, rtd):
+def features(settlements, sced, rtd, *, start=TRAIN_START, end=END):
     raw = settlements.sort_values(["delivery_start_utc", "published_at_utc"]).drop_duplicates(
         "delivery_start_utc").set_index("delivery_start_utc")
     sced = sced.sort_values("published").drop_duplicates("run", keep="first")
@@ -106,7 +120,7 @@ def features(settlements, sced, rtd):
     publications = pd.DatetimeIndex(list(forecasts))
     sced_publications = pd.DatetimeIndex(sced.published)
     rows = []
-    for issue in pd.date_range(TRAIN_START, END, freq=QUARTER, inclusive="left"):
+    for issue in pd.date_range(start, end, freq=QUARTER, inclusive="left"):
         index = publications.searchsorted(issue, side="right") - 1
         s_index = sced_publications.searchsorted(issue, side="right") - 1
         eligible = raw.loc[(raw.published_at_utc <= issue) & (raw.index < issue)]

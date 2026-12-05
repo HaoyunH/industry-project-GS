@@ -72,4 +72,6 @@ for day,n in [("2025-03-09",23),("2025-11-02",25)]:
     unknown,_,_,_=panels(f,list(x),np.zeros(width),np.ones(width))
     np.testing.assert_array_equal(a,unknown)
 """
-    subprocess.run([sys.executable,"-c",script],check=True,capture_output=True,text=True)
+    from pathlib import Path
+    subprocess.run([sys.executable,"-c",script],check=True,capture_output=True,text=True,
+                   cwd=Path(__file__).resolve().parents[1])

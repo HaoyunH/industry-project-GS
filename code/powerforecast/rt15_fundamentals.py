@@ -57,7 +57,7 @@ def download(doc_id, folder=None):
     return blob
 
 
-def normalize(product, blob, doc):
+def normalize(product, blob, doc, extra_columns=None):
     _, dates, hours, value = PRODUCTS[product]
     raw = read_payload(blob)
     if product == "load":
@@ -74,6 +74,8 @@ def normalize(product, blob, doc):
     panel = pd.DataFrame({"delivery_hour": times, "posted": posted, "doc_id": doc["DocID"],
                           "sha256": hashlib.sha256(blob).hexdigest(),
                           "value": pd.to_numeric(raw[value]).to_numpy()})
+    for name, column in (extra_columns or {}).items():
+        panel[name] = pd.to_numeric(raw[column], errors="coerce").to_numpy()
     # Retain same-hour and future forecasts. Actual generation columns in
     # renewable reports are deliberately unread.
     panel = panel.loc[panel.delivery_hour.ge(posted.floor("h")) & np.isfinite(panel.value)]
@@ -82,7 +84,7 @@ def normalize(product, blob, doc):
     return panel
 
 
-def align(frame, records, product):
+def align(frame, records, product, *, max_age=pd.Timedelta(hours=3)):
     x = frame.copy()
     x["delivery_hour"] = x.issue_at_utc.dt.floor("h")
     x["issue_at_utc"] = x.issue_at_utc.astype("datetime64[ns, UTC]")
@@ -94,7 +96,7 @@ def align(frame, records, product):
     right["delivery_hour"] = right.delivery_hour.astype(x.delivery_hour.dtype)
     result = pd.merge_asof(x.sort_values("issue_at_utc"), right.sort_values(name),
                            left_on="issue_at_utc", right_on=name, by="delivery_hour",
-                           direction="backward", tolerance=pd.Timedelta(hours=3))
+                           direction="backward", tolerance=max_age)
     return result.drop(columns="delivery_hour")
 
 

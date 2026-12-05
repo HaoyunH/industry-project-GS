@@ -1,0 +1,1042 @@
+[
+  {
+    "path": "code/reports/final_project/EVIDENCE_REGISTER.md",
+    "bytes": 18157,
+    "sha256": "58ca424aca6fd795910d38b9493877599901f61348873817fb0fad1ccb7d006a"
+  },
+  {
+    "path": "code/reports/final_project/FINAL_PROJECT_REPORT.html",
+    "bytes": 621439,
+    "sha256": "d3e536303c7c33cf297d8872cc124a7e106df39751b8bde84ae68db3fdd3e7d0"
+  },
+  {
+    "path": "code/reports/final_project/FINAL_PROJECT_REPORT.md",
+    "bytes": 52497,
+    "sha256": "810157e0ed7e56615cc1b8dce163848c7ee3df6571063da33327f866acafbf62"
+  },
+  {
+    "path": "code/reports/final_project/HANDOFF_CONTEXT.md",
+    "bytes": 2659,
+    "sha256": "e16d4885b591407b718431bbe7033f6e1a3a8c274fb42f13c9b38e79becdf65a"
+  },
+  {
+    "path": "code/reports/final_project/MATHEMATICAL_SIZING_REPORT.html",
+    "bytes": 262435,
+    "sha256": "006ab8a120ebf650054e6e141378a5cf3c7bd41e497c574a25c33d17e28fe323"
+  },
+  {
+    "path": "code/reports/final_project/evidence/000_metrics.csv",
+    "bytes": 2940,
+    "sha256": "a3d9b1580960f63ccdcd72971bd57de1c5a22650227f72b470106ad8abef0383"
+  },
+  {
+    "path": "code/reports/final_project/evidence/001_metrics.csv",
+    "bytes": 15747,
+    "sha256": "8e8418e9cf8057248ff355abea20f0fd8925a5be222ff3a57a91ad5fcb55e601"
+  },
+  {
+    "path": "code/reports/final_project/evidence/002_event_scores.csv",
+    "bytes": 455236,
+    "sha256": "5f0c943561695fcd672fa035078a61dbd2486fd085a6f4bde7dfd757c433fa9c"
+  },
+  {
+    "path": "code/reports/final_project/evidence/003_baseline_metrics.csv",
+    "bytes": 7961,
+    "sha256": "487fa944bcbfdacbe013fbd2870d2a5ec877b62350d504a16739a6481dbedd06"
+  },
+  {
+    "path": "code/reports/final_project/evidence/004_comparison.csv",
+    "bytes": 22554,
+    "sha256": "a0b8773e93fa5a4a82b4b0c2704849eebfb0a1f567ea51d1bce1989e4096c33c"
+  },
+  {
+    "path": "code/reports/final_project/evidence/005_metrics.csv",
+    "bytes": 27534,
+    "sha256": "f8d9adf86419e5f37de4d96cfaaa27bae59d659202c5ed30cbbef65c46bd648e"
+  },
+  {
+    "path": "code/reports/final_project/evidence/006_metrics.csv",
+    "bytes": 4179,
+    "sha256": "5fddb4a06256bbb65f3f95a2677dd04303861789318309c85e678aae4afa5b91"
+  },
+  {
+    "path": "code/reports/final_project/evidence/007_fixed_rule_metrics.csv",
+    "bytes": 479,
+    "sha256": "938dbe1fc1b97c227b413366e97a8543531adc0bff5ce32613f8ec592b3e7d92"
+  },
+  {
+    "path": "code/reports/final_project/evidence/008_metrics.csv",
+    "bytes": 588,
+    "sha256": "03369978df1bfb4dc0fcd6260abc3a6a19eeac00632d0de1d8abe5f3f47fb213"
+  },
+  {
+    "path": "code/reports/final_project/evidence/009_metrics.csv",
+    "bytes": 35619,
+    "sha256": "368abfad969d6e0c37b259f0a37819736e31576d6dfa860c11409b171b5da488"
+  },
+  {
+    "path": "code/reports/final_project/evidence/010_metrics.csv",
+    "bytes": 1337,
+    "sha256": "d732b1f0b2f104e9ba77e5d13d5a8df4fa1e259397c1a73d9d99414c60268944"
+  },
+  {
+    "path": "code/reports/final_project/evidence/011_metrics.csv",
+    "bytes": 5912,
+    "sha256": "2a2035c9d03a519a63d2c45ce15e7637dd6a511814359d5743e5ff2dc3566e09"
+  },
+  {
+    "path": "code/reports/final_project/evidence/012_metrics.csv",
+    "bytes": 3459,
+    "sha256": "871346030a62bba652cf42dfaec20e24468a0d5df875727701179d901450606a"
+  },
+  {
+    "path": "code/reports/final_project/evidence/013_hourly_metrics.csv",
+    "bytes": 12795,
+    "sha256": "439b3193dc3606093d2aa004b92e3169567f52a13aaec2cb40ab170b42445a15"
+  },
+  {
+    "path": "code/reports/final_project/evidence/014_operating_metrics.csv",
+    "bytes": 2809,
+    "sha256": "bf5dee77cf23eab4c1c68c97dc6198259c9216a0f23fbc130f8be07f3621f2db"
+  },
+  {
+    "path": "code/reports/final_project/evidence/015_quarter_metrics.csv",
+    "bytes": 1855,
+    "sha256": "8e2c769bdd21594e93c9cccedca9d5f2c65c6c703b14861a3b5f46cd3087f645"
+  },
+  {
+    "path": "code/reports/final_project/evidence/016_metrics.csv",
+    "bytes": 11471,
+    "sha256": "f2edd26178820ade726ac7d6f7d92bfbfe05fd0866766f663e7c382e47255afd"
+  },
+  {
+    "path": "code/reports/final_project/evidence/017_metrics.csv",
+    "bytes": 1782,
+    "sha256": "4aaa4af405ab591fee376450ecebc11e5713df2c1bb6b6b05b330c04e9902145"
+  },
+  {
+    "path": "code/reports/final_project/evidence/018_metrics.csv",
+    "bytes": 3860,
+    "sha256": "b275cedecf78531c777feb729fc577fbf5c088c80f678c9e5bc149019500a082"
+  },
+  {
+    "path": "code/reports/final_project/evidence/019_component_metrics.csv",
+    "bytes": 862,
+    "sha256": "941abcfeebfb914dfdefc2bb95fdb15d9bfca760e8b79081eb10a9883ceecf30"
+  },
+  {
+    "path": "code/reports/final_project/evidence/020_comparison.csv",
+    "bytes": 20516,
+    "sha256": "5deea799a4e2f9cc220ca42566c989d128aa192e2e72d1034a790b8afbe89145"
+  },
+  {
+    "path": "code/reports/final_project/evidence/021_final2026_metrics.csv",
+    "bytes": 1242,
+    "sha256": "0dcade0a204419adc5249a4799a2e114d67efbd4fb33319d482d35df38cfa517"
+  },
+  {
+    "path": "code/reports/final_project/evidence/022_metrics.csv",
+    "bytes": 2309,
+    "sha256": "231b4f72123399e6f10d0338edccd757b5f2b76ee7f3bfa98c7a3b3edc6c06c6"
+  },
+  {
+    "path": "code/reports/final_project/evidence/023_neural_metrics.csv",
+    "bytes": 543,
+    "sha256": "1d52333124da90d642f97f055b2fb1edcd6151c0e92449847daa17ae6a9df285"
+  },
+  {
+    "path": "code/reports/final_project/evidence/024_load_metrics.csv",
+    "bytes": 5408,
+    "sha256": "f04cf729368333fbce5d215fa9c02c7fe6f227bd4e61be9f30d65ff922cf7400"
+  },
+  {
+    "path": "code/reports/final_project/evidence/025_metrics.csv",
+    "bytes": 2682,
+    "sha256": "c18e6fa3f898b0f61d624fc26816966668379df64e757f6d5b12c087e952a59f"
+  },
+  {
+    "path": "code/reports/final_project/evidence/026_final2026_metrics.csv",
+    "bytes": 1232,
+    "sha256": "a98316962544d33babe526956aaff60337c2b9689866d4aefe6581451d3540b0"
+  },
+  {
+    "path": "code/reports/final_project/evidence/027_metrics.csv",
+    "bytes": 2327,
+    "sha256": "8434d04552e034e683aee9b82b1e4b2073b7fafc67c1d598a1203dee332cb3d5"
+  },
+  {
+    "path": "code/reports/final_project/evidence/028_neural_metrics.csv",
+    "bytes": 534,
+    "sha256": "0a3a9f8cdb6291985170518208a8ddb8c7c757a1cd8e283333273ee429aded0b"
+  },
+  {
+    "path": "code/reports/final_project/evidence/029_metrics.csv",
+    "bytes": 2628,
+    "sha256": "6f40400bcd05d74935dff43d647b6dccdbe744719bb2b03ee6ca9a98d57d57ac"
+  },
+  {
+    "path": "code/reports/final_project/evidence/030_metrics.csv",
+    "bytes": 537,
+    "sha256": "72bcf525ef415e149eb3780543ba4a45577f89e6731b168c3d4217a59bf9f8f9"
+  },
+  {
+    "path": "code/reports/final_project/evidence/031_metrics.csv",
+    "bytes": 2713,
+    "sha256": "d3b683c20b5460da431a2033da7d382002afa4e61db183d6be1fc40be1631b57"
+  },
+  {
+    "path": "code/reports/final_project/evidence/032_metrics.csv",
+    "bytes": 2708,
+    "sha256": "f788a3636d1d96ca3f0b5b63fb82bb125fdacd10528ca35512e6e24644adf053"
+  },
+  {
+    "path": "code/reports/final_project/evidence/033_metrics.csv",
+    "bytes": 9025,
+    "sha256": "4be53ef61f80c15d889e1893643a3d46c9f38e8fbb0d5c9a5da86680e26d37fa"
+  },
+  {
+    "path": "code/reports/final_project/evidence/034_risk_budget_metrics.csv",
+    "bytes": 7457,
+    "sha256": "3608931f795caafbfab96dfe3c52f4a69d921d95050811c89aeb9033c853532f"
+  },
+  {
+    "path": "code/reports/final_project/evidence/035_event_phase_metrics.csv",
+    "bytes": 14622,
+    "sha256": "6ca715d9499e967814f20ab8412d24181869fa6c45152941ebf43c401c986030"
+  },
+  {
+    "path": "code/reports/final_project/evidence/036_metrics.csv",
+    "bytes": 7105,
+    "sha256": "c1a6f460ad4ea1c7a6bb050eb04734594c0e70106307a2c3ac06fee997ca7158"
+  },
+  {
+    "path": "code/reports/final_project/evidence/037_metrics.csv",
+    "bytes": 7567,
+    "sha256": "e39396bf517e1a716e8c2e2e02aa57844221c8f641819fbcbd97a87f86cd8677"
+  },
+  {
+    "path": "code/reports/final_project/evidence/038_metrics.csv",
+    "bytes": 8822,
+    "sha256": "624db9d4ffd494d026336fefda1ffec7dc16fe83632e824c1406b5c695c72d35"
+  },
+  {
+    "path": "code/reports/final_project/evidence/039_metrics.csv",
+    "bytes": 4461,
+    "sha256": "87580d8323f0856cf8e827db93416accca5422d5f72f6a5230ea5e411147f231"
+  },
+  {
+    "path": "code/reports/final_project/evidence/040_metrics.csv",
+    "bytes": 23280,
+    "sha256": "533fb86cbf07d0e3a99d919eeaf90664090fe3af45940df93487e66605b1fa0b"
+  },
+  {
+    "path": "code/reports/final_project/evidence/041_metrics.csv",
+    "bytes": 16794,
+    "sha256": "c72a60d9ee2a2f2c20a5b8c0ddf9e5f66337e2455eddb47b4a3c5bbb4ba27e98"
+  },
+  {
+    "path": "code/reports/final_project/evidence/042_metrics.csv",
+    "bytes": 4478,
+    "sha256": "271861c60ddef8d14c066bb5eebfd8f6e401592e8a3b81c97a8e4b6fb759078c"
+  },
+  {
+    "path": "code/reports/final_project/evidence/043_metrics.csv",
+    "bytes": 164338,
+    "sha256": "1751a2ad9ce70ea84cf1962264da5f621196ab5500f43bce1c758e1165a1dc4d"
+  },
+  {
+    "path": "code/reports/final_project/evidence/044_metrics.csv",
+    "bytes": 6005,
+    "sha256": "9e415e533b64006e49338b3bfeb8eedefaa7bb5dc28aec571e5bbdf68cdcdf14"
+  },
+  {
+    "path": "code/reports/final_project/evidence/045_metrics.csv",
+    "bytes": 9464,
+    "sha256": "3604e1399b4e5416f1bc73c83a02d511bfdabdeb65609498991c8e9d8b6680ba"
+  },
+  {
+    "path": "code/reports/final_project/evidence/046_pooled_metrics.csv",
+    "bytes": 4746,
+    "sha256": "035556d1524317f3498481856bdf6323742d7ca9faadf18bf82937c161d8454f"
+  },
+  {
+    "path": "code/reports/final_project/evidence/047_point_scores.csv",
+    "bytes": 3463,
+    "sha256": "5d997045e2c4a70abd0970bd25c550d789680b56d68eae34feb31b19a304d62f"
+  },
+  {
+    "path": "code/reports/final_project/evidence/048_metrics.csv",
+    "bytes": 26806,
+    "sha256": "5e7b9bc2791ccbdd8f237b0c82ce2b7e0f7480e73236db0c844f68da43c26a41"
+  },
+  {
+    "path": "code/reports/final_project/evidence/049_metrics.csv",
+    "bytes": 16501,
+    "sha256": "0543c5ad65c5eeecc29301dab17bac2f08db389cb7eaddc5d1ad6456b7821b3f"
+  },
+  {
+    "path": "code/reports/final_project/evidence/050_metrics.csv",
+    "bytes": 9373,
+    "sha256": "630f74d478afbb1fa511659f73b910e52ae315bd04a921729d64875497f39e3f"
+  },
+  {
+    "path": "code/reports/final_project/evidence/051_metrics.csv",
+    "bytes": 34575,
+    "sha256": "c28348846c64d4103e7c89f8e6e784e48a1d10a1ecd6af6a876a5898744da15a"
+  },
+  {
+    "path": "code/reports/final_project/evidence/052_pooled_metrics.csv",
+    "bytes": 7620,
+    "sha256": "1d637e1811c3a55b947f165a3e76f3bfc7f6dab2e235adca6232c079b7c985f5"
+  },
+  {
+    "path": "code/reports/final_project/evidence/053_prospective_metrics.csv",
+    "bytes": 684,
+    "sha256": "c160b0a1f293058c2ba51ca27770841526d33716a7bb5033f172dc41abed5732"
+  },
+  {
+    "path": "code/reports/final_project/evidence/054_metrics.csv",
+    "bytes": 17801,
+    "sha256": "5d270a27a0f84c501079cb6d0018586d52396a51234f8a0a35105acaedd40fd8"
+  },
+  {
+    "path": "code/reports/final_project/evidence/055_metrics.csv",
+    "bytes": 6292,
+    "sha256": "db97b564242686af64dc781a7456578f135da5d42e2bb6e494e65d4daced6ddd"
+  },
+  {
+    "path": "code/reports/final_project/evidence/056_prospective_metrics.csv",
+    "bytes": 1585,
+    "sha256": "c0203abc76c882f9329641fcbe139cbe9291d2e0798a7b6c407231be68446a14"
+  },
+  {
+    "path": "code/reports/final_project/evidence/057_metrics.csv",
+    "bytes": 21073,
+    "sha256": "8b9a2ca608ab5adcf8a09596704a496e21f5ea87c81a4ad4065e5a1a3801d8a6"
+  },
+  {
+    "path": "code/reports/final_project/evidence/058_metrics.csv",
+    "bytes": 32637,
+    "sha256": "270c5f3517e38eb188bd682407821e600133ccbcc2ec5686c3ad77449fd00a36"
+  },
+  {
+    "path": "code/reports/final_project/evidence/059_metrics.csv",
+    "bytes": 5339,
+    "sha256": "91da1b2033505fd925cc1c51f58704e4ab26d18c99d3792e8dbe7673a6457282"
+  },
+  {
+    "path": "code/reports/final_project/evidence/060_metrics.csv",
+    "bytes": 430,
+    "sha256": "f25d7bfa02e4534e8abba0c2f3b1f8adcd5127dabaf4cfe740f7a1417d101d6a"
+  },
+  {
+    "path": "code/reports/final_project/evidence/061_metrics.csv",
+    "bytes": 708,
+    "sha256": "0304f6bfb2a4afe04cf02d8839a9527924d71718c9c2a0b56799fc56e5d270ac"
+  },
+  {
+    "path": "code/reports/final_project/evidence/062_metrics.csv",
+    "bytes": 3459,
+    "sha256": "1ac1ec1d81e98580b5e46aef6864b5ec980e3e97d6b970a76c972dc2c033d21d"
+  },
+  {
+    "path": "code/reports/final_project/evidence/063_metrics.csv",
+    "bytes": 108680,
+    "sha256": "58be374dee6bc992d7093220e97a47ed879f03bda89e2839039d00c7cfda8dc9"
+  },
+  {
+    "path": "code/reports/final_project/evidence/064_metrics.csv",
+    "bytes": 20477,
+    "sha256": "fcd00e06248b904504cdc74f904082341ded0d555b8b5056b3de384c3e05a97d"
+  },
+  {
+    "path": "code/reports/final_project/evidence/065_metrics.csv",
+    "bytes": 575,
+    "sha256": "bf5c79b4efc5df6c62d8a645423acdce181635beeceaf9747ea906e0e6b28041"
+  },
+  {
+    "path": "code/reports/final_project/evidence/066_metrics.csv",
+    "bytes": 10706,
+    "sha256": "44cbb19c184212bda3a0cd00b4e2261dd3c75d86c4ee47c0acc893af7c5aa064"
+  },
+  {
+    "path": "code/reports/final_project/evidence/067_metrics.csv",
+    "bytes": 1984,
+    "sha256": "d9cb010a9409119637f71b8e2698356627ba085c871719aed18f030cf97efc14"
+  },
+  {
+    "path": "code/reports/final_project/evidence/068_metrics.csv",
+    "bytes": 55223,
+    "sha256": "1fe2798a3f95adab2d66ae45b359dd16c63e8d832b5fbcb64342d55309deb7ed"
+  },
+  {
+    "path": "code/reports/final_project/evidence/069_metrics.csv",
+    "bytes": 3320,
+    "sha256": "4d31448bca9fac233eb07591f8746c22040ef54337d102572397af79590ac3a1"
+  },
+  {
+    "path": "code/reports/final_project/evidence/070_metrics.csv",
+    "bytes": 8962,
+    "sha256": "927c1cd0a248cc46e671516434e2fa94795000e072319146a029a6a9b0eb87c7"
+  },
+  {
+    "path": "code/reports/final_project/evidence/071_metrics.csv",
+    "bytes": 8974,
+    "sha256": "ac08e72d8b9e7eb617a29cf9dcdb9022d79d48c2c41210709317e372b8b4be9a"
+  },
+  {
+    "path": "code/reports/final_project/evidence/072_metrics.csv",
+    "bytes": 17578,
+    "sha256": "33e935f9902253e2afe49e1acf72b39c69b74babb634b69849acd3b262ceee9c"
+  },
+  {
+    "path": "code/reports/final_project/evidence/073_metrics.csv",
+    "bytes": 20341,
+    "sha256": "768f5721ce6277297636ef06cd5dd489ddabf0347ccc4671cda249dee8a47219"
+  },
+  {
+    "path": "code/reports/final_project/evidence/074_metrics.csv",
+    "bytes": 8274,
+    "sha256": "22a12e40dc10a9e22fc558737dd805a98456d8af637b8628e68095a5964a771f"
+  },
+  {
+    "path": "code/reports/final_project/evidence/075_frozen_challenger_metrics.csv",
+    "bytes": 1116,
+    "sha256": "98afbe68cd01ea053ecfcd1b1fa12169bdd822f0f29b5a63e35b3b96d125a5e3"
+  },
+  {
+    "path": "code/reports/final_project/evidence/076_metrics.csv",
+    "bytes": 577,
+    "sha256": "a68d7c1a95e76098112ab851454d079435a486016d01e612229df5c6c2856adf"
+  },
+  {
+    "path": "code/reports/final_project/evidence/077_metrics.csv",
+    "bytes": 28700,
+    "sha256": "9dc61d595175567caa5bbd320485a36209bf1c84f0175c8df97524e341719330"
+  },
+  {
+    "path": "code/reports/final_project/evidence/078_metrics.csv",
+    "bytes": 8044,
+    "sha256": "deee30993b999f29805236b7ac3c0aa29d846c856ef1c72138211659b09129eb"
+  },
+  {
+    "path": "code/reports/final_project/evidence/079_metrics.csv",
+    "bytes": 13338,
+    "sha256": "d5ab77ea57ffde272e200c0eeafb5c16b4095d2a3b95ffb7f62a85a897b03001"
+  },
+  {
+    "path": "code/reports/final_project/evidence/080_price_scores.csv",
+    "bytes": 778,
+    "sha256": "5370d04d5180d89dafe50985e402cdb36d47d3d04a34c8630a86303f57ed7bb6"
+  },
+  {
+    "path": "code/reports/final_project/evidence/081_metrics.csv",
+    "bytes": 11562,
+    "sha256": "7c27334bfdea04091066be47e18cf1ce75278b26d41e6ebcf17db6390065ac04"
+  },
+  {
+    "path": "code/reports/final_project/evidence/082_metrics.csv",
+    "bytes": 3963,
+    "sha256": "cccd7902062ae6ff571e20ca2030f22577f5dbc9604d3c9e0613c6e066ef72f0"
+  },
+  {
+    "path": "code/reports/final_project/evidence/083_metrics.csv",
+    "bytes": 924,
+    "sha256": "86ea9b1c22f3dfab88d0d87992b6e14c19a78f94a75f835f90626b1c35b3cea9"
+  },
+  {
+    "path": "code/reports/final_project/evidence/084_price_metrics.csv",
+    "bytes": 2265,
+    "sha256": "f790e4945ae03e8019dcff6699d1c63e93f60ada579694973954c9e84c4c88ec"
+  },
+  {
+    "path": "code/reports/final_project/evidence/085_metrics.csv",
+    "bytes": 10195,
+    "sha256": "55c6d53c0cf61198fa2a8f992a9a59ec03239231370b246c5119e347067e2966"
+  },
+  {
+    "path": "code/reports/final_project/evidence/086_metrics.csv",
+    "bytes": 10179,
+    "sha256": "247ca733fde333719b7f76cdefb87ccda2b8af82565b86ae530157867cc24cbe"
+  },
+  {
+    "path": "code/reports/final_project/evidence/087_metrics.csv",
+    "bytes": 9674,
+    "sha256": "d606b78ebedb4f8843ee62a7b0abbf729d8d17233973b59df0f93a0bee2e5fe1"
+  },
+  {
+    "path": "code/reports/final_project/evidence/088_metrics.csv",
+    "bytes": 6931,
+    "sha256": "91f6106d695ebf38d90ce8d8b12722430e8dd00e8b95f1966d5bc6d0a91c3630"
+  },
+  {
+    "path": "code/reports/final_project/evidence/089_early_latency_metrics.csv",
+    "bytes": 4758,
+    "sha256": "a908e19d2033ddd97ec6d0c00bdab08cad07fb329011674ef69370bcca9ce7a6"
+  },
+  {
+    "path": "code/reports/final_project/evidence/090_metrics.csv",
+    "bytes": 12403,
+    "sha256": "188638d1d91700a2234b8d78568cf72285dc05ad800059ac154935dd72f03bb2"
+  },
+  {
+    "path": "code/reports/final_project/evidence/091_metrics.csv",
+    "bytes": 12020,
+    "sha256": "d383f71dcdf8f98ca797475ff2e854917a2a529d44df8fe1ea47a9b86c952221"
+  },
+  {
+    "path": "code/reports/final_project/evidence/092_release_metrics.csv",
+    "bytes": 55820,
+    "sha256": "218955fb04bd628d6880bd05c09866c7daeac141f8cb3972af8d807ad9b38941"
+  },
+  {
+    "path": "code/reports/final_project/evidence/093_metrics.csv",
+    "bytes": 1846,
+    "sha256": "807584e2e4057260f753be41d17379bc8e84b18c6fb3bcffcb7893370016c90d"
+  },
+  {
+    "path": "code/reports/final_project/evidence/094_amistad_proxy_metrics.csv",
+    "bytes": 3781,
+    "sha256": "02368f7e64835e6ed3b54a5137717235eb366250d352e9f38bbfd32871b23d79"
+  },
+  {
+    "path": "code/reports/final_project/evidence/095_metrics.csv",
+    "bytes": 6027,
+    "sha256": "53b8d2cd6e7dfe67b75295b9cfd732f5339fec8a4932d73bfdbb0d3ad725a48b"
+  },
+  {
+    "path": "code/reports/final_project/evidence/096_metrics.csv",
+    "bytes": 7245,
+    "sha256": "80e331518d4a012eb098592ba866be7ce7579e3cdb99afd3e79b1f12cf99de30"
+  },
+  {
+    "path": "code/reports/final_project/evidence/097_metrics.csv",
+    "bytes": 34122,
+    "sha256": "993723d444e6a72c1b5ccdafc0045802e64343b5545dfd664fea18545f2ca562"
+  },
+  {
+    "path": "code/reports/final_project/evidence/098_metrics.csv",
+    "bytes": 24044,
+    "sha256": "a16aaa8587dc09d6fcf08ba591c7c3cfae1914b368b9069f9df713c8f455110b"
+  },
+  {
+    "path": "code/reports/final_project/evidence/099_event_metrics.csv",
+    "bytes": 2134,
+    "sha256": "8e0e166e10b8858463b19081302f400f7e0168a26f1a4d6049ab746636fbf086"
+  },
+  {
+    "path": "code/reports/final_project/evidence/100_prospective_metrics.csv",
+    "bytes": 951,
+    "sha256": "45af29b8b08c57df9ee042fbc484d9479652b32132fd3f0f671bb2870afc909b"
+  },
+  {
+    "path": "code/reports/final_project/evidence/101_metrics.csv",
+    "bytes": 2694,
+    "sha256": "9b963c6efdc2e6b6e7924af937df730a538d1528b4c0fdbcbe83e51a67f9f30b"
+  },
+  {
+    "path": "code/reports/final_project/evidence/102_submitted_prediction_metrics.csv",
+    "bytes": 149,
+    "sha256": "caf40b7ce97eaeba1bd32d1b4016aebd1f37301af981684e038dc704060c4ff2"
+  },
+  {
+    "path": "code/reports/final_project/evidence/103_metrics.csv",
+    "bytes": 1318,
+    "sha256": "2a570a5d9683bc51be46a4a4810eba6490eea620b460d78e50f85f57d0d09f56"
+  },
+  {
+    "path": "code/reports/final_project/evidence/104_metrics.csv",
+    "bytes": 6392,
+    "sha256": "1a362ca41bd70b56479fb6ebefa1c63104994df3cc85e8622ac5f33868939533"
+  },
+  {
+    "path": "code/reports/final_project/evidence/105_metrics.csv",
+    "bytes": 21521,
+    "sha256": "ecc319a47a29eeb59b1ffbab4cf6e26ff4168d5c7a723abbe0e60f13bcad67c7"
+  },
+  {
+    "path": "code/reports/final_project/evidence/106_lag1_calibration.csv",
+    "bytes": 4165,
+    "sha256": "16c1a627ae51d98cfa48868225b323f95a33eddf59ac618f8250f027f11839b6"
+  },
+  {
+    "path": "code/reports/final_project/evidence/107_lag5_calibration.csv",
+    "bytes": 4166,
+    "sha256": "4e13504ac922627f5e7f7a72f096e60e5d21e60a108499b9dad1148d2f6c5556"
+  },
+  {
+    "path": "code/reports/final_project/evidence/108_metrics.csv",
+    "bytes": 8194,
+    "sha256": "437f7c1abae432c9ab59e806cb69c6cb2369cfde68ad999fd7fc44af58fc8cb7"
+  },
+  {
+    "path": "code/reports/final_project/evidence/109_metrics.csv",
+    "bytes": 9427,
+    "sha256": "de68a33a53fadc3061c01740b031ae716e43838e83ae4fcb8c696c86c02839ba"
+  },
+  {
+    "path": "code/reports/final_project/evidence/110_metrics.csv",
+    "bytes": 4677,
+    "sha256": "bb8bad4cc415161d3b851e9ae5868a76f1dc1d726e35a10de4810b6b00f3d977"
+  },
+  {
+    "path": "code/reports/final_project/evidence/111_metrics.csv",
+    "bytes": 572,
+    "sha256": "f6a595b8b32d067d8292ba6a34060046b219b234a09a2ae7c568632e9b0e3777"
+  },
+  {
+    "path": "code/reports/final_project/evidence/112_metrics.csv",
+    "bytes": 3534,
+    "sha256": "715400d7162da60c6c0b95ccdc73b2581a7ec492fb5d9c971f8a3f880c833706"
+  },
+  {
+    "path": "code/reports/final_project/evidence/113_metrics.csv",
+    "bytes": 7081,
+    "sha256": "de9e115b64f754a220ccb7e322b2baf1432354de5af1ec389130fa6b19d7fd85"
+  },
+  {
+    "path": "code/reports/final_project/evidence/114_paper_family_metrics.csv",
+    "bytes": 2353,
+    "sha256": "d2028bcdb21e5e81425943d79478822ce696687e3926b2bf65ebaba1acd680f5"
+  },
+  {
+    "path": "code/reports/final_project/evidence/115_large_physical_move_metrics.csv",
+    "bytes": 14155,
+    "sha256": "a2c64425a6ca524629059a5c92ab36ab0eb9e9224694b2155fce94df343eaed3"
+  },
+  {
+    "path": "code/reports/final_project/evidence/116_metrics.csv",
+    "bytes": 10867,
+    "sha256": "47e95dd3a6f8ee944b2e391cecf79f06afa6fca059f69d56e973b6a8964a7afc"
+  },
+  {
+    "path": "code/reports/final_project/evidence/117_metrics.csv",
+    "bytes": 7741,
+    "sha256": "a521c1307e04395c0d51f8ae363911c2103267dd600c3ebb7d4de62a8313dcf5"
+  },
+  {
+    "path": "code/reports/final_project/evidence/118_metrics.csv",
+    "bytes": 23693,
+    "sha256": "fdd9a2e73c1ae10c2b9274627895788193d7fa47bf81bd3a708bea0e7c589977"
+  },
+  {
+    "path": "code/reports/final_project/evidence/119_metrics.csv",
+    "bytes": 12459,
+    "sha256": "6d14c27a9133326840e190d2fcf746146299684fb003c362a69270c31288b152"
+  },
+  {
+    "path": "code/reports/final_project/evidence/120_event_metrics.csv",
+    "bytes": 463,
+    "sha256": "d417ffcf5d67c82d3b683028c469c9fb5da6a320f664fe0dc06f497a9788190b"
+  },
+  {
+    "path": "code/reports/final_project/evidence/121_metrics.csv",
+    "bytes": 38759,
+    "sha256": "6bddb2b0e9efe3ac830039ea22c0aef156ba990cd239e129253b3a062c7925f1"
+  },
+  {
+    "path": "code/reports/final_project/evidence/122_metrics.csv",
+    "bytes": 24044,
+    "sha256": "7e0dc6c2eb2b78d14855d2ab328e066334c7d387127dd4a31394a8f4b0437500"
+  },
+  {
+    "path": "code/reports/final_project/evidence/123_metrics.csv",
+    "bytes": 30742,
+    "sha256": "0441b44a56f6e53b945caccc947e8cc8c62b7af1ab38cbc98f824d442b378827"
+  },
+  {
+    "path": "code/reports/final_project/evidence/124_original_release_metrics.csv",
+    "bytes": 3688,
+    "sha256": "9bb78c66785eb2c37fa5e67ab4d75b5beea349fb523315b55e6b385a09fb673e"
+  },
+  {
+    "path": "code/reports/final_project/evidence/125_event_phase_metrics.csv",
+    "bytes": 21979,
+    "sha256": "9dc2b2c806d20bf1108fd9428e158f4eab18e9e41c2a485ab1ae3e5ed4d5d4ee"
+  },
+  {
+    "path": "code/reports/final_project/evidence/126_metrics.csv",
+    "bytes": 10630,
+    "sha256": "c10eded850f90eef567b6e999a0a3b7ba03573269e0aec8e9b495f5ada05dde7"
+  },
+  {
+    "path": "code/reports/final_project/evidence/127_metrics.csv",
+    "bytes": 5543,
+    "sha256": "1da3e0149ec9afd3a63b28d42db80cedfed09901bf0695b6601b40883eb3bd36"
+  },
+  {
+    "path": "code/reports/final_project/evidence/128_metrics_by_central_hour.csv",
+    "bytes": 58347,
+    "sha256": "73747f1f1f0b1c1770a2f8d0904bfacdd7c6a2b1d7c556256ad993a69aef7909"
+  },
+  {
+    "path": "code/reports/final_project/evidence/129_metrics_by_evening.csv",
+    "bytes": 6473,
+    "sha256": "7c4b91eb413c8e10091df57df91f755932a7e31f8aac92d5a8bbe7a0b99c4680"
+  },
+  {
+    "path": "code/reports/final_project/evidence/130_tree_metrics.csv",
+    "bytes": 6248,
+    "sha256": "d740a74329d4484bf9fc450bce2a7da992c5c4b63dc737e0a8402df373637286"
+  },
+  {
+    "path": "code/reports/final_project/evidence/131_metrics.csv",
+    "bytes": 2000,
+    "sha256": "537c53d2c5de73000529d5b916b3c2a343166f2dbc87d35d0d3aa73c81e474a2"
+  },
+  {
+    "path": "code/reports/final_project/evidence/132_metrics.csv",
+    "bytes": 15348,
+    "sha256": "5a99404b3826185dd314a568e8aad207ccfce0b510c02bb69fe118b4f2b04851"
+  },
+  {
+    "path": "code/reports/final_project/evidence/133_metrics.csv",
+    "bytes": 3863,
+    "sha256": "aec2f717e043dc2b3affc5ea563196edba157c6dba107471fd7636e94358f599"
+  },
+  {
+    "path": "code/reports/final_project/evidence/134_metrics.csv",
+    "bytes": 7155,
+    "sha256": "e84f2886e288cfbb9b3168fa23fed03201c0b34a18b3e957f1ab6461f67fff18"
+  },
+  {
+    "path": "code/reports/final_project/evidence/135_metrics.csv",
+    "bytes": 8750,
+    "sha256": "d9471651da097257dd39ebf596357f8a1838d5bdaf82026b3161ab65e2ca2ead"
+  },
+  {
+    "path": "code/reports/final_project/evidence/136_prospective_metrics.csv",
+    "bytes": 872,
+    "sha256": "a656392986cba78139c8195285bbe0e8707430a1d8aaa199477ca707398c03ed"
+  },
+  {
+    "path": "code/reports/final_project/evidence/137_metrics.csv",
+    "bytes": 13124,
+    "sha256": "3b654b9d85d4b0ef9c8d3752a8f59df921ea407d898139b404d79c5cfdb1c938"
+  },
+  {
+    "path": "code/reports/final_project/evidence/138_metrics.csv",
+    "bytes": 53237,
+    "sha256": "bf8d9732bef04f73cfea5500a95db35c5dc6dff0e7b0f507e33fcfab06552be5"
+  },
+  {
+    "path": "code/reports/final_project/evidence/139_alert_metrics.csv",
+    "bytes": 996,
+    "sha256": "93409297df31b9b1088f5b2b5be172f9a29ded5c28a385470615fe3bc8b31307"
+  },
+  {
+    "path": "code/reports/final_project/evidence/140_metrics.csv",
+    "bytes": 29844,
+    "sha256": "a7a4f5c634a74ac4f94b3dda1593e7751d2540194a1accf91fe3e7349b3483fc"
+  },
+  {
+    "path": "code/reports/final_project/evidence/141_metrics.csv",
+    "bytes": 16962,
+    "sha256": "2104c25512325592f9c0e2fd52e91447bc1c13b621215f810f23dd10424aa85c"
+  },
+  {
+    "path": "code/reports/final_project/evidence/142_assumed_30min_warning_latency_metrics.csv",
+    "bytes": 3449,
+    "sha256": "4b91f52c67f7bb688ba6b7f9fd77a27d953b60c7ee9527abb47083a7537ca0ac"
+  },
+  {
+    "path": "code/reports/final_project/evidence/143_assumed_5min_warning_latency_metrics.csv",
+    "bytes": 3499,
+    "sha256": "37dc8236784394571373ae3c5a5e85fc0fb8893366438bd68ee0854b9f7422a6"
+  },
+  {
+    "path": "code/reports/final_project/evidence/144_metrics.csv",
+    "bytes": 5933,
+    "sha256": "3834f2e6eb1c9cca416888be3a5498e00ebd713002d50d5f57bec5ba51708327"
+  },
+  {
+    "path": "code/reports/final_project/evidence/145_original_publication_metrics.csv",
+    "bytes": 3010,
+    "sha256": "17b602b79d70e843ae6f9b0fd2f333fcd9f92ffd00e8ce1a8c8eadf69c4414f1"
+  },
+  {
+    "path": "code/reports/final_project/evidence/146_existing_strategy_hit_ratios.csv",
+    "bytes": 28291,
+    "sha256": "09766c373687647264f50b9516e85d250c71b7a3967cceb5297a2d28e98fa307"
+  },
+  {
+    "path": "code/reports/final_project/evidence/147_mathematical_sizing_metrics.csv",
+    "bytes": 36164,
+    "sha256": "75f4d2af8c9ff67c6e30348eb9288f7b3b42aae892116f6c77b976b7f6751528"
+  },
+  {
+    "path": "code/reports/final_project/evidence/148_residual_distribution_calibration.csv",
+    "bytes": 579,
+    "sha256": "a27cc63939c5089ef5887ff5da76b5ee6adbb643ba7dbcd1fd9b9ce8843ce12e"
+  },
+  {
+    "path": "code/reports/final_project/evidence/149_residual_sizing_metrics.csv",
+    "bytes": 6589,
+    "sha256": "ecb1e14028f65de3fd19338ad9a30990bea0d8b27beebc07867c857caae7e66e"
+  },
+  {
+    "path": "code/reports/final_project/evidence/150_model_metrics.csv",
+    "bytes": 8874,
+    "sha256": "38de71abc285d6de629fb7b6fb9aa3530230da9ef74ce28de9af7cf8db5777d2"
+  },
+  {
+    "path": "code/reports/final_project/evidence/151_matched_sizing_comparisons.csv",
+    "bytes": 25408,
+    "sha256": "bb900855304a748bb8c978fae46b63434d6d204c852f85406cc480e406817c83"
+  },
+  {
+    "path": "code/reports/final_project/evidence/152_sizing_metrics.csv",
+    "bytes": 218593,
+    "sha256": "12315fdf5b7023f604b65798dab5b4281b4a88e2db7e4e26d515643e4dc09c53"
+  },
+  {
+    "path": "code/reports/final_project/evidence_index.csv",
+    "bytes": 59286,
+    "sha256": "9a176b2644814e2cf7fc2643d8ef1413ead93a834d1bdbd562254316d99fe7a6"
+  },
+  {
+    "path": "code/reports/final_project/median_paired_comparison.csv",
+    "bytes": 1071,
+    "sha256": "0bd6de128a997aff5e4801f2c0cbcfc7aab4803864a3c61a8fc2ab47df09f9b7"
+  },
+  {
+    "path": "code/reports/final_project/model_results_index.csv",
+    "bytes": 2026021,
+    "sha256": "77d14dccfa313813f8882a0b75d4dd86ee4d2dc79a45bf2de5b535f4cb246d8d"
+  },
+  {
+    "path": "code/reports/final_project/shap_lstm.png",
+    "bytes": 161164,
+    "sha256": "8206140e26a809bc6b1c3881b95102faf7d002df14b7ae157b1e49eb632c1b71"
+  },
+  {
+    "path": "code/reports/final_project/shap_methods.json",
+    "bytes": 63304,
+    "sha256": "ae7bdfe1da8347ae8f36ff0fca579914edacb71695f4ce794a50cd57aeba53f6"
+  },
+  {
+    "path": "code/reports/final_project/shap_tree.png",
+    "bytes": 116150,
+    "sha256": "19fee808f5057b6d8210b4ef851d6d3c45d9d8bae48d96f66591f828a0d7118f"
+  },
+  {
+    "path": "code/reports/final_project/source_inventory.csv",
+    "bytes": 39595,
+    "sha256": "559d0d63da807d3edbb941888de44c6d07cd4ff176fcb6ce9df15c48040fbbab"
+  },
+  {
+    "path": "code/reports/final_project/strategy_comparison.csv",
+    "bytes": 7107,
+    "sha256": "e55b29a2dc88fb679401e847a09812934e78b06534cb3d8c011a1b5f79fd840e"
+  },
+  {
+    "path": "code/reports/final_project/strategy_results.png",
+    "bytes": 124820,
+    "sha256": "42e4a942ef3f53a09f4dbad83e38c23989d945b87d81468d044af5f88ab68a87"
+  },
+  {
+    "path": "code/reports/final_project/verification.json",
+    "bytes": 1040,
+    "sha256": "6126944661c5cb1a28d9def573f2437788de44db898978484b4edc91e815150d"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/README.md",
+    "bytes": 4493,
+    "sha256": "be660be00943ec295cd89972246131d9095d2105d4ca56644da2f00dede03873"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/contract.json",
+    "bytes": 14184,
+    "sha256": "e7d304cf408fff2986e51bcf536b37364c39f547f17b4a0c6749d03b02dddb79"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/existing_strategy_hit_ratios.csv",
+    "bytes": 28291,
+    "sha256": "09766c373687647264f50b9516e85d250c71b7a3967cceb5297a2d28e98fa307"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/feature_audit.json",
+    "bytes": 1230,
+    "sha256": "f3086bb8fb2949f1fed5f8ddaa130521bd434414aee2082430672ef303d15b3a"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/fitted_parameters.json",
+    "bytes": 32006,
+    "sha256": "05d53ea538e1d807fc12f2825c67b853aeaf9e9a521d00744ef45fb52a498e27"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/forecast_error_jump_parameters.csv",
+    "bytes": 993,
+    "sha256": "9993fb9c6ad6910a3b5bb51a3546ed735f4948fd8c4795b2d74bfaf0ed8daa57"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/forecast_error_sizing_comparison.csv",
+    "bytes": 790,
+    "sha256": "68cf9922aa05c57a980c9e8e6b1375f965df02a3e75d1874e81db31dd95a9bb0"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/residual_distribution_calibration.csv",
+    "bytes": 579,
+    "sha256": "a27cc63939c5089ef5887ff5da76b5ee6adbb643ba7dbcd1fd9b9ce8843ce12e"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/residual_parameters.json",
+    "bytes": 6201,
+    "sha256": "f86aa2622cd5f8a096c8583735b5f6c1d3e2d6abd5de4803b649ddc06b2f9dbc"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/run.json",
+    "bytes": 6343,
+    "sha256": "574bc8e65bda8e4fdd0b01b1e89790102bb555b18a5bba6b5d055fbcef4cbc19"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_lightgbm_constant_1mw_daily.csv",
+    "bytes": 87805,
+    "sha256": "00751d831f2d253e9dae6faf2f8915b13910331baeda3c51f63e1782eb232642"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_lightgbm_constant_1mw_orders.csv",
+    "bytes": 1648237,
+    "sha256": "1d444e97610146663836ae54a851a738b9c8bdf0dabb7dd4dc5df48b5ad3cdaa"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_lightgbm_residual_jump_tail_daily.csv",
+    "bytes": 95767,
+    "sha256": "338b8bbbce71603c27ccc9cdc8befdcba9596e9d9e269f7c45b224c40f49361a"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_lightgbm_residual_jump_tail_orders.csv",
+    "bytes": 1654095,
+    "sha256": "c3f3811551423a8dfe3b3d98d5a9aba6ccfb939f9105f05a37ddb4f200718555"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_lstm_constant_1mw_daily.csv",
+    "bytes": 88477,
+    "sha256": "3382fe81cf61f21e347f7e60f66a78f4640bf27035f139b6eb2dc5b28436f115"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_lstm_constant_1mw_orders.csv",
+    "bytes": 942102,
+    "sha256": "0b7e3944b6cf2ec663521cde6589f8017b3468e4b603609af80e6104e7050125"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_lstm_residual_jump_tail_daily.csv",
+    "bytes": 96232,
+    "sha256": "2c724944a13a1e40e7a28bec9bd0add8fd30a800b51055452e4b3a5a1a2589f1"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_lstm_residual_jump_tail_orders.csv",
+    "bytes": 955148,
+    "sha256": "da51e1ba1bb596a8ddc9a1a22c1ec691a3d107569fc4742eb0355d36c4273d12"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_random_forest_constant_1mw_daily.csv",
+    "bytes": 83129,
+    "sha256": "d16d78a21556e4f0486c7e74284e6c13b9968efa4e976ed938fb39a51e1c1a22"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_random_forest_constant_1mw_orders.csv",
+    "bytes": 976910,
+    "sha256": "f57cad99709526eae653af6f4430a55dde148249a6c7a13223d391e8f3359377"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_random_forest_residual_jump_tail_daily.csv",
+    "bytes": 89764,
+    "sha256": "4ca34aa10f09edf9e621a28b24daaa010b832f62fa964078ca7f1b2387359c71"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_random_forest_residual_jump_tail_orders.csv",
+    "bytes": 978642,
+    "sha256": "c8d89b858b9200215ccfaa4b346f1e66e790fb5447417c58a484d0ace9ed1292"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_recent_constant_1mw_daily.csv",
+    "bytes": 88226,
+    "sha256": "0786156e6b50d4330d5c2fa63ca086ce0f5d3200e129cfbf11187839ab58d589"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_recent_constant_1mw_orders.csv",
+    "bytes": 1606943,
+    "sha256": "65a18283f582b88276b6b90e5669699f7cd3b5435ff835a00cf7c4f3a7b751bf"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_recent_residual_jump_tail_daily.csv",
+    "bytes": 99202,
+    "sha256": "96e68a5744eb8f216a45543fb15a95e63361ec9ba1045a1a32120451591e1c0b"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_recent_residual_jump_tail_orders.csv",
+    "bytes": 1634964,
+    "sha256": "12d0cad4868283614b5e835d4ff2836850881dc4082f3aed22f31aed88532796"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_xgboost_constant_1mw_daily.csv",
+    "bytes": 84551,
+    "sha256": "4139ded351dc310ac49a87613d052aad99e59f6eb4b345728e3016260a9fe958"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_xgboost_constant_1mw_orders.csv",
+    "bytes": 872809,
+    "sha256": "d852b4c0fab12eaa23c7409550035db9ee099ebe66ce9392442a32e8b859cabc"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_xgboost_residual_jump_tail_daily.csv",
+    "bytes": 92081,
+    "sha256": "845ee3a5f23566d6658d1390455e0f4e3724d899e76da352f56c2cf39d49f089"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/evidence/sell_xgboost_residual_jump_tail_orders.csv",
+    "bytes": 878736,
+    "sha256": "2a0efdeeb51d21435e8ba365999f0db9809f2b80bff1a73d95a8801c479be64c"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/example_as_of_features.csv",
+    "bytes": 24288,
+    "sha256": "9209f4a06b5c5fb0a86cbdf13c98829667fc2eb51de04fe224c4fff2130ff22d"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/example_expected_orders.csv",
+    "bytes": 1454,
+    "sha256": "3899c767c10974be1fafadcc21a829aa9671965968b73c54437e25c1aa624d6e"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/random_forest/README.md",
+    "bytes": 1625,
+    "sha256": "3b02b5d483ab21e5f1c86e919e4c3ca18c154a25bebe6d4edea266c0c1638e82"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/random_forest_rt.joblib",
+    "bytes": 1789619,
+    "sha256": "1156c872442021eafdf269bde462b65077d21e3d50a78d61fd562bbbf7014077"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/random_forest_spread.joblib",
+    "bytes": 1798547,
+    "sha256": "26f7796ebbd8f34799e6af7697695ba15d1f78204e9ae5d7c24545ce5febf942"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/recent_median/README.md",
+    "bytes": 1278,
+    "sha256": "b39461257f0eba93250a501fb758aca41461ec8b7a576c8a42ab457c51a32110"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/runtime_versions.json",
+    "bytes": 179,
+    "sha256": "2365db7830ebc7a311a89c05eed7b2dce846ec6c6f97821e1dc11843e92f8578"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/xgboost/README.md",
+    "bytes": 1309,
+    "sha256": "ffce64e46afad1873245113fbdd3ae74785c93040d5c1b45882ab6a413472d1b"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/xgboost_rt.joblib",
+    "bytes": 219398,
+    "sha256": "4c1f8f3148cd757a81c78babf54a903e6db995eef95113333c93552130634db2"
+  },
+  {
+    "path": "code/reports/model_orchestrations/trading_strategies/xgboost_spread.joblib",
+    "bytes": 221515,
+    "sha256": "08a06c46bd2f72fe3f56549ee84c42ba7fc523a1dc0fb27713c5cc5d97e2fada"
+  }
+]
