@@ -16,6 +16,32 @@ import pandas as pd
 DEFAULT = Path(__file__).resolve().parents[1] / 'reports/model_orchestrations/trading_strategies'
 
 
+def _load_xgboost(path):
+    """Read the frozen model without restoring platform-specific training state."""
+    from joblib.numpy_pickle import NumpyUnpickler
+    from xgboost import Booster
+
+    class InferenceBooster(Booster):
+        def __setstate__(self, state):
+            raw = bytes(state['handle']) if state.get('handle') is not None else b''
+            key = b'L' + (5).to_bytes(8, 'big') + b'Model'
+            if not (raw.startswith(b'{L' + (6).to_bytes(8, 'big') + b'Config')
+                    and raw.count(key) == 1 and raw.endswith(b'}}')):
+                return super().__setstate__(state)
+            model = Booster(model_file=bytearray(raw.split(key, 1)[1][:-1]))
+            self.__dict__.update(state, handle=model.handle)
+            model.handle = None
+
+    class ModelUnpickler(NumpyUnpickler):
+        def find_class(self, module, name):
+            if (module, name) == ('xgboost.core', 'Booster'):
+                return InferenceBooster
+            return super().find_class(module, name)
+
+    with Path(path).open('rb') as stream:
+        return ModelUnpickler(str(path), stream, ensure_native_byte_order=True).load()
+
+
 def as_utc(values):
     if any(pd.Timestamp(x).tzinfo is None for x in values):
         raise ValueError('Every timestamp must include a UTC offset')
@@ -75,7 +101,7 @@ def predict(frame, name, directory=DEFAULT):
             artifact = directory / rule['artifacts'][target]
             if hashlib.sha256(artifact.read_bytes()).hexdigest() != rule['sha256'][target]:
                 raise ValueError('Model artifact checksum mismatch; run git lfs pull if needed')
-            bundle = joblib.load(artifact)
+            bundle = _load_xgboost(artifact) if name == 'xgboost' else joblib.load(artifact)
             design = frame[bundle['features']].apply(pd.to_numeric, errors='raise')
             if np.isinf(design.to_numpy()).any():
                 raise ValueError('Infinite feature value')
