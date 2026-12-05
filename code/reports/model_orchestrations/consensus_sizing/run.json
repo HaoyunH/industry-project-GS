@@ -1,0 +1,42 @@
+{
+  "models": [
+    "random_forest",
+    "xgboost",
+    "recent_median"
+  ],
+  "rule": "Other-model negative mean RT-minus-DA votes / 2; zero is not a sell vote.",
+  "forecast_train_year": 2023,
+  "calibration_year": 2024,
+  "evaluation_year": 2025,
+  "reference_volatility": 483.9531758001058,
+  "capital": 5000000,
+  "granularity_mw": 0.01,
+  "cost": 1,
+  "parity": [
+    {
+      "model": "random_forest",
+      "maximum_spread_difference": 2.842170943040401e-14,
+      "orders_identical": true,
+      "fills_identical": true
+    },
+    {
+      "model": "xgboost",
+      "maximum_spread_difference": 1.2255859360266186e-05,
+      "orders_identical": true,
+      "fills_identical": true
+    },
+    {
+      "model": "recent_median",
+      "maximum_spread_difference": 7.105427357601002e-15,
+      "orders_identical": true,
+      "fills_identical": true
+    }
+  ],
+  "limitations": [
+    "Previously researched evaluation dates; neither this rule nor its model choice was prospectively frozen.",
+    "Historical own-generation forecasts are retained research inputs, not certified ERCOT forecast vintages.",
+    "2024 matching uses original strategy-active days, not future 2025 fills.",
+    "2025 matched quantity is an ex-post diagnostic, not an implementable rule.",
+    "Common synthetic account, partial hourly fills and cost assumptions are unchanged."
+  ]
+}

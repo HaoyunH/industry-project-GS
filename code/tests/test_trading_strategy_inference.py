@@ -18,6 +18,20 @@ def test_random_forest_frozen_proposals_match_saved_historical_orders():
     np.testing.assert_allclose(actual.sell_limit_usd_mwh,expected.limit_usd_mwh,rtol=1e-12)
 
 
+def test_xgboost_frozen_proposals_match_saved_historical_orders():
+    actual = predict(example(), 'xgboost')
+    expected = pd.read_csv(DEFAULT/'evidence/sell_xgboost_constant_1mw_orders.csv',
+                           parse_dates=['delivery_start_utc']).set_index('delivery_start_utc')
+    expected = expected.loc[actual.delivery_start_utc]
+    for predicted, saved in [('predicted_rt', 'predicted_rt'),
+                             ('predicted_spread', 'predicted_spread'),
+                             ('research_order_mw', 'order_mw'),
+                             ('sell_limit_usd_mwh', 'limit_usd_mwh')]:
+        # The reference CSV stores XGBoost's float32 predictions as rounded decimals.
+        np.testing.assert_allclose(actual[predicted], expected[saved],
+                                   rtol=2*np.finfo(np.float32).eps, atol=1e-6)
+
+
 def test_inference_never_reads_realized_targets():
     f=example();base=predict(f,'recent_median')
     f['da_actual']=1e10;f['rt_price_usd_mwh']=-1e10

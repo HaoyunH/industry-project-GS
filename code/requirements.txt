@@ -16,6 +16,9 @@ xlrd==2.0.2
 numcodecs==0.16.6
 pyproj==3.8.0
 joblib==1.6.0
+xgboost==3.4.1
+eccodes==2.50.1
+h5py==3.16.0
 pytest==9.1.1
 ipykernel==7.4.0
 nbformat==5.11.1

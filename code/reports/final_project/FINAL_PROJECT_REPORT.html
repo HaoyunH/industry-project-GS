@@ -126,6 +126,1175 @@ X(t+h) = exp(-kappa h) X(t)
 <div class="table-wrap"><table><thead><tr><th>Random Forest comparison</th><th>Fixed 1MW requested</th><th>Forecast-error jump-tail sizing</th></tr></thead><tbody><tr><td>Net profit USD</td><td>2,591.26</td><td>1,508.08</td></tr><tr><td>Maximum drawdown USD</td><td>253.86</td><td>128.39</td></tr><tr><td>Worst day USD</td><td>−223.21</td><td>−111.61</td></tr><tr><td>Filled MWh</td><td>128.00</td><td>72.02</td></tr></tbody></table></div>
 <p>On August 12, 2025, sizing requests 0.58MW and the replay earns $375.72 versus $647.79 at 1MW. On November 19, it requests 0.50MW and loses $111.61 versus $223.21. Both quantities are fixed before clearing, not selected after observing those outcomes. The residual sizing comparison is not exposure matched: lower dollar risk alone does not establish superior allocation.</p>
 <p>Calibration is a warning. Random Forest&#x27;s nominal 90% full-block interval covers 87.7%; LSTM&#x27;s covers 74.5%. Every tested forecast-error probability model scores worse on Brier loss than a constant win probability learned from 2024 (about 0.2413). These are full-block diagnostics, not calibration of partially filled trades. The probability gate is consequently not reliable trading confidence. Parameter uncertainty, correlated hourly fills and misspecified tails remain unresolved.</p>
+<!-- three-model-sizing:start -->
+<h3>Three-model disagreement sizing</h3><p>RF, XGBoost and the recent same-hour median vote using their predicted peak-average RT-minus-DA direction. For each strategy, both other forecasts below zero retain its requested MW; one retains half; neither means no order. Original triggers and hourly limits stay fixed. The multiplier is applied before the existing account caps, cash lock and rounding.</p><details><summary>Earlier sizing rules — supporting comparisons</summary><p>Same 333 complete 2025 peak days, $5m research account and $1/MWh assumed cost. These are additional historical research variants, not replacements for the original results.</p><h4>Random Forest</h4><div class="table-wrap scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sizing rule</th>
+      <th>Original net $</th>
+      <th>Original drawdown $</th>
+      <th>Consensus net $</th>
+      <th>Consensus drawdown $</th>
+      <th>Matched fixed net $</th>
+      <th>Matched fixed drawdown $</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Constant 1MW requested</td>
+      <td>2,591.26</td>
+      <td>253.86</td>
+      <td>2,467.30</td>
+      <td>243.09</td>
+      <td>2,332.13</td>
+      <td>228.47</td>
+    </tr>
+    <tr>
+      <td>Inverse volatility</td>
+      <td>3,145.81</td>
+      <td>319.55</td>
+      <td>3,123.25</td>
+      <td>319.55</td>
+      <td>2,902.21</td>
+      <td>284.32</td>
+    </tr>
+    <tr>
+      <td>Inverse variance</td>
+      <td>3,151.35</td>
+      <td>319.55</td>
+      <td>3,137.13</td>
+      <td>319.55</td>
+      <td>2,876.30</td>
+      <td>281.78</td>
+    </tr>
+    <tr>
+      <td>Edge / variance</td>
+      <td>3,272.82</td>
+      <td>319.55</td>
+      <td>3,260.83</td>
+      <td>319.55</td>
+      <td>3,135.42</td>
+      <td>307.16</td>
+    </tr>
+    <tr>
+      <td>Empirical tail budget</td>
+      <td>1,709.45</td>
+      <td>319.55</td>
+      <td>1,561.34</td>
+      <td>307.93</td>
+      <td>1,606.58</td>
+      <td>157.39</td>
+    </tr>
+    <tr>
+      <td>Fractional Kelly approximation</td>
+      <td>3,260.91</td>
+      <td>319.55</td>
+      <td>3,260.91</td>
+      <td>319.55</td>
+      <td>3,260.91</td>
+      <td>319.55</td>
+    </tr>
+  </tbody>
+</table></div><h4>XGBoost</h4><div class="table-wrap scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sizing rule</th>
+      <th>Original net $</th>
+      <th>Original drawdown $</th>
+      <th>Consensus net $</th>
+      <th>Consensus drawdown $</th>
+      <th>Matched fixed net $</th>
+      <th>Matched fixed drawdown $</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Constant 1MW requested</td>
+      <td>4,374.96</td>
+      <td>1,411.96</td>
+      <td>3,755.67</td>
+      <td>917.15</td>
+      <td>3,660.32</td>
+      <td>1,171.93</td>
+    </tr>
+    <tr>
+      <td>Inverse volatility</td>
+      <td>3,828.74</td>
+      <td>1,767.87</td>
+      <td>4,588.47</td>
+      <td>1,149.36</td>
+      <td>4,395.02</td>
+      <td>1,553.16</td>
+    </tr>
+    <tr>
+      <td>Inverse variance</td>
+      <td>3,661.40</td>
+      <td>1,767.87</td>
+      <td>4,905.43</td>
+      <td>1,149.36</td>
+      <td>4,233.76</td>
+      <td>1,609.63</td>
+    </tr>
+    <tr>
+      <td>Edge / variance</td>
+      <td>3,983.72</td>
+      <td>1,767.87</td>
+      <td>4,480.48</td>
+      <td>1,149.36</td>
+      <td>4,355.12</td>
+      <td>1,567.28</td>
+    </tr>
+    <tr>
+      <td>Empirical tail budget</td>
+      <td>1,871.13</td>
+      <td>1,767.58</td>
+      <td>1,939.90</td>
+      <td>1,148.07</td>
+      <td>2,871.97</td>
+      <td>946.01</td>
+    </tr>
+    <tr>
+      <td>Fractional Kelly approximation</td>
+      <td>3,772.73</td>
+      <td>1,767.87</td>
+      <td>4,562.74</td>
+      <td>1,149.36</td>
+      <td>3,950.14</td>
+      <td>1,708.47</td>
+    </tr>
+  </tbody>
+</table></div><p><b>XGBoost inverse-variance example:</b> net profit $4,905.43, maximum drawdown $1,149.36, filled exposure 726.14 MWh. The ex-post matched fixed request (1.14 MW) earns $4,233.76 with $1,609.63 drawdown on 725.38 MWh. The fixed request calibrated in 2024 earns $4,170.72 with $1,341.36 drawdown. At $5/MWh cost, consensus net profit is $2,003.51.</p><p>RF simple disagreement sizing earns $2,467.30 versus $2,591.26 originally; its improvement is not clear. Benefits are model-dependent. Full-block model agreement is not a calibrated probability of profit.</p><p>The matched-fixed columns choose a constant request after observing 2025 filled MWh and are diagnostic only; 0.01 MW rounding prevents exact matching. A separate constant uses 2024 average submitted quantity and is frozen for 2025. The same dates have been examined repeatedly; neither the reference-model choice nor these new sizing comparisons is an untouched test. Historical physical inputs remain research forecasts, not certified ERCOT STWPF/STPPF vintages. Source results: <code>code/reports/model_orchestrations/consensus_sizing/comparison.csv</code>.</p>
+</details><h3>Consensus applied to the original stochastic sizing rules</h3><p>These are the same Gaussian OU, OU-jump and forecast-error rules described earlier, with the same saved parameters, 12,000 simulated paths, random seeds, tail budget, probability gates and shared account constraints. Each original result is checked against the retained report metrics before adding consensus. The only change is multiplying requested MW by 1, 0.5 or 0 before the account caps.</p><p>Evaluation names and denominators match the earlier sections: net profit and maximum drawdown in USD, worst daily net profit, filled MWh, profitable filled days / filled trading days, and profitable filled hours / filled hours. No-fill observations are excluded from hit ratios. Filled break-even observations remain in the denominator.</p><h4>Random Forest — $1/MWh cost</h4><div class="table-wrap scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sizing rule</th>
+      <th>Comparison</th>
+      <th>Net profit USD</th>
+      <th>Maximum drawdown USD</th>
+      <th>Worst day USD</th>
+      <th>Filled MWh</th>
+      <th>Daily hit ratio</th>
+      <th>Filled-hour hit ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Constant 1MW requested</td>
+      <td>Constant 1MW requested</td>
+      <td>2,591.26</td>
+      <td>253.86</td>
+      <td>-223.21</td>
+      <td>128.00</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>Without consensus</td>
+      <td>1,013.43</td>
+      <td>294.26</td>
+      <td>-258.93</td>
+      <td>74.15</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>With consensus</td>
+      <td>879.07</td>
+      <td>281.77</td>
+      <td>-258.93</td>
+      <td>62.99</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>Without consensus</td>
+      <td>1,129.39</td>
+      <td>299.55</td>
+      <td>-263.39</td>
+      <td>78.96</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>With consensus</td>
+      <td>992.29</td>
+      <td>286.85</td>
+      <td>-263.39</td>
+      <td>67.44</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>Without consensus</td>
+      <td>561.08</td>
+      <td>161.76</td>
+      <td>-142.86</td>
+      <td>40.83</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>With consensus</td>
+      <td>491.42</td>
+      <td>155.30</td>
+      <td>-142.86</td>
+      <td>34.99</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>Without consensus</td>
+      <td>561.08</td>
+      <td>161.76</td>
+      <td>-142.86</td>
+      <td>40.83</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>491.42</td>
+      <td>155.30</td>
+      <td>-142.86</td>
+      <td>34.99</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>Without consensus</td>
+      <td>1,508.08</td>
+      <td>128.39</td>
+      <td>-111.61</td>
+      <td>72.02</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>With consensus</td>
+      <td>1,437.43</td>
+      <td>122.58</td>
+      <td>-111.61</td>
+      <td>64.96</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>Without consensus</td>
+      <td>1,508.08</td>
+      <td>128.39</td>
+      <td>-111.61</td>
+      <td>72.02</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>1,437.43</td>
+      <td>122.58</td>
+      <td>-111.61</td>
+      <td>64.96</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+  </tbody>
+</table></div><details><summary>Random Forest — fixed-quantity controls</summary><div class="table-wrap scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sizing rule</th>
+      <th>Comparison</th>
+      <th>Net profit USD</th>
+      <th>Maximum drawdown USD</th>
+      <th>Worst day USD</th>
+      <th>Filled MWh</th>
+      <th>Daily hit ratio</th>
+      <th>Filled-hour hit ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>With consensus</td>
+      <td>879.07</td>
+      <td>281.77</td>
+      <td>-258.93</td>
+      <td>62.99</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,269.72</td>
+      <td>124.39</td>
+      <td>-109.37</td>
+      <td>62.72</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>2024-calibrated constant</td>
+      <td>673.73</td>
+      <td>66.00</td>
+      <td>-58.04</td>
+      <td>33.28</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>With consensus</td>
+      <td>992.29</td>
+      <td>286.85</td>
+      <td>-263.39</td>
+      <td>67.44</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,373.37</td>
+      <td>134.54</td>
+      <td>-118.30</td>
+      <td>67.84</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>2024-calibrated constant</td>
+      <td>751.47</td>
+      <td>73.62</td>
+      <td>-64.73</td>
+      <td>37.12</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>With consensus</td>
+      <td>491.42</td>
+      <td>155.30</td>
+      <td>-142.86</td>
+      <td>34.99</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>699.64</td>
+      <td>68.54</td>
+      <td>-60.27</td>
+      <td>34.56</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>2024-calibrated constant</td>
+      <td>336.86</td>
+      <td>33.00</td>
+      <td>-29.02</td>
+      <td>16.64</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>491.42</td>
+      <td>155.30</td>
+      <td>-142.86</td>
+      <td>34.99</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>699.64</td>
+      <td>68.54</td>
+      <td>-60.27</td>
+      <td>34.56</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>2024-calibrated constant</td>
+      <td>310.95</td>
+      <td>30.46</td>
+      <td>-26.79</td>
+      <td>15.36</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>With consensus</td>
+      <td>1,437.43</td>
+      <td>122.58</td>
+      <td>-111.61</td>
+      <td>64.96</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,321.54</td>
+      <td>129.47</td>
+      <td>-113.84</td>
+      <td>65.28</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>1,437.43</td>
+      <td>122.58</td>
+      <td>-111.61</td>
+      <td>64.96</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,321.54</td>
+      <td>129.47</td>
+      <td>-113.84</td>
+      <td>65.28</td>
+      <td>82.6%</td>
+      <td>69.5%</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>Random Forest — $5/MWh cost sensitivity</summary><div class="table-wrap scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sizing rule</th>
+      <th>Comparison</th>
+      <th>Net profit USD</th>
+      <th>Maximum drawdown USD</th>
+      <th>Worst day USD</th>
+      <th>Filled MWh</th>
+      <th>Daily hit ratio</th>
+      <th>Filled-hour hit ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>Without consensus</td>
+      <td>716.83</td>
+      <td>368.42</td>
+      <td>-309.97</td>
+      <td>74.15</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>With consensus</td>
+      <td>627.11</td>
+      <td>351.29</td>
+      <td>-309.97</td>
+      <td>62.99</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,018.84</td>
+      <td>155.75</td>
+      <td>-130.93</td>
+      <td>62.72</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>Without consensus</td>
+      <td>813.55</td>
+      <td>375.07</td>
+      <td>-315.31</td>
+      <td>78.96</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>With consensus</td>
+      <td>722.53</td>
+      <td>357.65</td>
+      <td>-315.31</td>
+      <td>67.44</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,102.01</td>
+      <td>168.46</td>
+      <td>-141.62</td>
+      <td>67.84</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>Without consensus</td>
+      <td>397.76</td>
+      <td>202.80</td>
+      <td>-171.02</td>
+      <td>40.83</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>With consensus</td>
+      <td>351.46</td>
+      <td>193.94</td>
+      <td>-171.02</td>
+      <td>34.99</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>561.40</td>
+      <td>85.82</td>
+      <td>-72.15</td>
+      <td>34.56</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>Without consensus</td>
+      <td>397.76</td>
+      <td>202.80</td>
+      <td>-171.02</td>
+      <td>40.83</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>351.46</td>
+      <td>193.94</td>
+      <td>-171.02</td>
+      <td>34.99</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>561.40</td>
+      <td>85.82</td>
+      <td>-72.15</td>
+      <td>34.56</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>Without consensus</td>
+      <td>1,220.00</td>
+      <td>161.71</td>
+      <td>-133.61</td>
+      <td>72.02</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>With consensus</td>
+      <td>1,177.59</td>
+      <td>153.74</td>
+      <td>-133.61</td>
+      <td>64.96</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,060.42</td>
+      <td>162.11</td>
+      <td>-136.28</td>
+      <td>65.28</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>Without consensus</td>
+      <td>1,220.00</td>
+      <td>161.71</td>
+      <td>-133.61</td>
+      <td>72.02</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>1,177.59</td>
+      <td>153.74</td>
+      <td>-133.61</td>
+      <td>64.96</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,060.42</td>
+      <td>162.11</td>
+      <td>-136.28</td>
+      <td>65.28</td>
+      <td>73.9%</td>
+      <td>62.5%</td>
+    </tr>
+  </tbody>
+</table></div></details><h4>XGBoost — $1/MWh cost</h4><div class="table-wrap scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sizing rule</th>
+      <th>Comparison</th>
+      <th>Net profit USD</th>
+      <th>Maximum drawdown USD</th>
+      <th>Worst day USD</th>
+      <th>Filled MWh</th>
+      <th>Daily hit ratio</th>
+      <th>Filled-hour hit ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Constant 1MW requested</td>
+      <td>Constant 1MW requested</td>
+      <td>4,374.96</td>
+      <td>1,411.96</td>
+      <td>-632.01</td>
+      <td>668.44</td>
+      <td>71.6%</td>
+      <td>68.6%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>Without consensus</td>
+      <td>775.54</td>
+      <td>1,637.87</td>
+      <td>-733.13</td>
+      <td>419.58</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>With consensus</td>
+      <td>936.73</td>
+      <td>1,063.90</td>
+      <td>-425.64</td>
+      <td>355.94</td>
+      <td>71.6%</td>
+      <td>69.0%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>Without consensus</td>
+      <td>988.37</td>
+      <td>1,666.11</td>
+      <td>-745.77</td>
+      <td>449.94</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>With consensus</td>
+      <td>1,109.69</td>
+      <td>1,082.24</td>
+      <td>-432.98</td>
+      <td>381.40</td>
+      <td>71.6%</td>
+      <td>69.0%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>Without consensus</td>
+      <td>650.74</td>
+      <td>881.70</td>
+      <td>-404.48</td>
+      <td>279.31</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>With consensus</td>
+      <td>705.29</td>
+      <td>582.51</td>
+      <td>-256.85</td>
+      <td>239.18</td>
+      <td>71.6%</td>
+      <td>69.0%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>Without consensus</td>
+      <td>183.31</td>
+      <td>881.70</td>
+      <td>-404.48</td>
+      <td>249.48</td>
+      <td>71.0%</td>
+      <td>67.0%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>397.18</td>
+      <td>582.51</td>
+      <td>-256.85</td>
+      <td>214.51</td>
+      <td>72.1%</td>
+      <td>68.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>Without consensus</td>
+      <td>2,888.21</td>
+      <td>756.12</td>
+      <td>-360.24</td>
+      <td>476.36</td>
+      <td>71.8%</td>
+      <td>68.8%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>With consensus</td>
+      <td>2,473.10</td>
+      <td>483.14</td>
+      <td>-212.82</td>
+      <td>419.95</td>
+      <td>71.8%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>Without consensus</td>
+      <td>2,351.25</td>
+      <td>756.12</td>
+      <td>-360.24</td>
+      <td>456.29</td>
+      <td>75.0%</td>
+      <td>68.7%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>2,192.90</td>
+      <td>483.14</td>
+      <td>-212.82</td>
+      <td>404.07</td>
+      <td>75.0%</td>
+      <td>69.5%</td>
+    </tr>
+  </tbody>
+</table></div><details><summary>XGBoost — fixed-quantity controls</summary><div class="table-wrap scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sizing rule</th>
+      <th>Comparison</th>
+      <th>Net profit USD</th>
+      <th>Maximum drawdown USD</th>
+      <th>Worst day USD</th>
+      <th>Filled MWh</th>
+      <th>Daily hit ratio</th>
+      <th>Filled-hour hit ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>With consensus</td>
+      <td>936.73</td>
+      <td>1,063.90</td>
+      <td>-425.64</td>
+      <td>355.94</td>
+      <td>71.6%</td>
+      <td>69.0%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>2,143.26</td>
+      <td>705.98</td>
+      <td>-316.00</td>
+      <td>355.00</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>2024-calibrated constant</td>
+      <td>1,028.77</td>
+      <td>338.87</td>
+      <td>-151.68</td>
+      <td>170.40</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>With consensus</td>
+      <td>1,109.69</td>
+      <td>1,082.24</td>
+      <td>-432.98</td>
+      <td>381.40</td>
+      <td>71.6%</td>
+      <td>69.0%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>2,314.72</td>
+      <td>762.46</td>
+      <td>-341.28</td>
+      <td>383.40</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>2024-calibrated constant</td>
+      <td>1,157.36</td>
+      <td>381.23</td>
+      <td>-170.64</td>
+      <td>191.70</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>With consensus</td>
+      <td>705.29</td>
+      <td>582.51</td>
+      <td>-256.85</td>
+      <td>239.18</td>
+      <td>71.6%</td>
+      <td>69.0%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,457.42</td>
+      <td>480.07</td>
+      <td>-214.88</td>
+      <td>241.40</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>2024-calibrated constant</td>
+      <td>514.38</td>
+      <td>169.44</td>
+      <td>-75.84</td>
+      <td>85.20</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>397.18</td>
+      <td>582.51</td>
+      <td>-256.85</td>
+      <td>214.51</td>
+      <td>72.1%</td>
+      <td>68.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>1,285.96</td>
+      <td>423.59</td>
+      <td>-189.60</td>
+      <td>213.00</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>2024-calibrated constant</td>
+      <td>257.19</td>
+      <td>84.72</td>
+      <td>-37.92</td>
+      <td>42.60</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>With consensus</td>
+      <td>2,473.10</td>
+      <td>483.14</td>
+      <td>-212.82</td>
+      <td>419.95</td>
+      <td>71.8%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>2,529.05</td>
+      <td>833.06</td>
+      <td>-372.88</td>
+      <td>418.90</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>2,192.90</td>
+      <td>483.14</td>
+      <td>-212.82</td>
+      <td>404.07</td>
+      <td>75.0%</td>
+      <td>69.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>2,443.32</td>
+      <td>804.82</td>
+      <td>-360.24</td>
+      <td>404.70</td>
+      <td>70.7%</td>
+      <td>67.7%</td>
+    </tr>
+  </tbody>
+</table></div></details><details><summary>XGBoost — $5/MWh cost sensitivity</summary><div class="table-wrap scroll"><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sizing rule</th>
+      <th>Comparison</th>
+      <th>Net profit USD</th>
+      <th>Maximum drawdown USD</th>
+      <th>Worst day USD</th>
+      <th>Filled MWh</th>
+      <th>Daily hit ratio</th>
+      <th>Filled-hour hit ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>Without consensus</td>
+      <td>-902.78</td>
+      <td>2,335.53</td>
+      <td>-798.09</td>
+      <td>419.58</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>With consensus</td>
+      <td>-487.03</td>
+      <td>1,590.28</td>
+      <td>-499.88</td>
+      <td>355.94</td>
+      <td>54.3%</td>
+      <td>46.8%</td>
+    </tr>
+    <tr>
+      <td>gaussian_ou_volatility</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>723.26</td>
+      <td>1,127.72</td>
+      <td>-344.00</td>
+      <td>355.00</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>Without consensus</td>
+      <td>-811.39</td>
+      <td>2,401.81</td>
+      <td>-811.85</td>
+      <td>449.94</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>With consensus</td>
+      <td>-415.91</td>
+      <td>1,639.66</td>
+      <td>-508.50</td>
+      <td>381.40</td>
+      <td>54.3%</td>
+      <td>46.8%</td>
+    </tr>
+    <tr>
+      <td>jump_ou_volatility</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>781.12</td>
+      <td>1,217.93</td>
+      <td>-371.52</td>
+      <td>383.40</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>Without consensus</td>
+      <td>-466.50</td>
+      <td>1,376.62</td>
+      <td>-440.32</td>
+      <td>279.31</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>With consensus</td>
+      <td>-251.43</td>
+      <td>972.77</td>
+      <td>-301.65</td>
+      <td>239.18</td>
+      <td>54.3%</td>
+      <td>46.8%</td>
+    </tr>
+    <tr>
+      <td>jump_tail_budget</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>491.82</td>
+      <td>766.85</td>
+      <td>-233.92</td>
+      <td>241.40</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>Without consensus</td>
+      <td>-814.61</td>
+      <td>1,376.62</td>
+      <td>-440.32</td>
+      <td>249.48</td>
+      <td>50.0%</td>
+      <td>43.4%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>-460.86</td>
+      <td>972.77</td>
+      <td>-301.65</td>
+      <td>214.51</td>
+      <td>50.8%</td>
+      <td>44.5%</td>
+    </tr>
+    <tr>
+      <td>jump_probability_gate</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>433.96</td>
+      <td>676.63</td>
+      <td>-206.40</td>
+      <td>213.00</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>Without consensus</td>
+      <td>982.77</td>
+      <td>1,325.17</td>
+      <td>-392.16</td>
+      <td>476.36</td>
+      <td>56.4%</td>
+      <td>47.3%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>With consensus</td>
+      <td>793.30</td>
+      <td>968.86</td>
+      <td>-255.07</td>
+      <td>419.95</td>
+      <td>56.4%</td>
+      <td>47.8%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_tail</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>853.45</td>
+      <td>1,330.71</td>
+      <td>-405.92</td>
+      <td>418.90</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>Without consensus</td>
+      <td>526.29</td>
+      <td>1,307.98</td>
+      <td>-392.16</td>
+      <td>456.24</td>
+      <td>58.3%</td>
+      <td>46.5%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>With consensus</td>
+      <td>576.62</td>
+      <td>951.67</td>
+      <td>-255.07</td>
+      <td>404.07</td>
+      <td>58.3%</td>
+      <td>47.1%</td>
+    </tr>
+    <tr>
+      <td>residual_jump_probability_gate</td>
+      <td>Ex-post exposure-matched constant</td>
+      <td>824.52</td>
+      <td>1,285.60</td>
+      <td>-392.16</td>
+      <td>404.70</td>
+      <td>53.7%</td>
+      <td>45.9%</td>
+    </tr>
+  </tbody>
+</table></div></details><p><b>Control quantities:</b> the 2024-calibrated constant uses average permitted submitted MW on original strategy-active 2024 days after applying consensus, then stays fixed for 2025. It matches calibration exposure, not necessarily 2025 fills. The ex-post exposure-matched constant is chosen on the 0.01MW grid to approximate 2025 consensus filled MWh at $1/MWh cost; its request is then unchanged in the $5 sensitivity. This second comparison is diagnostic, not an advance trading rule.</p><p>Forecast-error rules use all of 2024 to fit the risk distribution. They therefore have no 2024-calibrated quantity control here: using that same fit to calculate 2024 positions would introduce future information. Their controls are constant 1MW requested, the unchanged forecast-error rule and the ex-post exposure match.</p><p><b>Random Forest, forecast-error jump-tail:</b> without consensus, net profit $1,508.08 and drawdown $128.39; with consensus, $1,437.43 and $122.58. The ex-post matched constant earns $1,321.54 with $129.47 drawdown. Read profit, drawdown and exposure together; agreement is not a calibrated win probability.</p><p><b>XGBoost, forecast-error jump-tail:</b> without consensus, net profit $2,888.21 and drawdown $756.12; with consensus, $2,473.10 and $483.14. The ex-post matched constant earns $2,529.05 with $833.06 drawdown. Read profit, drawdown and exposure together; agreement is not a calibrated win probability.</p><p><b>Interpretation:</b> for both models, all four market-spread OU/jump consensus variants earn less and have larger drawdowns than their ex-post exposure-matched constants. The forecast-error variants are more competitive: RF forecast-error jump-tail shows a modest profit/drawdown advantage over its matched constant, while XGBoost mainly exchanges some profit for a substantially smaller drawdown. These results do not justify replacing every sizing rule with consensus.</p><p>These remain exploratory comparisons on previously studied dates. The stochastic distribution still represents the full block, not the joint pattern of hourly auction fills. Consensus does not repair the probability-calibration limitation discussed above. Detailed metrics, schedules and daily ledgers are retained under <code>code/reports/model_orchestrations/consensus_sizing/</code>. Reproduce with <code>python -m powerforecast.trading_consensus_stochastic</code> using the project environment and <code>PYTHONPATH=code</code>.</p><!-- three-model-sizing:end -->
 <h2>13. What could actually be implemented next</h2>
 <p>The most defensible candidate is a frozen, conservative Random Forest sell signal with a median challenger, initially paper-traded through a qualified participant. It has a transparent RT-minus-DA trigger and bounded submitted quantity, while its own observed drawdown is smaller than the median&#x27;s. That is a candidate operating process, not proof of an attractive investment. Keep XGBoost as a more active challenger and retain both constant-small-size and tail-size alternatives. Choose before a new period, then evaluate all on the same arrivals and actual charges.</p>
 <p>A separate actual-contract route is <a href="https://www.ice.com/products/71544051">ICE ERA</a>, the ERCOT North RT Peak Daily Mini: cash-settled, 16MWh, referencing HE07–22. A long pays 16×(final reference settlement−entry price) before charges. That entry price must be a genuine available contract ask or bid, not tomorrow&#x27;s realized DA price or an old settlement. The current product lists a sixth-clearing-business-day final payment rule; the research account&#x27;s seven-calendar-day lock is not a claim to reproduce it. Historical contract rules and broker margin must be checked for each backtest period.</p>

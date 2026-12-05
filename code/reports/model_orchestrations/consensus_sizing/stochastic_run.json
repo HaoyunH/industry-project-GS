@@ -1,0 +1,52 @@
+{
+  "policies": [
+    "gaussian_ou_volatility",
+    "jump_ou_volatility",
+    "jump_tail_budget",
+    "jump_probability_gate",
+    "residual_jump_tail",
+    "residual_jump_probability_gate"
+  ],
+  "models": [
+    "sell_random_forest",
+    "sell_xgboost"
+  ],
+  "source_parameter_sha256": {
+    "code\\reports\\model_orchestrations\\trading_strategies\\evidence\\fitted_parameters.json": "e715998ec220fbb8c5ad4c54dce9d642593a3981d92af1399e6f14e216207705",
+    "code\\reports\\model_orchestrations\\trading_strategies\\evidence\\residual_parameters.json": "d3528804eb91ee4939fd8e03ed149fec93d658fcf8a7570eaac521397d39fe53"
+  },
+  "price_forecast_parity": [
+    {
+      "model": "random_forest",
+      "maximum_spread_difference": 2.842170943040401e-14,
+      "orders_identical": true,
+      "fills_identical": true
+    },
+    {
+      "model": "xgboost",
+      "maximum_spread_difference": 1.2255859360266186e-05,
+      "orders_identical": true,
+      "fills_identical": true
+    },
+    {
+      "model": "recent_median",
+      "maximum_spread_difference": 7.105427357601002e-15,
+      "orders_identical": true,
+      "fills_identical": true
+    }
+  ],
+  "original_metric_parity": "All rules, both costs, four metrics checked.",
+  "simulation": "Original 12000 paths, daily seed YYYYMMDD+17; saved fits, no refitting.",
+  "controls": {
+    "constant_1mw": "Same constant-1MW-requested baseline as earlier sections.",
+    "original": "Identical stochastic sizing without consensus.",
+    "matched_constant": "2024-calibrated constant using consensus active-day submitted MW; market-risk rules only.",
+    "ex_post_matched_constant": "Closest 0.01MW constant to 2025 consensus filled MWh at cost 1; diagnostic, frozen for cost 5."
+  },
+  "limitations": [
+    "Forecast-error fit uses all 2024; no in-sample 2024 sizing calibration is allowed.",
+    "Full-block risk does not jointly model hourly auction fills.",
+    "Previously researched 2025 dates; not untouched performance evidence.",
+    "Historical physical forecast and synthetic-account limitations remain unchanged."
+  ]
+}
