@@ -1,0 +1,26 @@
+{
+  "description": "Original shorter-cohort family mean,voting and ridge stacking. Uses frozen base forecasts; training2023, meta-training2024, inspected2025/26evaluation.",
+  "stages": [
+    {
+      "id": "fit",
+      "command": [
+        "-m",
+        "powerforecast.trading_ensemble"
+      ],
+      "requires": [
+        "output/next_day_trading/hourly_forecasts.csv",
+        "output/trading_model_expansion/forecast_predictions.parquet",
+        "output/trading_physical_2026/all_model_predictions.parquet",
+        "output/trading_physical_2026/market_risk_history.csv"
+      ],
+      "produces": [
+        "output/trading_ensemble/overlay_metrics.csv"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "workflow": "ensembles",
+  "kind": "legacy",
+  "local_only": true,
+  "warning": "Explicit stage execution may reuse or replace outputs at the original local cache paths. Source config does not include rawdata/weights. See per-study docs for additional upstream captures and vintage gaps."
+}

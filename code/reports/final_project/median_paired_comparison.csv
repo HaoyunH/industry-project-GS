@@ -1,5 +1,0 @@
-model,common_days,dollar_pnl_minus_median,bootstrap7day_low,bootstrap7day_high,own_active_days,model_pnl_on_own_active_days,median_pnl_on_model_active_days,note
-sell_random_forest,333,-2876.1068249999994,-9030.370354375,3862.545069374999,23,2591.26,3064.12565,"Equal requested baseline and account constraints; different fills and exposure. Bootstrap exploratory, no selection correction."
-sell_xgboost,333,-1092.406649999999,-7147.784938125,5395.592579375002,81,4374.960175000001,7104.13005,"Equal requested baseline and account constraints; different fills and exposure. Bootstrap exploratory, no selection correction."
-sell_lightgbm,333,-2601.91125,-9278.932715625,4153.082770000002,107,2865.455575,4465.87145,"Equal requested baseline and account constraints; different fills and exposure. Bootstrap exploratory, no selection correction."
-sell_lstm,333,-6432.74345,-12886.370148124997,284.46634000000245,185,-965.3766249999991,3264.4657,"Equal requested baseline and account constraints; different fills and exposure. Bootstrap exploratory, no selection correction."

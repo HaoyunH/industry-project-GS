@@ -1,8 +1,0 @@
-feature,mean_absolute_shap_usd_mwh
-Actual load lag 1 (GW),37.95504617012724
-Actual same-hour load (GW),26.09512391326009
-Filtered innovation lag 1,6.43457689910408
-Filtered innovation lag 2,4.71487327628823
-Filtered innovation lag 3,2.0367658214643916
-Filtered innovation lag 4,0.9296994188789741
-Filtered innovation lag 5,0.310153306989454

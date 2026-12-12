@@ -1,6 +1,0 @@
-# Historical North Hub references
-
-- **Direct reserve LightGBM.** Older settlements and calendar, day-ahead price, lagged load/wind/solar, latest statewide dispatch price and reserve availability, and the older North-to-system difference go into a median tree. It predicts a change from the assumed available 30-minute-old settlement. June–December 2014 training and a 2015 test give **$2.71/MWh** under a one-minute assumed dispatch delay on 34,814 matched quarters. [Model code](../../../../powerforecast/paper_rt15_reserve_tail.py)
-- **Price-only tree.** The latest assumed available settlement, its changes, recent price range and median gap, a previous-day lag and calendar go into a median tree. It predicts a correction to the older price. Under the same settlement-lag assumption, it scores **$3.16/MWh** versus **$3.65** for carry-forward on the reserve comparison's exact quarters. [Model code](../../../../powerforecast/paper_rt15_persistence_residual.py)
-
-The paper’s **$1.03/MWh** bagged-tree result uses an unidentified ERCOT node and an unrecovered exact test split. Original publication clocks for the paper's input data and the local archive replay remain unverified. The historical results here cannot establish a comparable score. [Matched reference results](../results/historical_reference.csv) · [Paper](https://arxiv.org/abs/1805.05431)

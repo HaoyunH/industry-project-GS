@@ -1,3 +1,5 @@
+> Historical workflow notes. All data/models/results mentioned below are now **local only**. Follow the root README and HANDOFF.md for current orchestration; no datasets are distributed in this Git tree.
+
 # Main-line data generation
 
 Data-generation code and model fitting have separate entry points.

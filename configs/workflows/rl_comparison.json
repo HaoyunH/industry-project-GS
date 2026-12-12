@@ -1,0 +1,38 @@
+{
+  "description": "LightGBM-anchored RL comparison: DQN,A2C,PPO; then matched supervised models. Annual chronological training/validation/test, not a direct price forecaster.",
+  "stages": [
+    {
+      "id": "fit",
+      "command": [
+        "-m",
+        "powerforecast.trading_rl_history"
+      ],
+      "requires": [
+        "output/trading_physical_history/model_grid_design.json",
+        "output/trading_physical_history/price_panel.parquet",
+        "output/trading_physical_history/models"
+      ],
+      "produces": [
+        "output/trading_rl_history/metrics.csv"
+      ]
+    },
+    {
+      "id": "benchmarks",
+      "command": [
+        "code/scripts/benchmark_rl_history.py"
+      ],
+      "requires": [
+        "output/trading_rl_history/2026/split.json",
+        "output/trading_physical_history/models"
+      ],
+      "produces": [
+        "output/trading_rl_history/supervised_metrics.csv"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "workflow": "rl_comparison",
+  "kind": "legacy",
+  "local_only": true,
+  "warning": "Explicit stage execution may reuse or replace outputs at the original local cache paths. Source config does not include rawdata/weights. See per-study docs for additional upstream captures and vintage gaps."
+}

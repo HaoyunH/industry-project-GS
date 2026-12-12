@@ -1,0 +1,60 @@
+{
+  "description": "Historical baseline grid: seasonal physical features, then all price-model/window fits and original-account evaluation. Requires locally prepared price and physical history; does not fetch data.",
+  "stages": [
+    {
+      "id": "features",
+      "command": [
+        "-m",
+        "powerforecast.trading_physical_history_data"
+      ],
+      "requires": [
+        "output/trading_walkforward/price_panel.parquet",
+        "output/trading_history/da_2010_hourly.parquet",
+        "output/trading_history/rt_2010_hourly.parquet",
+        "output/trading_physical_history/actual_physical_history.parquet"
+      ],
+      "produces": [
+        "output/trading_physical_history/price_panel.parquet",
+        "output/trading_physical_history/physical_features.parquet"
+      ]
+    },
+    {
+      "id": "fit",
+      "command": [
+        "-m",
+        "powerforecast.trading_physical_history"
+      ],
+      "requires": [
+        "output/trading_physical_history/price_panel.parquet",
+        "output/trading_physical_history/physical_features.parquet"
+      ],
+      "produces": [
+        "output/trading_physical_history/model_grid_design.json",
+        "output/trading_physical_history/strategy_metrics.csv"
+      ]
+    },
+    {
+      "id": "weather_extension",
+      "command": [
+        "code/scripts/add_recent_physical_history.py"
+      ],
+      "requires": [
+        "output/trading_physical_history/model_run_status.csv",
+        "output/trading_physical_history/inputs_physical_seasonal_history.parquet",
+        "data/feature_store/hrrr_temperature_vintages.parquet",
+        "data/feature_store/renewable_weather_vintages.parquet",
+        "output/trading_physical_2026/physical_inputs_2026.parquet",
+        "code/reports/market_regimes_extended/model_inputs.parquet"
+      ],
+      "produces": [
+        "output/trading_physical_history/inputs_physical_history_weather_2021.parquet",
+        "output/trading_physical_history/strategy_metrics.csv"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "workflow": "main_history",
+  "kind": "legacy",
+  "local_only": true,
+  "warning": "Explicit stage execution may reuse or replace outputs at the original local cache paths. Source config does not include rawdata/weights. See per-study docs for additional upstream captures and vintage gaps."
+}

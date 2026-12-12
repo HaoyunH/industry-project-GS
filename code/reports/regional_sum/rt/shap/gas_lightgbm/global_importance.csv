@@ -1,9 +1,0 @@
-feature,mean_absolute_shap_usd_mwh
-Gas vintage,5.529861767663249
-Calendar,2.1962114595139703
-Net-load hinges,1.860893368439909
-Forecast solar,1.4010644335724007
-Forecast wind,0.7125794374577351
-Published regional history,0.5229317486825896
-Forecast temperature,0.2539175044740147
-Forecast load,0.06527611030559348

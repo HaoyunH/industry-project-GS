@@ -1,0 +1,42 @@
+{
+  "config_status": "describes saved selected2026 thresholds; not a retuned proposal",
+  "run_id": "trading_funding_no_percentage_caps",
+  "forecast_run": "trading_physical_history",
+  "forecast_group": "physical_history_weather_2021",
+  "forecast_window": "rolling_3y",
+  "forecast_model": "lightgbm",
+  "market": "ERCOT HB_NORTH DA energy-only virtual research replay",
+  "issue_clock": "09:00 America/Chicago day before delivery",
+  "delivery_hours_ending": [
+    7,
+    22
+  ],
+  "direction_signal": "mean predicted RT-minus-DA spread across16 peak hours",
+  "buy": {
+    "signal_greater_than_usd_mwh": 41,
+    "buffer_usd_mwh": 40,
+    "limit": "clip(predicted_rt-41,-250,50)"
+  },
+  "sell": {
+    "signal_less_than_usd_mwh": -1,
+    "buffer_usd_mwh": 0,
+    "limit": "max(predicted_rt+1,-50)"
+  },
+  "validation_gate": "Side enabled only if its selected validation PnL is positive; thresholds selected separately by year",
+  "quantity_mw_per_hour": 1,
+  "cost_usd_per_filled_mwh": 1,
+  "removed_controls": [
+    "2% daily allocation",
+    "10% pending allocation",
+    "10% drawdown stop"
+  ],
+  "retained_controls": [
+    "price limits",
+    "selected side and buffer",
+    "max1MW/hour"
+  ],
+  "fill_rule": "strict DAprice>sell limit; DAprice<buy limit; not actual accepted order records",
+  "pnl": "signedfilledMW*(RT-DA)-abs(signedfilledMW)*cost",
+  "cash_timing": "Trading-PnL results separate from actual scheduled invoice-date reconstruction",
+  "collateral": "No actual full participant collateral claim; historical fixed9k funding reserve is a proxy only"
+}
