@@ -95,6 +95,20 @@ def test_risk_halt_does_not_see_yesterdays_unfinished_delivery_day():
     assert daily.risk_halted.tolist() == [False,False,True]
 
 
+def test_shared_account_proposals_do_not_apply_legacy_small_account_stop():
+    # An external account must receive later proposals after a loss, then
+    # decide using its own capital/risk rules. Standalone behavior is retained.
+    f = pd.concat([example().iloc[:1]]*3,ignore_index=True)
+    f.delivery_date = pd.date_range('2025-02-01',periods=3)
+    f.rt_price_usd_mwh = [-20000.,30.,30.]
+    legacy,_ = auction_replay(f,2.)
+    proposals,daily = auction_replay(f,2.,manage_account=False)
+    assert legacy.order_mw.tolist() == [1.,1.,0.]
+    assert proposals.order_mw.tolist() == [1.,1.,1.]
+    assert proposals.proposal_only.all()
+    assert not daily.risk_halted.any()
+
+
 def test_cash_not_reused_at_publication_or_skipped_order():
     row = dict.fromkeys(QUOTE_COLUMNS,1.)
     row.update(security_id='ERA-1',exchange_code='ERA',delivery_date='2025-02-02',

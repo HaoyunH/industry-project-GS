@@ -1,0 +1,56 @@
+{
+  "description": "Original fifteen-minute forecast studies, separate from next-day virtual trading. Read model card for original interval scopes and timestamp admission. Configure the local snapshot paths below to match the selected original cohort before execution; check fails rather than fabricate missing inputs.",
+  "stages": [
+    {
+      "id": "sequence_models",
+      "command": [
+        "-m",
+        "powerforecast.rt15_sequence_research",
+        "--quarter",
+        "data/processed/rt15/quarter.parquet",
+        "--physical",
+        "data/processed/rt15/physical.parquet",
+        "--output",
+        "output/rt15_sequence_replay"
+      ],
+      "requires": [
+        "data/processed/rt15/quarter.parquet",
+        "data/processed/rt15/physical.parquet"
+      ],
+      "produces": [
+        "output/rt15_sequence_replay/metrics.csv"
+      ]
+    },
+    {
+      "id": "two_part_revision",
+      "command": [
+        "-m",
+        "powerforecast.rt15_two_part_revision",
+        "--baselines",
+        "output/rt15_two_part",
+        "--admitted",
+        "data/processed/rt15/admitted.parquet",
+        "--system",
+        "data/processed/rt15/system.parquet",
+        "--north",
+        "data/processed/rt15/north.parquet",
+        "--output",
+        "output/rt15_two_part_revision_replay"
+      ],
+      "requires": [
+        "output/rt15_two_part",
+        "data/processed/rt15/admitted.parquet",
+        "data/processed/rt15/system.parquet",
+        "data/processed/rt15/north.parquet"
+      ],
+      "produces": [
+        "output/rt15_two_part_revision_replay/metrics.csv"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "workflow": "rt15",
+  "kind": "legacy",
+  "local_only": true,
+  "warning": "Explicit stage execution may reuse or replace outputs at the original local cache paths. Source config does not include rawdata/weights. See per-study docs for additional upstream captures and vintage gaps."
+}

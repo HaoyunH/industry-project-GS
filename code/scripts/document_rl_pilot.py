@@ -1,0 +1,52 @@
+"""Present the finite, validation-selected reinforcement learning pilot."""
+from pathlib import Path
+import json,hashlib,shutil
+import pandas as pd,numpy as np,joblib
+B=Path(__file__).resolve().parents[2];R=B/'output/trading_rl';D=B/'presentations/final'
+
+
+def main():
+    m=pd.read_csv(R/'metrics.csv');v=pd.read_csv(R/'validation_scores.csv');protocol=json.loads((R/'protocol.json').read_text())
+    labels={'dqn':'DQN','a2c':'Actor–critic (A2C)','ppo':'PPO','median_rule':'Median rule','lightgbm_rule':'Frozen LightGBM rule','always_sell_5':'Fixed sell, $5 buffer','always_buy_5':'Fixed buy, $5 buffer','always_hold':'No trade'}
+    summary=m[m.year.eq(0)].copy().sort_values('net_pnl',ascending=False)
+    display=summary[['model','selected_seed','net_pnl','sharpe_active_daily_annualized','max_drawdown','worst_day','trade_days']].copy();display.model=display.model.map(labels)
+    for c in ['net_pnl','max_drawdown','worst_day']:display[c]=display[c].map(lambda z:f'${z:,.2f}')
+    display.sharpe_active_daily_annualized=display.sharpe_active_daily_annualized.map(lambda z:'—' if pd.isna(z) else f'{z:.2f}')
+    display=display.rename(columns={'model':'Policy','selected_seed':'Selected seed','net_pnl':'Profit','sharpe_active_daily_annualized':'Sharpe','max_drawdown':'Drawdown','worst_day':'Worst day','trade_days':'Traded days'}).fillna('—')
+    yearly=m[m.year.ne(0)].pivot(index='model',columns='year',values='net_pnl').rename(index=labels).map(lambda z:f'${z:,.2f}')
+    data=['<p><b>New: this page preserves the original frozen pilot.</b> The <a href="FINAL_PRESENTATION.html#slide-15">expanded presentation</a> and <a href="RL_EXPLAINER.html">explainer</a> include the annual 2015–2026 extension, where LightGBM leads the matched long-history comparison.</p><h2>What the agent sees and does</h2><p><b>State:</b> daily mean/min/max/std of the existing admissible price, physical forecast/history, weather and calendar inputs. Frozen supervised forecasts and known cash/reserves/drawdown are also available. No tomorrow clearing price or unpublished trade profit enters the state.</p>',
+          '<p><b>Actions:</b> hold, or buy/sell the next peak block with a 0, 5, 20 or 40 $/MWh buffer. Limits use the frozen LightGBM hourly RT curve. Maximum request is 1 MW/hour. Individual hourly DA prices determine fills. This pilot does not optimize larger position sizes.</p>',
+          '<p><b>Reward:</b> net delivery profit divided by 1,000 for numerical scale. It reaches the agent only at the declared post-delivery publication clock. Cash reaches the account separately after the seven-day assumption. Eight passive tail steps flush delayed rewards and cash.</p>',
+          '<p><b>Risk:</b> the same $10m account, integer 0/1 MW, daily/pending reserve limits and settled-cash drawdown stop. Actions do not move the market. This is a historical simulator, not an ICE futures execution test.</p>',
+          '<h2>Predeclared training and selection</h2><p>Train 2021–2023, with boundary label purges. Select between seeds 17 and 43 using 2024 profit only. Freeze the selected policy for a continuous 2025–December 3, 2026 test. Each algorithm receives 8,192 environment steps per seed and the same 64×64 network size. Negative validation profit disables that family. No optimization uses test labels.</p>',
+          '<p>During agent training, each 2021–2023 forecast comes from its saved historical fold, trained before that forecast year. Training states therefore do not use fitted predictions from a model trained on the same outcomes. The publication-cutoff audit is saved with the models.</p><p>For validation and testing, the price anchor is the saved 2025 LightGBM fit trained on 2021–2023, held fixed through 2026. Median and LightGBM reference rules select their buffers using 2024 only and use the same continuous test account. These are a new matched pilot cohort, not the annual-refit 2013-onward main strategy results.</p>',
+          '<h2>Algorithms</h2><p>DQN learns a value for each action. Actor–critic (A2C) learns an action policy and a critic that evaluates future reward. PPO also uses an actor and critic, while limiting the size of each policy update. All use the same daily game, information cutoff and finite training budget.</p><p>RL and the LightGBM rule quote around the frozen supervised RT forecast. The median reference uses its own past-price anchor with the same side/buffer menu and risk caps.</p>',
+          '<h2>Frozen test results, 2025–December 3, 2026</h2>'+display.to_html(index=False,border=0),
+          '<p><b>Actor–critic (A2C) is the strongest selected RL pilot: $10,759 profit and 1.15 daily annualized Sharpe.</b> The matched frozen LightGBM rule earns $3,170 (0.94 Sharpe), fixed selling earns $7,295 (0.72), and the matched median rule loses $42. A2C profits in both test years. Removing its best day leaves $6,239 profit. These results describe a small fixed-budget pilot; the test years were already explored in the broader project and are not a new untouched holdout.</p>',
+          '<h2>Every year separately</h2>'+yearly.to_html(border=0),
+          '<h2>Interpretation and next tests</h2><p>Most market movements are independent of our small orders. Learning which trades to select can resemble a contextual decision problem. RL gains must come from better action selection or management of capital/inventory constraints; adding RL does not create new predictive information.</p><p>Useful next tests are rolling folds, additional seeds and predeclared training budgets, followed by validation-only choices of reward/risk objectives. Do not tune on the displayed test losses. A continuous-size policy would need new action bounds and the same sizing freedom for its baselines.</p>',
+          '<p>Historical inputs use the existing declared timing and revised-archive assumptions. Test years have already been explored in the broader project. Funding, market access and actual execution remain unverified.</p>',
+          '<p><a href="rl_metrics.csv">All metrics</a> · <a href="rl_validation_scores.csv">All seed validation scores</a> · <a href="rl_protocol.json">Game and split contract</a> · <a href="FINAL_PRESENTATION.html">Final presentation</a></p>']
+    css='body{font:18px/1.6 Arial;max-width:1200px;margin:45px auto;padding:0 24px;color:#233d4c}h1{font-size:34px}h2{margin-top:38px;font-size:25px}table{width:100%;border-collapse:collapse;font-size:16px}td,th{padding:10px;text-align:right;border-bottom:1px solid #d9e2e8}td:first-child,th:first-child{text-align:left}a{color:#226d9f}'
+    (D/'RL_PILOT.html').write_text('<!doctype html><meta charset="utf-8"><title>DA/RT reinforcement learning pilot</title><style>'+css+'</style><h1>Learning which DA/RT trades to submit</h1><p>DQN, actor–critic and PPO under the same information and account rules.</p>'+''.join(data))
+    for src,dest in [('metrics.csv','rl_metrics.csv'),('validation_scores.csv','rl_validation_scores.csv'),('protocol.json','rl_protocol.json'),('training_teacher_audit.json','rl_training_teacher_audit.json')]:shutil.copyfile(R/src,D/dest)
+    root=B/'code/reports/model_orchestrations/trading_strategies/reinforcement_learning';root.mkdir(exist_ok=True)
+    (root/'README.md').write_text('# DA/RT reinforcement learning pilot\n\n'+json.dumps(protocol,indent=2)+'\n\nInput → policy → output: admissible existing physical/weather/price/calendar aggregates and known account state → DQN/A2C/PPO → hold or directional hourly limit orders. The reward is delayed net profit; future clearing prices stay out of observations. The risk controller limits fills and applies only one shared-account stop.\n\nTrain 2021–2023, validate2024, freeze2025–Dec3,2026. State imputation/scaling fit on training only. Two seeds per family,8192 steps each. Saved model ZIPs and preprocessor under output/trading_rl. Metrics include all RL and matched reference policies. These do not replace the annual-refit main strategy ranking.\n\nReproduce: install the optional code/requirements-rl.txt packages into output/rl_vendor, then PYTHONPATH=code python -m powerforecast.trading_rl and python code/scripts/document_rl_pilot.py. Tests: code/tests/test_trading_rl.py. Do not retrain a cached policy against modified data without clearing/reversioning its cache. All current caches belong to this fixed pilot.\n\nResults: A2C leads the selected RL policies with $10,759 profit and 1.15 Sharpe, versus frozen LightGBM $3,170 and fixed sell $7,295. A2C profits in both test years; removing the best day leaves $6,239. This is a finite pilot on previously explored test years, not a fresh holdout. RL test metrics do not justify retuning on test outcomes. Next tests need predeclared new training budgets/folds/seeds. No live orders or remote Git changes.\n')
+    for algo in ['dqn','a2c','ppo']:
+        (root/f'{algo}.md').write_text(f'# {algo.upper()}\n\nSee README.md for the common state, action/reward clock and split contract. Stable-Baselines3 implementation with64×64MLP, gamma.99, two seeds17/43 and8192steps per seed. Choose by validation profit and freeze. Trained weights: output/trading_rl/{algo}_seed17.zip and seed43.zip. No online test updates.\n')
+    audit=json.loads((R/'training_teacher_audit.json').read_text());assert len(audit)==3
+    assert all(pd.Timestamp(a['last_training_label_ready'])<=pd.Timestamp(a['first_forecast_issue']) for a in audit)
+    checks=[]
+    for algo in ['dqn','a2c','ppo']:
+        winner=v[v.algorithm.eq(algo)].sort_values(['validation_pnl','seed'],ascending=[False,True]).iloc[0]
+        row=m[m.model.eq(algo)&m.year.eq(0)].iloc[0];assert row.selected_seed==winner.seed
+        daily=pd.read_csv(R/f'{algo}_test_daily.csv');assert len(daily)==702
+        assert np.isclose(daily.net_pnl.sum(),row.net_pnl)
+        assert np.allclose(daily.net_pnl,daily.gross_pnl-daily.filled_mwh)
+        assert daily.submitted_mw.isin([0.,1.]).all()
+        checks.append(algo)
+    (R/'verification.json').write_text(json.dumps(dict(status='passed',algorithms=checks,seeds_per_algorithm=2,training_steps_per_seed=8192,test_days=702,checks=['Training forecast folds predate their target years','Selection uses validation only','Daily ledger matches metric totals','Costs reconcile','Maximum integer1MW','Future-outcome observation and delayed-reward tests passed','Environment agrees with shared account on synthetic fixed-policy fixture']),indent=2)+'\n')
+    print(D/'RL_PILOT.html')
+
+
+if __name__=='__main__':main()

@@ -1,6 +1,0 @@
-{
-  "load_input": "sum_of_eight_regional_forecasts",
-  "load_forecasts": "data/feature_store/regional_load_forecasts.parquet",
-  "renewables": "Existing own OOF forecasts retained for historical replication; not an ERCOT-vintage desk backtest.",
-  "evaluation": "2025 development; 2026 DA is a known historical replay, not a fresh locked test."
-}

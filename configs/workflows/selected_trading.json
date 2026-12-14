@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "workflow": "selected_trading",
+  "description": "Fit separate next-day North Hub RT and RT-minus-DA forecasts; select trade thresholds using validation only; simulate1MW/hour trades without percentage caps. New procedure; not an assertion of archived main-strategy PnL parity.",
+  "inputs": {
+    "price_panel": "output/trading_physical_history/price_panel.parquet",
+    "features": "output/trading_physical_history/inputs_physical_history_weather_2021.parquet"
+  },
+  "experiment_config": "configs/experiments/lightgbm_physical_weather_rolling3y_2026.json",
+  "splits": {
+    "train": {
+      "start": "2022-01-01",
+      "end": "2024-12-30"
+    },
+    "validation": {
+      "start": "2025-01-01",
+      "end": "2025-12-30"
+    },
+    "test": {
+      "start": "2026-01-01",
+      "end": "2026-12-03"
+    }
+  },
+  "policy": {
+    "thresholds": [
+      0,
+      5,
+      20,
+      40
+    ],
+    "cost_usd_mwh": 1,
+    "buy_min": -250,
+    "buy_max": 50,
+    "sell_min": -50,
+    "max_mw": 1,
+    "validation": "no_percentage_caps"
+  },
+  "assumptions": [
+    "Physical archival availability is an assumed45daydelay with49daylagfeatures",
+    "Ownphysicalforecasts, not archived ERCOT MW forecasts",
+    "Originalhistorical weather versions incompletely certified",
+    "Strict DA clearing versus limit, not actual accepted orders",
+    "1USD/MWh researchcost, no participantfunding/accessfees"
+  ],
+  "outputs": "output/orchestrated/<run_id> (local only)"
+}

@@ -1,8 +1,0 @@
-feature,mean_absolute_shap_usd_mwh
-Initial price lags 1–24,0.05172289238063741
-Initial price lags 97–120,0.0041593251939395235
-Initial price lags 73–96,0.003861381712979217
-Initial price lags 25–48,0.0031750034987118696
-Initial price lags 121–144,0.0029860961703925084
-Initial price lags 145–168,0.0026270171760498203
-Initial price lags 49–72,0.0024674381662460262

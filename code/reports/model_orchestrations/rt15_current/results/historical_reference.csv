@@ -1,7 +1,0 @@
-cohort,quarters,model,mae
-all,34814,persistence,3.6484012179008443
-all,34814,median_tree,3.1623486933559577
-all,34814,direct_plus_reserves_and_basis,2.7086210683424703
-above_200,146,persistence,251.30034246575346
-above_200,146,median_tree,291.6730940948862
-above_200,146,direct_plus_reserves_and_basis,268.05226469249374

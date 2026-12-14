@@ -1,3 +1,5 @@
+> Historical workflow notes. All data/models/results mentioned below are now **local only**. Follow the root README and HANDOFF.md for current orchestration; no datasets are distributed in this Git tree.
+
 # Current forecasting workflow
 
 The notebook reads current saved results; model training is disabled by default. Run from the project root after installing `requirements.txt`, installing `code` in editable mode, and running `code/scripts/setup_data_link.py`.

@@ -81,7 +81,7 @@ def capture_metrics():
     sources=[]; models=[];seen={}
     for root in (BASE/'code/reports', BASE/'output'):
         for p in sorted(root.rglob('*.csv')):
-            if OUT in p.parents or STRATEGIES in p.parents:continue
+            if OUT in p.parents or STRATEGIES in p.parents or any('pre_shared_account_fix' in part for part in p.parts):continue
             if not any(k in p.name.lower() for k in ('metric','score','comparison','calibration','hit_ratio')):continue
             try:
                 with p.open(newline='') as file:

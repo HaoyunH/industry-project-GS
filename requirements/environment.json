@@ -1,0 +1,37 @@
+{
+  "python": "3.12.15",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "numerical_threads": 1,
+  "recorded_distribution_versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "pyarrow": "26.0.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "torch": "2.14.1",
+    "arch": "8.0.0",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2",
+    "python-dotenv": "1.2.4",
+    "openpyxl": "3.1.5",
+    "xlrd": "2.0.2",
+    "numcodecs": "0.16.6",
+    "pyproj": "3.8.0",
+    "joblib": "1.6.0",
+    "pytest": "9.1.1"
+  },
+  "additional_local_runtime": {
+    "python-calamine": "0.10.0"
+  },
+  "additional_rl_runtime": {
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "farama-notifications": "0.0.6"
+  },
+  "note": "Exact direct distribution snapshot, not a full transitive lock. Cross-platform numerical parity must be checked with handoff forecasts --retrain."
+}

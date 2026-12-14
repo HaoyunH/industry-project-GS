@@ -1,9 +1,0 @@
-{
-  "rt15_predictions_reproduced_max_absolute_difference": 3.552713678800501e-15,
-  "rt15_intervals_checked": 129024,
-  "rt15_saved_fits": 20,
-  "battery_replay_saved_fits": 90,
-  "battery_replay_predictions_exact": true,
-  "battery_next_day_saved_fits": 3,
-  "battery_next_day_predictions_reproduced": true
-}
